@@ -1,28 +1,60 @@
 {
- "read_at": "2026-11-28T01:39:03.937739+00:00",
+ "read_at": "2026-11-28T23:58:39.717081+00:00",
  "account": {
   "username": "pawveda.in",
   "followers_count": 9,
   "follows_count": 7,
-  "media_count": 59,
+  "media_count": 61,
   "id": "28691801940449061"
  },
  "posts": [
+  {
+   "media_id": "18120387839101461",
+   "permalink": "https://www.instagram.com/reel/DgSX4-ZuqCq/",
+   "timestamp": "2026-11-28T13:34:39+0000",
+   "type": "reel",
+   "hook": "Just moved in? Who looks after your building's dog?",
+   "reach": 111,
+   "views": 142,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 5575,
+   "ig_reels_video_view_total_time": 635637
+  },
+  {
+   "media_id": "18132047110872551",
+   "permalink": "https://www.instagram.com/reel/DgRwAvqxp6-/",
+   "timestamp": "2026-11-28T07:46:15+0000",
+   "type": "reel",
+   "hook": "Back from the istriwala. Hers now.",
+   "reach": 107,
+   "views": 132,
+   "likes": 3,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 3241,
+   "ig_reels_video_view_total_time": 350097
+  },
   {
    "media_id": "17998177137104417",
    "permalink": "https://www.instagram.com/reel/DgPzDIYiUOU/",
    "timestamp": "2026-11-27T13:34:30+0000",
    "type": "reel",
    "hook": "What goes in a street dog's health record?",
-   "reach": 1008,
-   "views": 1316,
+   "reach": 1038,
+   "views": 1341,
    "likes": 32,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 34,
-   "ig_reels_avg_watch_time": 7016,
-   "ig_reels_video_view_total_time": 7198936
+   "ig_reels_avg_watch_time": 6989,
+   "ig_reels_video_view_total_time": 7374188
   },
   {
    "media_id": "18118462922331306",
@@ -47,14 +79,14 @@
    "type": "reel",
    "hook": "What vaccines has a street dog had?",
    "reach": 1,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3471,
-   "ig_reels_video_view_total_time": 3471
+   "ig_reels_avg_watch_time": 5044,
+   "ig_reels_video_view_total_time": 10088
   },
   {
    "media_id": "17901888720655139",
@@ -755,38 +787,6 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 6096,
    "ig_reels_video_view_total_time": 890018
-  },
-  {
-   "media_id": "18132112552732337",
-   "permalink": "https://www.instagram.com/reel/DdJg4E1B7RN/",
-   "timestamp": "2026-09-11T13:28:54+0000",
-   "type": "reel",
-   "hook": "Gaay ke chaare ka safety standard hai. Aapke pet ke khaane ka nahi.",
-   "reach": 8,
-   "views": 6,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "saved": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3514,
-   "ig_reels_video_view_total_time": 31626
-  },
-  {
-   "media_id": "18127164997694464",
-   "permalink": "https://www.instagram.com/reel/DdGygP7hF3G/",
-   "timestamp": "2026-09-10T12:02:22+0000",
-   "type": "reel",
-   "hook": "Three of the sentences in this video were written by our own AI. None of them reached a user.",
-   "reach": 5,
-   "views": 6,
-   "likes": 1,
-   "comments": 0,
-   "shares": 0,
-   "saved": 1,
-   "total_interactions": 2,
-   "ig_reels_avg_watch_time": 5074,
-   "ig_reels_video_view_total_time": 35518
   }
  ]
 }
