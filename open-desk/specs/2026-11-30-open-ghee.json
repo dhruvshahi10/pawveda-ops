@@ -1,0 +1,40 @@
+{
+  "id": "2026-11-30-open-ghee",
+  "series": "Can my dog eat this?",
+  "plate": "brand/photo/2026-10-19-campaign-bank/food/ghee-counter-dog.jpg",
+  "focus": [
+    45,
+    76
+  ],
+  "panel": 680,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "Can my dog have a spoon of ghee?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "Best to leave it out.",
+      "size": "hero"
+    },
+    {
+      "t": 5.9,
+      "ground": "cocoa",
+      "body": "Ghee is added fat. VCA Animal Hospitals says added fat can lead to pancreatitis, a painful condition."
+    },
+    {
+      "t": 9.2,
+      "ground": "cream",
+      "headline": "PawVeda answers for your dog, from his own record.",
+      "body": "It helps you decide when to see a vet. It doesn't replace one."
+    }
+  ]
+}
