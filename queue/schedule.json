@@ -1369,6 +1369,35 @@
   "test": "open-desk"
  },
  {
+  "id": "2026-11-30-open-ghee",
+  "day": 42,
+  "slot": "2026-11-30T09:30:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-11-30-open-ghee/reel.mp4"
+  ],
+  "caption": "Can my dog have ghee?\n\nBest to leave it out, and that includes the spoon on his roti. Ghee is added fat, and VCA Animal Hospitals says added fat is unnecessary for pets and can lead to pancreatitis, a painful condition.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If your dog has eaten a lot of something rich and seems unwell right now, a vet is the right call.\n\nPawVeda answers for your dog from his own record, allergies and conditions included, not for a generic dog.\n\nSend this to whoever adds ghee to his roti at home.\n\nSource: VCA Animal Hospitals, \"How To Choose Safe Holiday Foods for Pets\". The dog and kitchen in this video are AI-generated; the dog isn't a real pet.\n\n#CanDogsEatGhee #DogFoodIndia #IndieDogs #PetParentsIndia",
+  "alt": [
+   "An AI-generated tan indie dog rests his chin on the edge of a marble kitchen counter beside a steel bowl of golden ghee with a spoon in it, in an Indian kitchen with a pressure cooker and spice jars behind. On-screen text: Can my dog have a spoon of ghee? Then, on a dark brown panel: The answer: Best to leave it out. Ghee is added fat. VCA Animal Hospitals says added fat can lead to pancreatitis, a painful condition. Then: PawVeda answers for your dog, from his own record. It helps you decide when to see a vet. It doesn't replace one."
+  ],
+  "first_comment": "Does ghee go on your dog's roti? Yes or no.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on pass 2 (independent critic, frames 0/1/3/7/10.5/12.3 s, 29 Nov): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 L all yes. Pass 1 (critic) failed on copy: 'VCA's vets say' over-credited the source, beat 4 'answers for your dog's own record' misread, disclosure named only the dog; rewritten once (VCA Animal Hospitals credited, beat 4 and disclosure fixed, badge and wordmark to 30 px). Open Desk gate variant (24): F2, F3 waived. Source read this run: VCA, 'How To Choose Safe Holiday Foods for Pets' ('Added fat is not only unnecessary, but it also can lead to a painful condition called pancreatitis').",
+  "hook": "Can my dog have a spoon of ghee?",
+  "top5": false,
+  "source_folder": "pawveda-ops/open-desk/specs/2026-11-30-open-ghee.json",
+  "made": "2026-11-29",
+  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits",
+  "predicted": "reach 60-200; first frame: indie's face side-on, chin on a kitchen counter beside a steel katori of ghee with a spoon, question on a cream panel above",
+  "thumb_offset_ms": 600,
+  "desk": "open",
+  "series": "Can my dog eat this?",
+  "forward": "whoever adds ghee to his roti at home",
+  "test": "open-desk"
+ },
+ {
   "id": "2026-11-30-lofi-scooter-seat",
   "day": 42,
   "slot": "2026-11-30T13:00:00+05:30",
@@ -1391,6 +1420,29 @@
   "predicted": "reach 100-400 (same as its six)",
   "thumb_offset_ms": 600,
   "test": "lofi"
+ },
+ {
+  "id": "2026-11-30-cold-gate-anyway",
+  "day": 42,
+  "slot": "2026-11-30T19:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-11-30-cold-gate-anyway/reel.mp4"
+  ],
+  "caption": "Do street dogs feel the cold in Delhi?\n\nThey do. Safdarjung, Delhi's base IMD station, logged 10.7°C on Saturday night, and the one at your gate has her own spot by now. If she seems unwell in the cold, PawVeda helps you decide when to see a vet; it doesn't replace one, and if it's happening right now, a vet is the right call.\n\nPawVeda's My Pack can hold a community dog, so the one person who looks out for her can keep her record.\n\nThe dog is AI-generated; it isn't a real pet. The people are AI-generated too.\n\n#DelhiWinter #IndieDogs #StreetDogsOfIndia #PawVeda",
+  "alt": [],
+  "first_comment": "Where does your gate dog sleep on cold nights? One word.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (pass 2, independent critic, 29 Nov) - no hard fail; all F/S/B checks y. The 10.7°C figure matches IMD New Delhi's 29 Nov 2026 bulletin (Safdarjung minimum, observations ending 08:30 IST, +0.4°C). Nothing says \"coldest\" or \"record\". Two wording fixes are recommended but do not block: change \"whoever looks out for her keeps her record\" to \"the one person who looks out for her can keep her record\". In the source log, correct the bulletin's issue time from 09:30 to 13:15 IST and archive the PDF, because the URL is overwritten daily.",
+  "hook": "10.7°C Saturday night. She was at the gate anyway.",
+  "top5": false,
+  "source_folder": "pawveda-content-factory/out/2026-11-30-cold-gate-anyway",
+  "made": "2026-11-28",
+  "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
+  "predicted": "reach 600-1,800, 2+ shares",
+  "thumb_offset_ms": 600
  },
  {
   "id": "2026-12-01-aunty-late-day",
@@ -1647,34 +1699,5 @@
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 400-1,200; the week's most comments (10+)",
   "thumb_offset_ms": 600
- },
- {
-  "id": "2026-11-30-open-ghee",
-  "day": 42,
-  "slot": "2026-11-30T09:30:00+05:30",
-  "kind": "reel",
-  "media": [
-   "media/2026-11-30-open-ghee/reel.mp4"
-  ],
-  "caption": "Can my dog have ghee?\n\nBest to leave it out, and that includes the spoon on his roti. Ghee is added fat, and VCA Animal Hospitals says added fat is unnecessary for pets and can lead to pancreatitis, a painful condition.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If your dog has eaten a lot of something rich and seems unwell right now, a vet is the right call.\n\nPawVeda answers for your dog from his own record, allergies and conditions included, not for a generic dog.\n\nSend this to whoever adds ghee to his roti at home.\n\nSource: VCA Animal Hospitals, \"How To Choose Safe Holiday Foods for Pets\". The dog and kitchen in this video are AI-generated; the dog isn't a real pet.\n\n#CanDogsEatGhee #DogFoodIndia #IndieDogs #PetParentsIndia",
-  "alt": [
-   "An AI-generated tan indie dog rests his chin on the edge of a marble kitchen counter beside a steel bowl of golden ghee with a spoon in it, in an Indian kitchen with a pressure cooker and spice jars behind. On-screen text: Can my dog have a spoon of ghee? Then, on a dark brown panel: The answer: Best to leave it out. Ghee is added fat. VCA Animal Hospitals says added fat can lead to pancreatitis, a painful condition. Then: PawVeda answers for your dog, from his own record. It helps you decide when to see a vet. It doesn't replace one."
-  ],
-  "first_comment": "Does ghee go on your dog's roti? Yes or no.",
-  "trial": false,
-  "status": "scheduled",
-  "hold_reason": null,
-  "critique": "PASS on pass 2 (independent critic, frames 0/1/3/7/10.5/12.3 s, 29 Nov): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 L all yes. Pass 1 (critic) failed on copy: 'VCA's vets say' over-credited the source, beat 4 'answers for your dog's own record' misread, disclosure named only the dog; rewritten once (VCA Animal Hospitals credited, beat 4 and disclosure fixed, badge and wordmark to 30 px). Open Desk gate variant (24): F2, F3 waived. Source read this run: VCA, 'How To Choose Safe Holiday Foods for Pets' ('Added fat is not only unnecessary, but it also can lead to a painful condition called pancreatitis').",
-  "hook": "Can my dog have a spoon of ghee?",
-  "top5": false,
-  "source_folder": "pawveda-ops/open-desk/specs/2026-11-30-open-ghee.json",
-  "made": "2026-11-29",
-  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits",
-  "predicted": "reach 60-200; first frame: indie's face side-on, chin on a kitchen counter beside a steel katori of ghee with a spoon, question on a cream panel above",
-  "thumb_offset_ms": 600,
-  "desk": "open",
-  "series": "Can my dog eat this?",
-  "forward": "whoever adds ghee to his roti at home",
-  "test": "open-desk"
  }
 ]
