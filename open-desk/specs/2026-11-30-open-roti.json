@@ -1,0 +1,40 @@
+{
+  "id": "2026-11-30-open-roti",
+  "series": "Can my dog eat this?",
+  "plate": "brand/photo/2026-10-19-campaign-bank/food/roti-plate-dog.jpg",
+  "focus": [
+    55,
+    42
+  ],
+  "panel": 680,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "Can my dog eat roti?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "A small piece, yes.",
+      "size": "hero"
+    },
+    {
+      "t": 5.9,
+      "ground": "cocoa",
+      "body": "PetMD: a little wheat bread here and there won't hurt a dog, unless he has a wheat allergy."
+    },
+    {
+      "t": 9.2,
+      "ground": "cream",
+      "headline": "PawVeda answers for your dog, allergies included.",
+      "body": "It helps you decide when to see a vet. It doesn't replace one."
+    }
+  ]
+}
