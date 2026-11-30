@@ -1382,7 +1382,7 @@
   ],
   "first_comment": "Does ghee go on your dog's roti? Yes or no.",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS on pass 2 (independent critic, frames 0/1/3/7/10.5/12.3 s, 29 Nov): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 L all yes. Pass 1 (critic) failed on copy: 'VCA's vets say' over-credited the source, beat 4 'answers for your dog's own record' misread, disclosure named only the dog; rewritten once (VCA Animal Hospitals credited, beat 4 and disclosure fixed, badge and wordmark to 30 px). Open Desk gate variant (24): F2, F3 waived. Source read this run: VCA, 'How To Choose Safe Holiday Foods for Pets' ('Added fat is not only unnecessary, but it also can lead to a painful condition called pancreatitis').",
   "hook": "Can my dog have a spoon of ghee?",
