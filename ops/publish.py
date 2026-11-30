@@ -138,6 +138,29 @@ def apply_waitlist_swap(e):
         log("bio has no link: posted without the waitlist line:", e["id"])
 
 
+def already_live(e, t):
+    """Guard against a double post. A run can check out the repo before an earlier run's commit lands
+    (both see the entry as unpublished): 9 Nov morning-after and 29 Nov open-grape each went out twice,
+    a minute apart. Before posting, look at the account's newest media; if one from the last 90 minutes
+    carries this entry's caption opening, record it instead of posting again. A failed read never blocks
+    a post."""
+    want = (e.get("caption") or "").strip()[:60]
+    if not want:
+        return None
+    try:
+        res = graph("GET", f"{IG_ID}/media", {"fields": "id,caption,timestamp,permalink", "limit": 8})
+    except GraphError:
+        return None
+    for m in res.get("data", []):
+        try:
+            age = (t - parse(m["timestamp"].replace("+0000", "+00:00"))).total_seconds()
+        except Exception:
+            continue
+        if 0 <= age <= 5400 and (m.get("caption") or "").strip()[:60] == want:
+            return m
+    return None
+
+
 def main():
     queue = load("queue/schedule.json", [])
     pub = load("state/published.json", {})
@@ -164,6 +187,16 @@ def main():
         log("DRY RUN: would publish", e["id"], [media_url(f) for f in e["media"]])
         return
     apply_waitlist_swap(e)
+    dup = already_live(e, t)
+    if dup:
+        pub[e["id"]] = {"media_id": dup["id"], "published_at": dup.get("timestamp"), "slot": e["slot"],
+                        "kind": e["kind"], "permalink": dup.get("permalink"), "trial": False,
+                        "recovered": "found live by the double-post guard; not posted again"}
+        e["status"] = "published"
+        save("state/published.json", pub)
+        save("queue/schedule.json", queue)
+        log("ALREADY LIVE, recorded, not posted again:", e["id"], dup.get("permalink"))
+        return
     try:
         cid = build(e)
         mid = graph("POST", f"{IG_ID}/media_publish", json_body={"creation_id": cid})["id"]
