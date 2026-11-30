@@ -41,6 +41,8 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          MEDIA_REPO: dhruvshahi10/pawveda-site
+          MEDIA_TOKEN: ${{ secrets.MEDIA_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run && 'true' || '' }}
         run: python ops/publish.py
       - name: Comment desk

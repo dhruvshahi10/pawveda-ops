@@ -6,12 +6,8 @@ already been published. Every post carries the AI-generated label. Nothing else 
 """
 import os, sys, time
 import requests
-from common import load, save, now, parse, log, graph, media_url, GraphError, IG_ID, DRY, upload_video
-
-# MEDIA_MODE=upload (set in the workflow once pawveda-ops went private, 30 Nov 2026): videos are sent
-# straight to Instagram from the checkout, so no public link to the file is needed. Image posts still
-# need a public link and are refused with a clear reason in that mode.
-UPLOAD = os.environ.get("MEDIA_MODE", "").strip().lower() == "upload"
+from common import load, save, now, parse, log, graph, GraphError, IG_ID, DRY, staging_on, stage, unstage
+from common import media_url as repo_url
 
 LATE_LIMIT_H = 6        # a slot missed by more than this is marked "missed" for the house to re-slot
 MAX_FAILS = 3
@@ -39,12 +35,19 @@ def reachable(url):
 
 def build(e):
     kind, files = e["kind"], e["media"]
-    if UPLOAD and kind in ("image", "carousel"):
-        raise GraphError("image posts need a public media link, and the repo is private (MEDIA_MODE=upload); "
-                         "re-cut as a reel or ask Dhruv for a public image host")
-    for f in ([] if UPLOAD else files):
-        if not reachable(media_url(f)):
-            raise GraphError(f"media not reachable yet: {media_url(f)}")
+    # pawveda-ops is private from 30 Nov 2026: each file is staged in the public MEDIA_REPO just for
+    # this post (unstaged after). Without a staging token, links point at this repo as before.
+    urls = {}
+    for f in files:
+        urls[f] = stage(f, e["id"]) if staging_on() else repo_url(f)
+    for f in files:
+        for _ in range(12 if staging_on() else 1):      # a freshly staged file can 404 on jsDelivr briefly
+            if reachable(urls[f]):
+                break
+            time.sleep(15)
+        else:
+            raise GraphError(f"media not reachable yet: {urls[f]}")
+    media_url = urls.__getitem__
     if kind == "image":
         body = {"image_url": media_url(files[0]), "caption": e["caption"], "is_ai_generated": True}
         if e.get("alt"):
@@ -76,11 +79,8 @@ def build(e):
         wait_ready(cid, "carousel")
         return cid
     if kind in ("reel", "story_video"):
-        body = {"media_type": "REELS" if kind == "reel" else "STORIES", "is_ai_generated": True}
-        if UPLOAD:
-            body["upload_type"] = "resumable"
-        else:
-            body["video_url"] = media_url(files[0])
+        body = {"media_type": "REELS" if kind == "reel" else "STORIES",
+                "video_url": media_url(files[0]), "is_ai_generated": True}
         if kind == "reel":
             body["caption"] = e["caption"]
             if e.get("trial"):
@@ -111,8 +111,6 @@ def build(e):
                 cid = graph("POST", f"{IG_ID}/media", json_body=body)["id"]
             else:
                 raise
-        if UPLOAD:
-            upload_video(cid, files[0])
         wait_ready(cid, kind)
         return cid
     raise GraphError(f"unknown kind {kind}")
@@ -197,7 +195,7 @@ def main():
     e = due[0]
     log("due:", e["id"], e["kind"], e["slot"])
     if DRY:
-        log("DRY RUN: would publish", e["id"], [media_url(f) for f in e["media"]])
+        log("DRY RUN: would publish", e["id"], [repo_url(f) for f in e["media"]])
         return
     apply_waitlist_swap(e)
     dup = already_live(e, t)
@@ -231,6 +229,8 @@ def main():
         save("state/published.json", pub)
         save("queue/schedule.json", queue)
         log("PUBLISHED", e["id"], rec.get("permalink"))
+        if staging_on():
+            unstage(e["id"])
     except GraphError as err:
         n = fails.get(e["id"], {}).get("count", 0) + 1
         fails[e["id"]] = {"count": n, "last": str(err)[:400], "at": t.isoformat()}
@@ -239,6 +239,8 @@ def main():
             save("queue/schedule.json", queue)
         save("state/failures.json", fails)
         log("FAILED", e["id"], n, err)
+        if staging_on():
+            unstage(e["id"])
         sys.exit(0 if n < MAX_FAILS else 1)
 
 

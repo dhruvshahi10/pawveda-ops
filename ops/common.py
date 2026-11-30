@@ -74,37 +74,51 @@ def graph(method, endpoint, params=None, json_body=None, retries=2):
     raise GraphError(last)
 
 
-def upload_video(container_id, rel):
-    """Send a local video to Instagram for a container made with upload_type=resumable.
-    Used when the repo is private and there is no public link to the file."""
-    if DRY:
-        raise GraphError("dry run: no IG_TOKEN set")
+MEDIA_REPO = os.environ.get("MEDIA_REPO", "").strip()      # public repo used only to hand a file to Instagram
+MEDIA_TOKEN = os.environ.get("MEDIA_TOKEN", "").strip()    # fine-grained token: Contents read/write on MEDIA_REPO only
+STAGE_DIR = "ig"
+
+
+def staging_on():
+    return bool(MEDIA_REPO and MEDIA_TOKEN)
+
+
+def _gh(method, api_path, **kw):
+    return requests.request(method, f"https://api.github.com/repos/{MEDIA_REPO}/{api_path}", timeout=120,
+                            headers={"Authorization": f"Bearer {MEDIA_TOKEN}", "Accept": "application/vnd.github+json"}, **kw)
+
+
+def stage(rel, post_id):
+    """Private-repo mode (from 30 Nov 2026): copy one media file into the public MEDIA_REPO just before
+    posting, so Instagram can fetch it through jsDelivr. unstage() deletes it after the post."""
+    import base64
     fp = path(rel)
     if not os.path.exists(fp):
         raise GraphError(f"media file missing in checkout: {rel}")
-    size = os.path.getsize(fp)
-    url = f"https://rupload.facebook.com/ig-api-upload/{GRAPH.rsplit('/', 1)[-1]}/{container_id}"
-    last = None
-    for attempt in range(3):
-        try:
-            with open(fp, "rb") as f:
-                r = requests.post(url, data=f, timeout=300, headers={
-                    "Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(size)})
-        except requests.RequestException as e:
-            last = str(e)
-            time.sleep(5 * (attempt + 1))
-            continue
-        if r.status_code < 400:
-            body = r.json() if r.content else {}
-            if body.get("success") is False:
-                last = f"upload not accepted: {str(body)[:300]}"
-                break
-            return body
-        last = f"upload {r.status_code}: {r.text[:300]}"
-        if r.status_code < 500:
-            break
-        time.sleep(5 * (attempt + 1))
-    raise GraphError(last)
+    dest = f"{STAGE_DIR}/{post_id}/{os.path.basename(rel)}"
+    with open(fp, "rb") as f:
+        content = base64.b64encode(f.read()).decode()
+    cur = _gh("GET", f"contents/{dest}")
+    body = {"message": f"stage {post_id}", "content": content}
+    if cur.status_code == 200:
+        body["sha"] = cur.json()["sha"]
+    r = _gh("PUT", f"contents/{dest}", json=body)
+    if r.status_code >= 300:
+        raise GraphError(f"staging {rel} failed: {r.status_code} {r.text[:200]}")
+    sha = r.json()["commit"]["sha"]
+    return f"https://cdn.jsdelivr.net/gh/{MEDIA_REPO}@{sha}/{dest}"
+
+
+def unstage(post_id):
+    """Delete a post's staged files from MEDIA_REPO. Never raises: a leftover file is not worth a failure."""
+    try:
+        r = _gh("GET", f"contents/{STAGE_DIR}/{post_id}")
+        if r.status_code != 200:
+            return
+        for item in r.json():
+            _gh("DELETE", f"contents/{item['path']}", json={"message": f"unstage {post_id}", "sha": item["sha"]})
+    except Exception as e:
+        log("unstage failed (left in place):", str(e)[:120])
 
 
 def media_url(rel):
