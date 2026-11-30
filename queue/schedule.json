@@ -1409,7 +1409,7 @@
   "alt": [],
   "first_comment": "Does yours do this too?",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS (pass 2, independent critic, frames 0/1/3 s + timeline, 28 Nov): lofi light gate, hard fails only: none. Cat + hand disclosed as AI; no symptom, price, download or banned word; no feeding/distress. Note: keys in the hand smear at ~1 s (AI artefact), not a gate fail.",
   "hook": "Winter rule. The warm scooter seat is hers.",
