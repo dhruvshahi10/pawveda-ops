@@ -1685,6 +1685,40 @@
   "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'"
  },
  {
+  "id": "2026-12-02-story-01",
+  "day": 44,
+  "slot": "2026-12-02T09:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-02-story-01/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-02-stories"
+ },
+ {
+  "id": "2026-12-02-story-02",
+  "day": 44,
+  "slot": "2026-12-02T12:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-02-story-02/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-02-stories"
+ },
+ {
   "id": "2026-12-02-aunty-late-night",
   "day": 44,
   "slot": "2026-12-02T13:00:00+05:30",
@@ -1708,6 +1742,62 @@
   "thumb_offset_ms": 600
  },
  {
+  "id": "2026-12-02-story-03",
+  "day": 44,
+  "slot": "2026-12-02T15:45:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-02-story-03/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-02-stories"
+ },
+ {
+  "id": "2026-12-02-p-ball-not-returned",
+  "day": 44,
+  "slot": "2026-12-02T16:00:00+05:30",
+  "kind": "image",
+  "media": [
+   "media/2026-12-02-p-ball-not-returned/01.jpg"
+  ],
+  "caption": "Why won't my dog give the ball back?\n\nNobody on our lane has an answer. The match is still abandoned.\n\nA dog at your gate can have her own health record in PawVeda's My Pack, kept by the person who looks out for her.\n\nThe dog is AI-generated; it isn't a real pet.\n\n#IndieDogs #StreetDogsOfIndia #DesiDogs",
+  "alt": [
+   "An AI-generated black-and-tan indie dog runs down a lane with a red ball in her mouth. Text: Lane news. Ball not returned."
+  ],
+  "first_comment": "What has yours refused to give back? One word.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on re-check after one rewrite (fresh independent critic, 1 Dec ~01:45 IST); pass 2 and fixes in factory out/<id>/copy.md",
+  "hook": "Ball not returned.",
+  "lane": "fun",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-02-p-ball-not-returned"
+ },
+ {
+  "id": "2026-12-02-story-04",
+  "day": 44,
+  "slot": "2026-12-02T18:45:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-02-story-04/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-02-stories"
+ },
+ {
   "id": "2026-12-02-shaadi-stage",
   "day": 44,
   "slot": "2026-12-02T19:00:00+05:30",
@@ -1729,6 +1819,57 @@
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 500-2,000; the week's most shares",
   "thumb_offset_ms": 600
+ },
+ {
+  "id": "2026-12-02-story-05",
+  "day": 44,
+  "slot": "2026-12-02T21:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-02-story-05/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-02-stories"
+ },
+ {
+  "id": "2026-12-03-story-01",
+  "day": 45,
+  "slot": "2026-12-03T09:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-03-story-01/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-03-stories"
+ },
+ {
+  "id": "2026-12-03-story-02",
+  "day": 45,
+  "slot": "2026-12-03T12:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-03-story-02/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-03-stories"
  },
  {
   "id": "2026-12-03-wait-or-go-gate",
@@ -1755,6 +1896,74 @@
   "test": "breaks F4"
  },
  {
+  "id": "2026-12-03-story-03",
+  "day": 45,
+  "slot": "2026-12-03T15:45:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-03-story-03/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-03-stories"
+ },
+ {
+  "id": "2026-12-09-c-before-the-vet",
+  "day": 45,
+  "slot": "2026-12-03T16:00:00+05:30",
+  "kind": "carousel",
+  "media": [
+   "media/2026-12-09-c-before-the-vet/01.jpg",
+   "media/2026-12-09-c-before-the-vet/02.jpg",
+   "media/2026-12-09-c-before-the-vet/03.jpg",
+   "media/2026-12-09-c-before-the-vet/04.jpg",
+   "media/2026-12-09-c-before-the-vet/05.jpg",
+   "media/2026-12-09-c-before-the-vet/06.jpg",
+   "media/2026-12-09-c-before-the-vet/07.jpg"
+  ],
+  "caption": "What should I tell the vet about my dog?\n\nStart with the one question your vet always asks: when did it start? Note the day, what changed that week, any medicine given, what you've seen since, and her weight if it's recorded.\n\nPawVeda's Vet Brief puts it on one dated page: what happened, meds, symptoms and environmental exposure in the same timeline.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your pet right now, a vet is the right call.\n\nThe animals in these pictures are AI-generated; none is a real pet.\n\n#DogHealthIndia #PetParentsIndia #PetHealthIndia",
+  "alt": [
+   "An AI-generated tan dog sits on a balcony scratching behind her ear with a hind leg. Text: Before the vet. When did it start?",
+   "Text on cream: The one question your vet always asks that you can never answer.",
+   "A list titled Note these before you go: the day it started; what changed that week: food, walk, weather; any medicine given, and when; what you've seen since, in order; her weight, if it's recorded.",
+   "An AI-generated tan dog stands on a white weighing scale while a hand rests on her back. Caption: Write it down the day it starts. Not the day you go.",
+   "Dark brown PawVeda card: The Vet Brief. One dated page, for the vet. Non-diagnostic. What happened, meds, symptoms and environmental exposure, in one timeline. PDF export.",
+   "Text on cream: PawVeda helps you decide when to see a vet. It doesn't replace one.",
+   "Dark brown closing card: Save this for the next vet visit. Save it."
+  ],
+  "first_comment": "Save this for the next vet visit.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on re-check after one rewrite (fresh independent critic, 1 Dec ~01:45 IST); made for 9 Dec, moved up after 9 of 15 were banked",
+  "hook": "When did it start?",
+  "lane": "fun",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-09-c-before-the-vet"
+ },
+ {
+  "id": "2026-12-03-story-04",
+  "day": 45,
+  "slot": "2026-12-03T18:45:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-03-story-04/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-03-stories"
+ },
+ {
   "id": "2026-12-03-waiting-small",
   "day": 45,
   "slot": "2026-12-03T19:00:00+05:30",
@@ -1777,6 +1986,57 @@
   "predicted": "reach under half of arm 1",
   "thumb_offset_ms": 600,
   "test": "breaks F1"
+ },
+ {
+  "id": "2026-12-03-story-05",
+  "day": 45,
+  "slot": "2026-12-03T21:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-03-story-05/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-03-stories"
+ },
+ {
+  "id": "2026-12-04-story-01",
+  "day": 46,
+  "slot": "2026-12-04T09:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-04-story-01/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-04-stories"
+ },
+ {
+  "id": "2026-12-04-story-02",
+  "day": 46,
+  "slot": "2026-12-04T12:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-04-story-02/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-04-stories"
  },
  {
   "id": "2026-12-04-chai-stall-bench",
@@ -1802,6 +2062,62 @@
   "thumb_offset_ms": 600
  },
  {
+  "id": "2026-12-04-story-03",
+  "day": 46,
+  "slot": "2026-12-04T15:45:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-04-story-03/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-04-stories"
+ },
+ {
+  "id": "2026-12-08-p-four-answers-one-band",
+  "day": 46,
+  "slot": "2026-12-04T16:00:00+05:30",
+  "kind": "image",
+  "media": [
+   "media/2026-12-08-p-four-answers-one-band/01.jpg"
+  ],
+  "caption": "Who do I ask when my pet seems unwell at 2 am?\n\nThe building group gives you four answers. PawVeda sorts a symptom into one band: Emergency, Visit soon or Monitor, with the reasoning shown.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your pet right now, a vet is the right call.\n\nThe cat is AI-generated; she isn't a real pet.\n\n#PetHealthIndia #CatsOfIndia #PetParentsIndia",
+  "alt": [
+   "An AI-generated tabby cat sits on a bed at night, staring into the camera. Text: 2 am, the building group chat. Four answers. One band."
+  ],
+  "first_comment": "Tag the person in your building group who always answers first.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on pass 2 (independent critic, 1 Dec ~01:30 IST)",
+  "hook": "Four answers. One band.",
+  "lane": "fun",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-08-p-four-answers-one-band"
+ },
+ {
+  "id": "2026-12-04-story-04",
+  "day": 46,
+  "slot": "2026-12-04T18:45:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-04-story-04/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-04-stories"
+ },
+ {
   "id": "2026-12-04-his-scooter-street",
   "day": 46,
   "slot": "2026-12-04T19:00:00+05:30",
@@ -1825,6 +2141,23 @@
   "thumb_offset_ms": 600
  },
  {
+  "id": "2026-12-04-story-05",
+  "day": 46,
+  "slot": "2026-12-04T21:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-04-story-05/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-04-stories"
+ },
+ {
   "id": "2026-12-05-baraat-leading",
   "day": 47,
   "slot": "2026-12-05T13:00:00+05:30",
@@ -1846,6 +2179,40 @@
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 500-1,500",
   "thumb_offset_ms": 600
+ },
+ {
+  "id": "2026-12-07-c-who-looks-out-for-her",
+  "day": 47,
+  "slot": "2026-12-05T16:00:00+05:30",
+  "kind": "carousel",
+  "media": [
+   "media/2026-12-07-c-who-looks-out-for-her/01.jpg",
+   "media/2026-12-07-c-who-looks-out-for-her/02.jpg",
+   "media/2026-12-07-c-who-looks-out-for-her/03.jpg",
+   "media/2026-12-07-c-who-looks-out-for-her/04.jpg",
+   "media/2026-12-07-c-who-looks-out-for-her/05.jpg",
+   "media/2026-12-07-c-who-looks-out-for-her/06.jpg",
+   "media/2026-12-07-c-who-looks-out-for-her/07.jpg"
+  ],
+  "caption": "Who takes care of the street dog on your lane?\n\nOn ours there's a roster nobody wrote down: the milkman at 6:10, the school-bus kids at 7:20, the aunty at 9, the night guard at 11.\n\nA dog at your gate can have her own health record in PawVeda's My Pack, kept by the person who looks out for her.\n\nThe animals in these pictures are AI-generated; none is a real pet.\n\n#IndieDogs #StreetDogsOfIndia #CommunityDogs",
+  "alt": [
+   "An AI-generated tan dog lies on a street beside a parked car. Text: Every lane has a roster. Who looks out for her?",
+   "A list titled Ours, at Gate No. 4: 6:10 am, the milkman; 7:20 am, the school-bus kids; 9 am, the aunty, first floor; 11 pm, the night guard.",
+   "An AI-generated empty steel bowl on a mosaic floor. Caption: Nobody wrote the roster down. Everybody knows it.",
+   "Text on cream: Now yours. It's the next slide.",
+   "A blank list titled Yours, at your gate, with four empty time-and-name lines.",
+   "Dark brown PawVeda card: My Pack. A dog at your gate can have her own record. Community dog. Kept by the person who looks out for her.",
+   "Dark brown closing card: Who's on your lane's roster? Tag them."
+  ],
+  "first_comment": "Who's on your lane's roster? Tag them.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on re-check after one rewrite (fresh independent critic, 1 Dec ~01:45 IST)",
+  "hook": "Who looks out for her?",
+  "lane": "fun",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-07-c-who-looks-out-for-her"
  },
  {
   "id": "2026-12-05-his-scooter-indoor",
@@ -1893,5 +2260,49 @@
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 400-1,200; the week's most comments (10+)",
   "thumb_offset_ms": 600
+ },
+ {
+  "id": "2026-12-15-t-dear-santa-chair",
+  "day": 48,
+  "slot": "2026-12-06T16:00:00+05:30",
+  "kind": "image",
+  "media": [
+   "media/2026-12-15-t-dear-santa-chair/01.jpg"
+  ],
+  "caption": "What would your dog ask Santa for?\n\nOurs knows exactly: the night guard's plastic chair, the minute his shift ends.\n\nA dog at your gate can have her own health record in PawVeda's My Pack, kept by the person who looks out for her.\n\nThe dog is AI-generated; it isn't a real pet. The people are AI-generated too.\n\n#Christmas #IndieDogs #DesiDogs",
+  "alt": [
+   "An AI-generated black-and-tan indie dog stands by a white plastic chair at a misty gate, a man walking away behind her. Caption: Dear Santa, I'm a size: the guard's plastic chair."
+  ],
+  "first_comment": "What would yours ask for? One word.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on pass 2 (independent critic, 1 Dec ~01:30 IST)",
+  "hook": "Dear Santa, I'm a size: the guard's plastic chair.",
+  "lane": "fun",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-15-t-dear-santa-chair"
+ },
+ {
+  "id": "2026-12-10-p-chai-stall-bench",
+  "day": 49,
+  "slot": "2026-12-07T16:00:00+05:30",
+  "kind": "image",
+  "media": [
+   "media/2026-12-10-p-chai-stall-bench/01.jpg"
+  ],
+  "caption": "Why do street dogs sit at the same spot every morning?\n\nOurs has a bench at the chai stall. She's there before the regulars.\n\nA dog at your gate can have her own health record in PawVeda's My Pack, kept by the person who looks out for her.\n\nThe dog is AI-generated; it isn't a real pet. The people are AI-generated too.\n\n#IndieDogs #StreetDogsOfIndia #DesiDogs",
+  "alt": [
+   "An AI-generated black-and-tan indie dog rests her chin on a wooden bench at a roadside chai stall in the early morning. Caption: The chai stall opens at 6. Her bench was taken at 5:50."
+  ],
+  "first_comment": "Tag the person who's always first at your chai stall.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on pass 2 (independent critic, 1 Dec ~01:30 IST)",
+  "hook": "The chai stall opens at 6. Her bench was taken at 5:50.",
+  "lane": "fun",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-10-p-chai-stall-bench"
  }
 ]

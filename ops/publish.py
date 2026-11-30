@@ -191,12 +191,12 @@ def main():
         log("nothing due")
         if changed:
             save("queue/schedule.json", queue)
-        return
+        return False
     e = due[0]
     log("due:", e["id"], e["kind"], e["slot"])
     if DRY:
         log("DRY RUN: would publish", e["id"], [repo_url(f) for f in e["media"]])
-        return
+        return False
     apply_waitlist_swap(e)
     dup = already_live(e, t)
     if dup:
@@ -207,7 +207,7 @@ def main():
         save("state/published.json", pub)
         save("queue/schedule.json", queue)
         log("ALREADY LIVE, recorded, not posted again:", e["id"], dup.get("permalink"))
-        return
+        return True
     try:
         cid = build(e)
         mid = graph("POST", f"{IG_ID}/media_publish", json_body={"creation_id": cid})["id"]
@@ -231,6 +231,7 @@ def main():
         log("PUBLISHED", e["id"], rec.get("permalink"))
         if staging_on():
             unstage(e["id"])
+        return True
     except GraphError as err:
         n = fails.get(e["id"], {}).get("count", 0) + 1
         fails[e["id"]] = {"count": n, "last": str(err)[:400], "at": t.isoformat()}
@@ -241,8 +242,21 @@ def main():
         log("FAILED", e["id"], n, err)
         if staging_on():
             unstage(e["id"])
-        sys.exit(0 if n < MAX_FAILS else 1)
+        return 0 if n < MAX_FAILS else 1
 
+
+# 1 Dec 2026 (project doc 47, the story show): a run now posts every entry that is due, oldest first,
+# not only the first. With five stories, the 16:00 post, two house reels and two Open Desk reels a
+# day, two entries are often due in the same run (09:30 story + 09:30 Open Desk reel; 15:45 story +
+# 16:00 post); one-per-run left the second waiting hours for GitHub's slow schedule. A failure stops
+# the loop and keeps the old exit code.
+MAX_PER_RUN = 6
 
 if __name__ == "__main__":
-    main()
+    for _ in range(MAX_PER_RUN):
+        r = main()
+        if r is True:
+            continue
+        if r is False or r is None:
+            break
+        sys.exit(r)
