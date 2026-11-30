@@ -1433,7 +1433,7 @@
   "alt": [],
   "first_comment": "Where does your gate dog sleep on cold nights? One word.",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS (pass 2, independent critic, 29 Nov) - no hard fail; all F/S/B checks y. The 10.7°C figure matches IMD New Delhi's 29 Nov 2026 bulletin (Safdarjung minimum, observations ending 08:30 IST, +0.4°C). Nothing says \"coldest\" or \"record\". Two wording fixes are recommended but do not block: change \"whoever looks out for her keeps her record\" to \"the one person who looks out for her can keep her record\". In the source log, correct the bulletin's issue time from 09:30 to 13:15 IST and archive the PDF, because the URL is overwritten daily.",
   "hook": "10.7°C Saturday night. She was at the gate anyway.",
