@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-01-open-sweater",
+  "series": "The season",
+  "plate": "brand/photo/2026-10-19-campaign-bank/calendar/winter-sweater-dog.jpg",
+  "focus": [
+    66,
+    38
+  ],
+  "push": [
+    1.5,
+    1.6
+  ],
+  "panel": 760,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "Does my indie need a sweater this winter?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "It depends on the fur.",
+      "size": "hero"
+    },
+    {
+      "t": 5.9,
+      "ground": "cocoa",
+      "body": "ASPCA: if your dog is short-haired, consider a coat or sweater with a high collar."
+    },
+    {
+      "t": 9.2,
+      "ground": "cream",
+      "headline": "PawVeda's Today screen carries a seasonal note written for India.",
+      "body": "Send this to whoever does the morning walk."
+    }
+  ]
+}

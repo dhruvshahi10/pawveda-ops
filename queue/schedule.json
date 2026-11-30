@@ -1757,5 +1757,34 @@
   "series": "Can my dog eat this?",
   "forward": "whoever pours him the last of the chai",
   "test": "open-desk"
+ },
+ {
+  "id": "2026-12-01-open-sweater",
+  "day": 43,
+  "slot": "2026-12-01T21:30:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-01-open-sweater/reel.mp4"
+  ],
+  "caption": "Does my indie need a sweater this winter?\n\nIt depends on the fur. ASPCA's cold-weather advice: if your dog is short-haired, consider a coat or sweater with a high collar or turtleneck, covering from the base of the tail to the belly. It also says: if it's too cold for you, it's probably too cold for your pet.\n\nPawVeda's Today screen carries a seasonal note written for India, next to what's due for your dog.\n\nSend this to whoever does the morning walk.\n\nSource: ASPCA, \"Cold Weather Safety Tips\". The dog, the person and the street in this video are AI-generated; the dog isn't a real pet.\n\n#DogSweater #IndieDogs #WinterDogCare #PetParentsIndia",
+  "alt": [
+   "An AI-generated tan indie dog in a maroon knitted sweater with a high ribbed collar stands close-up on a foggy brick lane in winter, face turned three-quarter towards the camera; a person wrapped in a black shawl stands behind him with their face out of frame; his breath steams in the cold air; rickshaws and buildings fade into the fog behind. On-screen text: Does my indie need a sweater this winter? Then, on a dark brown panel: The answer: It depends on the fur. ASPCA: if your dog is short-haired, consider a coat or sweater with a high collar. Then: PawVeda's Today screen carries a seasonal note written for India. Send this to whoever does the morning walk."
+  ],
+  "first_comment": "Does your dog wear a sweater in winter? Yes or no.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on pass 2 after one rewrite (fresh independent critic, frames 0/1/3/7/10.5/12.2 s, 30 Nov): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 L all yes; no vet line needed (cold-weather comfort, not a symptom, food-safety, medicine or emergency topic). Pass 1 (writer) checked type, safe zones and words against the plate. First pass 2 (independent critic) failed F1 (the dog's head about 13% of frame height at 0 s) and flagged 'It depends on the coat' as ambiguous next to 'coat or sweater'. Rewritten once: push 1.0 -> 1.5 on focus [66, 38] (head about 20% of the frame, collar above the bottom zone), answer 'It depends on the fur.', disclosure widened to the whole scene. Open Desk gate variant (24): F2, F3 waived. Source read this run: ASPCA, 'Cold Weather Safety Tips' (aspca.org/pet-care/general-pet-care/cold-weather-safety-tips): 'If your dog is short-haired, consider getting them a coat or sweater with a high collar or turtleneck'; 'if it's too cold for you, it's probably too cold for your pet'.",
+  "hook": "Does my indie need a sweater this winter?",
+  "top5": false,
+  "source_folder": "pawveda-ops/open-desk/specs/2026-12-01-open-sweater.json",
+  "made": "2026-11-30",
+  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits; first reel in the new series 'The season'",
+  "predicted": "reach 60-300; first frame: tan indie's face three-quarter to camera, close, in a maroon high-collar sweater on a foggy winter lane, a person in a black shawl behind (face out of frame), question on a cream panel above",
+  "thumb_offset_ms": 600,
+  "desk": "open",
+  "series": "The season",
+  "forward": "whoever does the morning walk",
+  "test": "open-desk"
  }
 ]
