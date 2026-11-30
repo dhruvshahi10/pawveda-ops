@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-01-open-chai",
+  "series": "Can my dog eat this?",
+  "plate": "brand/photo/2026-10-19-campaign-bank/calendar/chai-stall-water-dog.jpg",
+  "focus": [45, 36],
+  "panel": 760,
+  "duration": 12.5,
+  "beats": [
+    { "t": 0, "ground": "cream", "headline": "Can my dog drink chai?", "size": "hero" },
+    { "t": 2.5, "ground": "cocoa", "badge": { "band": "neutral", "label": "The answer" }, "headline": "Keep the chai for yourself.", "size": "hero" },
+    { "t": 5.9, "ground": "cocoa", "body": "Pet Poison Helpline: most teas contain caffeine, and caffeine is toxic to dogs." },
+    { "t": 9.2, "ground": "cream", "headline": "PawVeda sorts a symptom into Emergency, Visit soon or Monitor.", "body": "It helps you decide when to see a vet. It doesn't replace one." }
+  ]
+}
