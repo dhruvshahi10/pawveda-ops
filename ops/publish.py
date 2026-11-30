@@ -4,9 +4,14 @@ Posts at most one queue entry per run: the earliest whose slot has arrived, whos
 "scheduled" (the house sets "cut" or "hold" from Dhruv's Review Room decisions), and which has not
 already been published. Every post carries the AI-generated label. Nothing else is ever posted.
 """
-import sys, time
+import os, sys, time
 import requests
-from common import load, save, now, parse, log, graph, media_url, GraphError, IG_ID, DRY
+from common import load, save, now, parse, log, graph, media_url, GraphError, IG_ID, DRY, upload_video
+
+# MEDIA_MODE=upload (set in the workflow once pawveda-ops went private, 30 Nov 2026): videos are sent
+# straight to Instagram from the checkout, so no public link to the file is needed. Image posts still
+# need a public link and are refused with a clear reason in that mode.
+UPLOAD = os.environ.get("MEDIA_MODE", "").strip().lower() == "upload"
 
 LATE_LIMIT_H = 6        # a slot missed by more than this is marked "missed" for the house to re-slot
 MAX_FAILS = 3
@@ -34,7 +39,10 @@ def reachable(url):
 
 def build(e):
     kind, files = e["kind"], e["media"]
-    for f in files:
+    if UPLOAD and kind in ("image", "carousel"):
+        raise GraphError("image posts need a public media link, and the repo is private (MEDIA_MODE=upload); "
+                         "re-cut as a reel or ask Dhruv for a public image host")
+    for f in ([] if UPLOAD else files):
         if not reachable(media_url(f)):
             raise GraphError(f"media not reachable yet: {media_url(f)}")
     if kind == "image":
@@ -68,8 +76,11 @@ def build(e):
         wait_ready(cid, "carousel")
         return cid
     if kind in ("reel", "story_video"):
-        body = {"media_type": "REELS" if kind == "reel" else "STORIES",
-                "video_url": media_url(files[0]), "is_ai_generated": True}
+        body = {"media_type": "REELS" if kind == "reel" else "STORIES", "is_ai_generated": True}
+        if UPLOAD:
+            body["upload_type"] = "resumable"
+        else:
+            body["video_url"] = media_url(files[0])
         if kind == "reel":
             body["caption"] = e["caption"]
             if e.get("trial"):
@@ -100,6 +111,8 @@ def build(e):
                 cid = graph("POST", f"{IG_ID}/media", json_body=body)["id"]
             else:
                 raise
+        if UPLOAD:
+            upload_video(cid, files[0])
         wait_ready(cid, kind)
         return cid
     raise GraphError(f"unknown kind {kind}")

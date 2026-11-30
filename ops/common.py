@@ -74,6 +74,39 @@ def graph(method, endpoint, params=None, json_body=None, retries=2):
     raise GraphError(last)
 
 
+def upload_video(container_id, rel):
+    """Send a local video to Instagram for a container made with upload_type=resumable.
+    Used when the repo is private and there is no public link to the file."""
+    if DRY:
+        raise GraphError("dry run: no IG_TOKEN set")
+    fp = path(rel)
+    if not os.path.exists(fp):
+        raise GraphError(f"media file missing in checkout: {rel}")
+    size = os.path.getsize(fp)
+    url = f"https://rupload.facebook.com/ig-api-upload/{GRAPH.rsplit('/', 1)[-1]}/{container_id}"
+    last = None
+    for attempt in range(3):
+        try:
+            with open(fp, "rb") as f:
+                r = requests.post(url, data=f, timeout=300, headers={
+                    "Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(size)})
+        except requests.RequestException as e:
+            last = str(e)
+            time.sleep(5 * (attempt + 1))
+            continue
+        if r.status_code < 400:
+            body = r.json() if r.content else {}
+            if body.get("success") is False:
+                last = f"upload not accepted: {str(body)[:300]}"
+                break
+            return body
+        last = f"upload {r.status_code}: {r.text[:300]}"
+        if r.status_code < 500:
+            break
+        time.sleep(5 * (attempt + 1))
+    raise GraphError(last)
+
+
 def media_url(rel):
     """Public URL Instagram fetches media from. Default: jsDelivr serving this public repo at the
     commit being run, so the URL never points at a stale cache."""

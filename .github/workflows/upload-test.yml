@@ -1,0 +1,22 @@
+name: upload-test
+# One-off check (30 Nov 2026) that direct video upload works before the repo goes private. Never publishes.
+on:
+  push:
+    branches: [main]
+    paths: ["test-upload/**"]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: cd ops && python upload_test.py "$(cat ../test-upload/file.txt)"
