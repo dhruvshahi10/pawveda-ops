@@ -1714,7 +1714,7 @@
   ],
   "first_comment": "Does your dog get roti at home? Yes or no.",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS on pass 2 after one rewrite (fresh independent critic, frames 0/1/3/7/10.5/12.3 s, 29 Nov): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 L all yes. First pass 2 (independent critic) failed L, words vs picture: the top roti has a shiny patch that can read as ghee, under 'A little plain roti, yes' and 'plain wheat bread'. Rewritten once: 'plain' dropped, answer 'A small piece, yes.', fact switched to PetMD's other sentence ('a little here and there won't hurt'), caption bridge 'Roti is a wheat flatbread'; beat 4 shortened after the writer's own check caught the wordmark overlapping the vet line. Open Desk gate variant (24): F2, F3 waived. Source read this run: PetMD, 'Can Dogs Eat Bread?' (reviewed by Sandra C. Mitchell, DVM, DABVP; updated 15 Dec 2022).",
   "hook": "Can my dog eat roti?",
