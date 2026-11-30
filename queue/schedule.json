@@ -1445,6 +1445,100 @@
   "thumb_offset_ms": 600
  },
  {
+  "id": "2026-11-30-open-roti",
+  "day": 42,
+  "slot": "2026-11-30T21:30:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-11-30-open-roti/reel.mp4"
+  ],
+  "caption": "Can my dog eat roti?\n\nA small piece, yes. Roti is a wheat flatbread, and PetMD (reviewed by Sandra C. Mitchell, DVM) says a little wheat bread here and there won't hurt a dog, unless he has a wheat allergy. It also says bread adds little nutrition, so keep it to a piece, not a meal.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If your dog seems unwell after eating something right now, a vet is the right call.\n\nPawVeda answers for your dog from his own record, allergies and conditions included, not for a generic dog.\n\nSend this to whoever slips him a piece of roti at dinner.\n\nSource: PetMD, \"Can Dogs Eat Bread?\" (updated Dec 2022). The dog and room in this video are AI-generated; the dog isn't a real pet.\n\n#CanDogsEatRoti #DogFoodIndia #IndieDogs #PetParentsIndia",
+  "alt": [
+   "An AI-generated tan indie dog with tall ears rests his chin on the edge of a wooden table in an Indian living room, looking at the camera, beside a steel plate with two folded rotis. On-screen text: Can my dog eat roti? Then, on a dark brown panel: The answer: A small piece, yes. PetMD: a little wheat bread here and there won't hurt a dog, unless he has a wheat allergy. Then: PawVeda answers for your dog, allergies included. It helps you decide when to see a vet. It doesn't replace one."
+  ],
+  "first_comment": "Does your dog get roti at home? Yes or no.",
+  "trial": false,
+  "status": "published",
+  "hold_reason": null,
+  "critique": "PASS on pass 2 after one rewrite (fresh independent critic, frames 0/1/3/7/10.5/12.3 s, 29 Nov): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 L all yes. First pass 2 (independent critic) failed L, words vs picture: the top roti has a shiny patch that can read as ghee, under 'A little plain roti, yes' and 'plain wheat bread'. Rewritten once: 'plain' dropped, answer 'A small piece, yes.', fact switched to PetMD's other sentence ('a little here and there won't hurt'), caption bridge 'Roti is a wheat flatbread'; beat 4 shortened after the writer's own check caught the wordmark overlapping the vet line. Open Desk gate variant (24): F2, F3 waived. Source read this run: PetMD, 'Can Dogs Eat Bread?' (reviewed by Sandra C. Mitchell, DVM, DABVP; updated 15 Dec 2022).",
+  "hook": "Can my dog eat roti?",
+  "top5": false,
+  "source_folder": "pawveda-ops/open-desk/specs/2026-11-30-open-roti.json",
+  "made": "2026-11-29",
+  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits",
+  "predicted": "reach 60-200; first frame: tan indie's face to camera, chin on a wooden table beside a steel plate of rotis, question on a cream panel above",
+  "thumb_offset_ms": 600,
+  "desk": "open",
+  "series": "Can my dog eat this?",
+  "forward": "whoever slips him a piece of roti at dinner",
+  "test": "open-desk"
+ },
+ {
+  "id": "2026-12-01-open-chai",
+  "day": 43,
+  "slot": "2026-12-01T09:30:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-01-open-chai/reel.mp4"
+  ],
+  "caption": "Can my dog drink chai?\n\nKeep the chai for yourself. Pet Poison Helpline says most teas contain caffeine, a substance that is toxic to dogs. ASPCA puts caffeine on its list of people foods to keep from pets, next to chocolate and coffee, and says the higher the caffeine content, the greater the risk.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If your dog has had chai and seems unwell right now, a vet is the right call.\n\nPawVeda sorts a symptom into Emergency, Visit soon or Monitor, and the AI can't soften an emergency verdict.\n\nSend this to whoever pours him the last of the chai.\n\nSources: Pet Poison Helpline, \"Tea for Dogs\"; ASPCA, \"People Foods to Avoid Feeding Your Pets\". The dog, the people and the chai stall in this video are AI-generated; the dog isn't a real pet.\n\n#CanDogsDrinkTea #DogFoodIndia #IndieDogs #PetParentsIndia",
+  "alt": [
+   "An AI-generated tan indie dog with a brown collar sits beside a wooden bench at a roadside chai stall on a wet lane, looking to the side; a steaming steel pot sits on the stall behind him and a small steel glass stands on the ground by his paws. On-screen text: Can my dog drink chai? Then, on a dark brown panel: The answer: Keep the chai for yourself. Pet Poison Helpline: most teas contain caffeine, and caffeine is toxic to dogs. Then: PawVeda sorts a symptom into Emergency, Visit soon or Monitor. It helps you decide when to see a vet. It doesn't replace one."
+  ],
+  "first_comment": "Has your dog ever had chai? Yes or no.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on pass 2 after one rewrite (fresh independent critic, frames 0/1/3/7/10.5/12.3 s, 30 Nov): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 L all yes. Pass 1 (writer) caught beat 4's vet line running into the wordmark (panel raised 700 -> 760). First pass 2 (independent critic) failed L only: the 'THE ANSWER' badge measured at about 28-29 px type, on the 30 px floor. Rewritten once: kit badge and wordmark 30 -> 34 px. Open Desk gate variant (24): F2, F3 waived. Sources read this run: Pet Poison Helpline, 'Tea for Dogs' (Adam Benzow, modified 27 May 2026): most teas contain caffeine, a substance that is toxic to dogs; ASPCA, 'People Foods to Avoid Feeding Your Pets' (Chocolate, Coffee and Caffeine).",
+  "hook": "Can my dog drink chai?",
+  "top5": false,
+  "source_folder": "pawveda-ops/open-desk/specs/2026-12-01-open-chai.json",
+  "made": "2026-11-30",
+  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits",
+  "predicted": "reach 60-200; first frame: tan indie's face three-quarter to camera beside a wooden bench at a rainy chai stall, steaming pot behind, question on a cream panel above",
+  "thumb_offset_ms": 600,
+  "desk": "open",
+  "series": "Can my dog eat this?",
+  "forward": "whoever pours him the last of the chai",
+  "test": "open-desk"
+ },
+ {
+  "id": "2026-12-01-story-01",
+  "day": 43,
+  "slot": "2026-12-01T09:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-01-story-01/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on re-check after one rewrite (fresh independent critic, 1 Dec ~01:10 IST); pass 2 and fixes in factory out/<id>/copy.md",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-01-stories",
+  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'"
+ },
+ {
+  "id": "2026-12-01-story-02",
+  "day": 43,
+  "slot": "2026-12-01T12:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-01-story-02/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on re-check after one rewrite (fresh independent critic, 1 Dec ~01:10 IST); pass 2 and fixes in factory out/<id>/copy.md",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-01-stories",
+  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'"
+ },
+ {
   "id": "2026-12-01-aunty-late-day",
   "day": 43,
   "slot": "2026-12-01T13:00:00+05:30",
@@ -1468,6 +1562,59 @@
   "thumb_offset_ms": 600
  },
  {
+  "id": "2026-12-01-story-03",
+  "day": 43,
+  "slot": "2026-12-01T15:45:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-01-story-03/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on re-check after one rewrite (fresh independent critic, 1 Dec ~01:10 IST); pass 2 and fixes in factory out/<id>/copy.md",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-01-stories",
+  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'"
+ },
+ {
+  "id": "2026-12-01-c-ai-cant-soften",
+  "day": 43,
+  "slot": "2026-12-01T16:00:00+05:30",
+  "kind": "carousel",
+  "media": [
+   "media/2026-12-01-c-ai-cant-soften/01.jpg",
+   "media/2026-12-01-c-ai-cant-soften/02.jpg",
+   "media/2026-12-01-c-ai-cant-soften/03.jpg",
+   "media/2026-12-01-c-ai-cant-soften/04.jpg",
+   "media/2026-12-01-c-ai-cant-soften/05.jpg",
+   "media/2026-12-01-c-ai-cant-soften/06.jpg",
+   "media/2026-12-01-c-ai-cant-soften/07.jpg"
+  ],
+  "caption": "Is it safe to trust an AI pet symptom checker?\n\nOnly if something checks the AI. In PawVeda, a rules engine on your phone runs alongside the cloud AI, and the more cautious answer always wins. An emergency verdict cannot be softened by the AI.\n\nEvery symptom lands in one of three bands: Emergency, Visit soon or Monitor, with the reasoning shown.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your pet right now, a vet is the right call.\n\nThe animals in these pictures are AI-generated; none is a real pet.\n\n#PetHealthIndia #DogHealthIndia #PetParentsIndia #IndieDogs",
+  "alt": [
+   "An AI-generated tabby cat sits on a window ledge at night, city lights behind her, looking at the camera. Text: The emergency verdict. Our AI can't soften this.",
+   "Text on cream: What if the AI says 'it can wait', and it can't?",
+   "A four-step diagram titled What happens inside PawVeda: you describe the symptom; cloud AI and phone rules; the more cautious one wins (highlighted); you see the band, and why. Note: the rules engine runs on your phone, alongside the cloud AI.",
+   "Dark brown card from Pawzitiv: Every symptom lands in one band: Emergency, Visit soon or Monitor. With its reasoning. Plus the immediate steps, and what to watch. Every session is saved.",
+   "An AI-generated tan dog and a tabby cat sit side by side facing a wooden front door hung with marigolds, a lamp lit in the hallway. Caption: 2 am. Vet now, or morning?",
+   "Text on cream: PawVeda helps you decide when to see a vet. It doesn't replace one.",
+   "Dark brown closing card: Careful beats clever, at 2 am. Tag whoever googles at 2 am."
+  ],
+  "first_comment": "Who in your house googles symptoms at 2 am? Tag them.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on re-check after one rewrite (fresh independent critic, 1 Dec ~01:10 IST); pass 2 and fixes in factory out/<id>/copy.md",
+  "hook": "Our AI can't soften this. (hook 8)",
+  "lane": "fun",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-01-c-ai-cant-soften",
+  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning' (veto window waived for today's set, 00 28 Nov)"
+ },
+ {
   "id": "2026-12-01-waiting-close",
   "day": 43,
   "slot": "2026-12-01T19:00:00+05:30",
@@ -1489,6 +1636,53 @@
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 500-1,500",
   "thumb_offset_ms": 600
+ },
+ {
+  "id": "2026-12-01-open-sweater",
+  "day": 43,
+  "slot": "2026-12-01T21:30:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-01-open-sweater/reel.mp4"
+  ],
+  "caption": "Does my indie need a sweater this winter?\n\nIt depends on the fur. ASPCA's cold-weather advice: if your dog is short-haired, consider a coat or sweater with a high collar or turtleneck, covering from the base of the tail to the belly. It also says: if it's too cold for you, it's probably too cold for your pet.\n\nPawVeda's Today screen carries a seasonal note written for India, next to what's due for your dog.\n\nSend this to whoever does the morning walk.\n\nSource: ASPCA, \"Cold Weather Safety Tips\". The dog, the person and the street in this video are AI-generated; the dog isn't a real pet.\n\n#DogSweater #IndieDogs #WinterDogCare #PetParentsIndia",
+  "alt": [
+   "An AI-generated tan indie dog in a maroon knitted sweater with a high ribbed collar stands close-up on a foggy brick lane in winter, face turned three-quarter towards the camera; a person wrapped in a black shawl stands behind him with their face out of frame; his breath steams in the cold air; rickshaws and buildings fade into the fog behind. On-screen text: Does my indie need a sweater this winter? Then, on a dark brown panel: The answer: It depends on the fur. ASPCA: if your dog is short-haired, consider a coat or sweater with a high collar. Then: PawVeda's Today screen carries a seasonal note written for India. Send this to whoever does the morning walk."
+  ],
+  "first_comment": "Does your dog wear a sweater in winter? Yes or no.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on pass 2 after one rewrite (fresh independent critic, frames 0/1/3/7/10.5/12.2 s, 30 Nov): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 L all yes; no vet line needed (cold-weather comfort, not a symptom, food-safety, medicine or emergency topic). Pass 1 (writer) checked type, safe zones and words against the plate. First pass 2 (independent critic) failed F1 (the dog's head about 13% of frame height at 0 s) and flagged 'It depends on the coat' as ambiguous next to 'coat or sweater'. Rewritten once: push 1.0 -> 1.5 on focus [66, 38] (head about 20% of the frame, collar above the bottom zone), answer 'It depends on the fur.', disclosure widened to the whole scene. Open Desk gate variant (24): F2, F3 waived. Source read this run: ASPCA, 'Cold Weather Safety Tips' (aspca.org/pet-care/general-pet-care/cold-weather-safety-tips): 'If your dog is short-haired, consider getting them a coat or sweater with a high collar or turtleneck'; 'if it's too cold for you, it's probably too cold for your pet'.",
+  "hook": "Does my indie need a sweater this winter?",
+  "top5": false,
+  "source_folder": "pawveda-ops/open-desk/specs/2026-12-01-open-sweater.json",
+  "made": "2026-11-30",
+  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits; first reel in the new series 'The season'",
+  "predicted": "reach 60-300; first frame: tan indie's face three-quarter to camera, close, in a maroon high-collar sweater on a foggy winter lane, a person in a black shawl behind (face out of frame), question on a cream panel above",
+  "thumb_offset_ms": 600,
+  "desk": "open",
+  "series": "The season",
+  "forward": "whoever does the morning walk",
+  "test": "open-desk"
+ },
+ {
+  "id": "2026-12-01-story-05",
+  "day": 43,
+  "slot": "2026-12-01T21:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-01-story-05/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on re-check after one rewrite (fresh independent critic, 1 Dec ~01:10 IST); pass 2 and fixes in factory out/<id>/copy.md",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-01-stories",
+  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'"
  },
  {
   "id": "2026-12-02-aunty-late-night",
@@ -1699,92 +1893,5 @@
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 400-1,200; the week's most comments (10+)",
   "thumb_offset_ms": 600
- },
- {
-  "id": "2026-11-30-open-roti",
-  "day": 42,
-  "slot": "2026-11-30T21:30:00+05:30",
-  "kind": "reel",
-  "media": [
-   "media/2026-11-30-open-roti/reel.mp4"
-  ],
-  "caption": "Can my dog eat roti?\n\nA small piece, yes. Roti is a wheat flatbread, and PetMD (reviewed by Sandra C. Mitchell, DVM) says a little wheat bread here and there won't hurt a dog, unless he has a wheat allergy. It also says bread adds little nutrition, so keep it to a piece, not a meal.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If your dog seems unwell after eating something right now, a vet is the right call.\n\nPawVeda answers for your dog from his own record, allergies and conditions included, not for a generic dog.\n\nSend this to whoever slips him a piece of roti at dinner.\n\nSource: PetMD, \"Can Dogs Eat Bread?\" (updated Dec 2022). The dog and room in this video are AI-generated; the dog isn't a real pet.\n\n#CanDogsEatRoti #DogFoodIndia #IndieDogs #PetParentsIndia",
-  "alt": [
-   "An AI-generated tan indie dog with tall ears rests his chin on the edge of a wooden table in an Indian living room, looking at the camera, beside a steel plate with two folded rotis. On-screen text: Can my dog eat roti? Then, on a dark brown panel: The answer: A small piece, yes. PetMD: a little wheat bread here and there won't hurt a dog, unless he has a wheat allergy. Then: PawVeda answers for your dog, allergies included. It helps you decide when to see a vet. It doesn't replace one."
-  ],
-  "first_comment": "Does your dog get roti at home? Yes or no.",
-  "trial": false,
-  "status": "published",
-  "hold_reason": null,
-  "critique": "PASS on pass 2 after one rewrite (fresh independent critic, frames 0/1/3/7/10.5/12.3 s, 29 Nov): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 L all yes. First pass 2 (independent critic) failed L, words vs picture: the top roti has a shiny patch that can read as ghee, under 'A little plain roti, yes' and 'plain wheat bread'. Rewritten once: 'plain' dropped, answer 'A small piece, yes.', fact switched to PetMD's other sentence ('a little here and there won't hurt'), caption bridge 'Roti is a wheat flatbread'; beat 4 shortened after the writer's own check caught the wordmark overlapping the vet line. Open Desk gate variant (24): F2, F3 waived. Source read this run: PetMD, 'Can Dogs Eat Bread?' (reviewed by Sandra C. Mitchell, DVM, DABVP; updated 15 Dec 2022).",
-  "hook": "Can my dog eat roti?",
-  "top5": false,
-  "source_folder": "pawveda-ops/open-desk/specs/2026-11-30-open-roti.json",
-  "made": "2026-11-29",
-  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits",
-  "predicted": "reach 60-200; first frame: tan indie's face to camera, chin on a wooden table beside a steel plate of rotis, question on a cream panel above",
-  "thumb_offset_ms": 600,
-  "desk": "open",
-  "series": "Can my dog eat this?",
-  "forward": "whoever slips him a piece of roti at dinner",
-  "test": "open-desk"
- },
- {
-  "id": "2026-12-01-open-chai",
-  "day": 43,
-  "slot": "2026-12-01T09:30:00+05:30",
-  "kind": "reel",
-  "media": [
-   "media/2026-12-01-open-chai/reel.mp4"
-  ],
-  "caption": "Can my dog drink chai?\n\nKeep the chai for yourself. Pet Poison Helpline says most teas contain caffeine, a substance that is toxic to dogs. ASPCA puts caffeine on its list of people foods to keep from pets, next to chocolate and coffee, and says the higher the caffeine content, the greater the risk.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If your dog has had chai and seems unwell right now, a vet is the right call.\n\nPawVeda sorts a symptom into Emergency, Visit soon or Monitor, and the AI can't soften an emergency verdict.\n\nSend this to whoever pours him the last of the chai.\n\nSources: Pet Poison Helpline, \"Tea for Dogs\"; ASPCA, \"People Foods to Avoid Feeding Your Pets\". The dog, the people and the chai stall in this video are AI-generated; the dog isn't a real pet.\n\n#CanDogsDrinkTea #DogFoodIndia #IndieDogs #PetParentsIndia",
-  "alt": [
-   "An AI-generated tan indie dog with a brown collar sits beside a wooden bench at a roadside chai stall on a wet lane, looking to the side; a steaming steel pot sits on the stall behind him and a small steel glass stands on the ground by his paws. On-screen text: Can my dog drink chai? Then, on a dark brown panel: The answer: Keep the chai for yourself. Pet Poison Helpline: most teas contain caffeine, and caffeine is toxic to dogs. Then: PawVeda sorts a symptom into Emergency, Visit soon or Monitor. It helps you decide when to see a vet. It doesn't replace one."
-  ],
-  "first_comment": "Has your dog ever had chai? Yes or no.",
-  "trial": false,
-  "status": "scheduled",
-  "hold_reason": null,
-  "critique": "PASS on pass 2 after one rewrite (fresh independent critic, frames 0/1/3/7/10.5/12.3 s, 30 Nov): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 L all yes. Pass 1 (writer) caught beat 4's vet line running into the wordmark (panel raised 700 -> 760). First pass 2 (independent critic) failed L only: the 'THE ANSWER' badge measured at about 28-29 px type, on the 30 px floor. Rewritten once: kit badge and wordmark 30 -> 34 px. Open Desk gate variant (24): F2, F3 waived. Sources read this run: Pet Poison Helpline, 'Tea for Dogs' (Adam Benzow, modified 27 May 2026): most teas contain caffeine, a substance that is toxic to dogs; ASPCA, 'People Foods to Avoid Feeding Your Pets' (Chocolate, Coffee and Caffeine).",
-  "hook": "Can my dog drink chai?",
-  "top5": false,
-  "source_folder": "pawveda-ops/open-desk/specs/2026-12-01-open-chai.json",
-  "made": "2026-11-30",
-  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits",
-  "predicted": "reach 60-200; first frame: tan indie's face three-quarter to camera beside a wooden bench at a rainy chai stall, steaming pot behind, question on a cream panel above",
-  "thumb_offset_ms": 600,
-  "desk": "open",
-  "series": "Can my dog eat this?",
-  "forward": "whoever pours him the last of the chai",
-  "test": "open-desk"
- },
- {
-  "id": "2026-12-01-open-sweater",
-  "day": 43,
-  "slot": "2026-12-01T21:30:00+05:30",
-  "kind": "reel",
-  "media": [
-   "media/2026-12-01-open-sweater/reel.mp4"
-  ],
-  "caption": "Does my indie need a sweater this winter?\n\nIt depends on the fur. ASPCA's cold-weather advice: if your dog is short-haired, consider a coat or sweater with a high collar or turtleneck, covering from the base of the tail to the belly. It also says: if it's too cold for you, it's probably too cold for your pet.\n\nPawVeda's Today screen carries a seasonal note written for India, next to what's due for your dog.\n\nSend this to whoever does the morning walk.\n\nSource: ASPCA, \"Cold Weather Safety Tips\". The dog, the person and the street in this video are AI-generated; the dog isn't a real pet.\n\n#DogSweater #IndieDogs #WinterDogCare #PetParentsIndia",
-  "alt": [
-   "An AI-generated tan indie dog in a maroon knitted sweater with a high ribbed collar stands close-up on a foggy brick lane in winter, face turned three-quarter towards the camera; a person wrapped in a black shawl stands behind him with their face out of frame; his breath steams in the cold air; rickshaws and buildings fade into the fog behind. On-screen text: Does my indie need a sweater this winter? Then, on a dark brown panel: The answer: It depends on the fur. ASPCA: if your dog is short-haired, consider a coat or sweater with a high collar. Then: PawVeda's Today screen carries a seasonal note written for India. Send this to whoever does the morning walk."
-  ],
-  "first_comment": "Does your dog wear a sweater in winter? Yes or no.",
-  "trial": false,
-  "status": "scheduled",
-  "hold_reason": null,
-  "critique": "PASS on pass 2 after one rewrite (fresh independent critic, frames 0/1/3/7/10.5/12.2 s, 30 Nov): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 L all yes; no vet line needed (cold-weather comfort, not a symptom, food-safety, medicine or emergency topic). Pass 1 (writer) checked type, safe zones and words against the plate. First pass 2 (independent critic) failed F1 (the dog's head about 13% of frame height at 0 s) and flagged 'It depends on the coat' as ambiguous next to 'coat or sweater'. Rewritten once: push 1.0 -> 1.5 on focus [66, 38] (head about 20% of the frame, collar above the bottom zone), answer 'It depends on the fur.', disclosure widened to the whole scene. Open Desk gate variant (24): F2, F3 waived. Source read this run: ASPCA, 'Cold Weather Safety Tips' (aspca.org/pet-care/general-pet-care/cold-weather-safety-tips): 'If your dog is short-haired, consider getting them a coat or sweater with a high collar or turtleneck'; 'if it's too cold for you, it's probably too cold for your pet'.",
-  "hook": "Does my indie need a sweater this winter?",
-  "top5": false,
-  "source_folder": "pawveda-ops/open-desk/specs/2026-12-01-open-sweater.json",
-  "made": "2026-11-30",
-  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits; first reel in the new series 'The season'",
-  "predicted": "reach 60-300; first frame: tan indie's face three-quarter to camera, close, in a maroon high-collar sweater on a foggy winter lane, a person in a black shawl behind (face out of frame), question on a cream panel above",
-  "thumb_offset_ms": 600,
-  "desk": "open",
-  "series": "The season",
-  "forward": "whoever does the morning walk",
-  "test": "open-desk"
  }
 ]
