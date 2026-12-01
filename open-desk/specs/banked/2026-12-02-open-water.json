@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-02-open-water",
+  "series": "Can my dog eat this?",
+  "plate": "brand/photo/2026-10-19-campaign-bank/signs/water-bowl-dog.jpg",
+  "focus": [
+    60,
+    96
+  ],
+  "push": [
+    1.12,
+    1.17
+  ],
+  "panel": 700,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "How much water does my dog need a day?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "About 60–80 ml per kg he weighs.",
+      "size": "hero"
+    },
+    {
+      "t": 5.9,
+      "ground": "cocoa",
+      "body": "Ontario SPCA's daily guideline. For a 15 kg indie, that's roughly 1 litre."
+    },
+    {
+      "t": 9.2,
+      "ground": "cream",
+      "headline": "PawVeda keeps his weight in his health record.",
+      "body": "Send this to whoever fills his bowl."
+    }
+  ],
+  "banked_reason": "Banked 1 Dec 21:41 run as the rewrite of 2026-12-02-open-treats. Pass 2 FAIL: 'Ontario SPCA's daily guideline' not traceable (the SPCA sentence gives 60-80 ml/kg with no period; only PetMD says each day); '15 / kg' line break; payload card small; caption line 1 repeats the screen. Second fail, so banked. Plate signs/water-bowl-dog.jpg is clean (no defect found) and stays unused; the topic can be rebuilt fresh with PetMD as the per-day source."
+}

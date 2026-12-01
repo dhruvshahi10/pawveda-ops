@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-02-open-treats",
+  "series": "Can my dog eat this?",
+  "plate": "brand/photo/2026-10-19-campaign-bank/training/sit-for-treat.jpg",
+  "focus": [
+    47,
+    37
+  ],
+  "push": [
+    2.3,
+    2.36
+  ],
+  "panel": 760,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "How many treats can my dog have a day?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "A small part of what he eats.",
+      "size": "hero"
+    },
+    {
+      "t": 5.9,
+      "ground": "cocoa",
+      "body": "WSAVA: treats should make up no more than 10% of a dog's daily calories."
+    },
+    {
+      "t": 9.2,
+      "ground": "cream",
+      "headline": "Treat pack? PawVeda's NutriLens reads the label for your dog.",
+      "body": "Send this to whoever feeds him."
+    }
+  ],
+  "banked_reason": "Banked 1 Dec 21:41 run. Pass 2 (independent) FAIL: plate defect at the focal point, the treat fuses into the far ear tip with white cutout seams, halo on nose and near ear. No other bank plate shows a treat, so the one rewrite moved to a new plate and topic (2026-12-02-open-water). Do not reuse sit-for-treat.jpg."
+}
