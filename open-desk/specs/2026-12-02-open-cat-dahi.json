@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-02-open-cat-dahi",
+  "series": "Can my dog eat this?",
+  "plate": "brand/photo/2026-10-19-campaign-bank/food/cat-dahi-bowl.jpg",
+  "focus": [
+    56,
+    82
+  ],
+  "push": [
+    1.4,
+    1.46
+  ],
+  "panel": 680,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "Can my cat have dahi?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "Better to skip it.",
+      "size": "hero"
+    },
+    {
+      "t": 5.9,
+      "ground": "cocoa",
+      "body": "Cornell's Feline Health Center: many cats are lactose-intolerant, and dairy can upset their stomach."
+    },
+    {
+      "t": 9.2,
+      "ground": "cream",
+      "headline": "Packaged food? PawVeda's NutriLens reads the label for your cat.",
+      "body": "Send this to whoever feeds her."
+    }
+  ]
+}

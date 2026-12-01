@@ -2304,5 +2304,34 @@
   "lane": "fun",
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-10-p-chai-stall-bench"
+ },
+ {
+  "id": "2026-12-02-open-cat-dahi",
+  "day": 44,
+  "slot": "2026-12-02T09:30:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-02-open-cat-dahi/reel.mp4"
+  ],
+  "caption": "Can my cat have dahi?\n\nBetter to skip it. Cornell's Feline Health Center says milk isn't generally recommended as a treat for cats, because many cats are lactose-intolerant and can develop stomach trouble from dairy products. Dahi is a dairy product.\n\nPawVeda helps you decide when to see a vet; it doesn't replace one. If your cat seems unwell after eating something, a vet is the right call.\n\nFor anything packaged, PawVeda's NutriLens reads the label for your cat, not a generic cat.\n\nSend this to whoever feeds her when you're out.\n\nSources: Cornell Feline Health Center (Cornell University College of Veterinary Medicine), \"Feeding Your Cat\"; ASPCA, \"People Foods to Avoid Feeding Your Pets\" (Milk/Dairy).\n\nThe cat and the kitchen in this video are AI-generated; the cat isn't a real pet.\n\n#CatsOfIndia #IndianCats #CatCare #PetParentsIndia",
+  "alt": [
+   "An AI-generated brown tabby cat sits on a kitchen counter by a window, head bowed towards a small steel bowl of dahi (curd) in front of her; a switched-off gas stove stands to the right. On-screen text: Can my cat have dahi? Then, on a dark brown panel: The answer: Better to skip it. Cornell's Feline Health Center: many cats are lactose-intolerant, and dairy can upset their stomach. Then: Packaged food? PawVeda's NutriLens reads the label for your cat. Send this to whoever feeds her."
+  ],
+  "first_comment": "Does your cat get a taste of dahi at home? Yes or no.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on pass 2 after one rewrite (fresh independent critic, frames 0/1/3/7/11/12.3 s, 1 Dec): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 legibility, safe zones and words-match all yes; vet line in caption (food-safety topic). Pass 1 (writer): first render put the dahi bowl in the bottom 340 px; re-framed (focus 56/82, push 1.40-1.46, panel 680) so the dahi sits above y 1580 and the face is ~19% of frame height; beat 4 body shortened to one line to clear the wordmark. First pass 2 (independent critic) FAILED S1: the forward ('whoever shares dahi') pointed at the person doing what the reel says to skip, and the alt text named a grille and two burners not in the crop. Rewritten once: forward 'whoever feeds her', NutriLens line bridged with 'Packaged food?', alt text corrected. Open Desk gate variant (24): F2, F3 waived. Sources read this run: Cornell Feline Health Center, 'Feeding Your Cat' (vet.cornell.edu), Treats: 'Milk is not generally recommended as a treat for cats, as many cats are lactose-intolerant' (cats can develop GI problems if fed dairy products); ASPCA, 'People Foods to Avoid Feeding Your Pets', Milk/Dairy: pets lack significant lactase; dairy can cause diarrhea or digestive upset.",
+  "hook": "Can my cat have dahi?",
+  "top5": false,
+  "source_folder": "pawveda-ops/open-desk/specs/2026-12-02-open-cat-dahi.json",
+  "made": "2026-12-01",
+  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits; first Open Desk reel with a cat (series 'Can my dog eat this?', cat question)",
+  "predicted": "reach 30-150; first frame: brown tabby on a kitchen counter, head bowed three-quarter over a steel katori of dahi, question on a cream panel above",
+  "thumb_offset_ms": 600,
+  "desk": "open",
+  "series": "Can my dog eat this?",
+  "forward": "whoever feeds her when you're out",
+  "test": "open-desk"
  }
 ]
