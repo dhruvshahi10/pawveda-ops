@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-03-open-litter-boxes",
+  "series": "First week home",
+  "plate": "brand/photo/2026-10-19-campaign-bank/pack/litter-corner-cat.jpg",
+  "focus": [
+    64,
+    56
+  ],
+  "push": [
+    1.55,
+    1.6
+  ],
+  "panel": 780,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "How many litter boxes does my cat need?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "One per cat, plus one.",
+      "size": "hero",
+      "foot": "Source: Texas A&M vet school."
+    },
+    {
+      "t": 7.4,
+      "ground": "cream",
+      "headline": "PawVeda’s My Pack: one health record per cat.",
+      "body": "Send this to the friend with two cats."
+    }
+  ]
+}

@@ -2362,5 +2362,34 @@
   "series": "First week home",
   "forward": "the friend who just brought a puppy home",
   "test": "open-desk"
+ },
+ {
+  "id": "2026-12-03-open-litter-boxes",
+  "day": 45,
+  "slot": "2026-12-03T21:30:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-03-open-litter-boxes/reel.mp4"
+  ],
+  "caption": "How many litter boxes does my cat need?\n\nOne per cat, plus one extra. So a cat who lives alone needs two boxes, and two cats need three. That's the rule Dr Audrey Cook, a professor at Texas A&M's veterinary school, gives in its Pet Talk series, and the AAFP and ISFM house-soiling guidelines give the same count.\n\nPawVeda's My Pack gives every cat in the house her own health record, and every answer Pawzitiv gives is about that cat, not a generic one.\n\nSend this to the friend with two cats.\n\nSources: Texas A&M College of Veterinary Medicine & Biomedical Sciences, Pet Talk, \"A Guide To Litter Box Etiquette\" (Dr Audrey Cook, 2023); AAFP/ISFM Feline House-Soiling Guidelines (2014).\n\nEverything in this video's picture is AI-generated, the cat included; she isn't a real pet.\n\n#CatParentsIndia #IndianCats #LitterBox #CatCare #CatsOfIndia",
+  "alt": [
+   "An AI-generated tabby cat steps out of a grey litter tray in a tiled bathroom, litter scattered on the floor, a wall pipe and the edge of a bucket behind. On-screen text: How many litter boxes does my cat need? Then, on a dark brown panel: The answer: One per cat, plus one. Source: Texas A&M vet school. Then: PawVeda’s My Pack: one health record per cat. Send this to the friend with two cats."
+  ],
+  "first_comment": "Does your cat have more than one litter box? Yes or no.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on pass 2 (fresh independent critic, frames 0/1/3/5/10 s and the full plate at 3x, 2 Dec 21:41 run): no hard fails; F1 (face ~24% of frame at 0 s) F4 F5 F6 S1 S2 S3 B1, legibility (smallest line ~30 px), safe zones and words-match all yes; no vet line needed (not a symptom, food-safety, medicine or emergency topic). First pass 2 (independent) FAIL: S2, the rule said twice on screen ('One per cat, plus one.' then 'One cat? Two boxes. Two cats? Three.'), and alt text named a tap outside the crop. Rewritten once: one answer beat, worked example kept to the caption, alt fixed, #NewKitten swapped; panel 700 -> 780 so the source foot clears the wordmark. Pass 1 (writer): first framing (push 1.9) hid the tray, so focus 64/56 at push 1.55-1.60 shows tray and face; 'Two / cats, three' line break and a widowed 'record.' fixed. Critic notes kept: the lifted far leg ends soft with no toes (away from the focal point); the source line sits at the 30 px floor. Open Desk gate variant (24): F2, F3 waived. Source read this run: Texas A&M VMBS Pet Talk 'A Guide To Litter Box Etiquette' (7 Sep 2023), Dr Audrey Cook: 'The house should have one box for each cat plus one extra, so two for one cat, three for two cats, and so on'; AAFP/ISFM Feline House-Soiling Guidelines (2014), already cited in factory out/2026-11-17-litter-box-apartments. PawVeda fact from 01: My Pack multi-pet first-class; every AI answer conditioned on the specific pet.",
+  "hook": "How many litter boxes does my cat need?",
+  "top5": false,
+  "source_folder": "pawveda-ops/open-desk/specs/2026-12-03-open-litter-boxes.json",
+  "made": "2026-12-02",
+  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits; series 'First week home', three beats (question, one answer, PawVeda line)",
+  "predicted": "reach 50-150; first frame: tabby cat stepping out of a grey litter tray in a tiled bathroom, face large and looking ahead, question on a cream panel above",
+  "thumb_offset_ms": 600,
+  "desk": "open",
+  "series": "First week home",
+  "forward": "the friend with two cats",
+  "test": "open-desk"
  }
 ]
