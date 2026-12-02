@@ -2333,5 +2333,34 @@
   "series": "Can my dog eat this?",
   "forward": "whoever feeds her when you're out",
   "test": "open-desk"
+ },
+ {
+  "id": "2026-12-03-open-puppy-vaccines",
+  "day": 45,
+  "slot": "2026-12-03T09:30:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-03-open-puppy-vaccines/reel.mp4"
+  ],
+  "caption": "When does my puppy need vaccines?\n\nMost puppies start their first vaccines at around 6–8 weeks old, then get a dose every 2–4 weeks until they're at least 16 weeks old. That's PetMD's schedule, and RSPCA Australia's, which follows the 2024 WSAVA vaccination guidelines. Your vet sets the exact dates and which vaccines your puppy gets.\n\nPawVeda helps you decide when to see a vet; it doesn't replace one. If your puppy seems unwell, a vet is the right call.\n\nPawVeda's health record starts every dog and cat with a species-default vaccine schedule, kept beside their vet visits.\n\nSend this to the friend who just brought a puppy home.\n\nSources: PetMD, \"Puppy and Dog Vaccinations: A Schedule for Every Life Stage\" (Monica Tarantino, DVM; reviewed by Brittany Kleszynski, DVM); RSPCA Australia Knowledgebase, \"What vaccinations should my dog receive?\"\n\nEverything in this video's picture is AI-generated, the puppy included; the puppy isn't a real pet.\n\n#PuppyCare #IndieDogs #NewPuppy #PuppyVaccination #PetParentsIndia",
+  "alt": [
+   "An AI-generated tan-and-white indie puppy sits in a cardboard box lined with a cream towel on a balcony, potted plants and a railing behind, looking up and to one side. On-screen text: When does my puppy need vaccines? Then, on a dark brown panel: The answer: From about 6–8 weeks old. Then every 2–4 weeks, till at least 16 weeks. Source: PetMD. Your vet sets the dates. Then: PawVeda’s health record comes with a dog vaccine schedule. Send this to a new puppy parent."
+  ],
+  "first_comment": "Did your puppy have a first vaccine before coming home? Yes or no.",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS on pass 2 (fresh independent critic, frames 0/1/3/7/11/12.3 s, 2 Dec 09:41 run): no hard fails; F1 (marginal, head ~17% at push 1.85) F4 F5 F6 S1 S2 S3 B1, legibility (smallest 34 px), safe zones and words-match all yes; vet line in caption (vaccine topic). Pass 1 (writer): first render had beat 4's body running into the wordmark and the head ~15% of frame; beats 3-4 restructured, push raised 1.25 -> 1.85, focus 52/12 so the ear tip clears the card edge. Critic's non-blocking notes applied after the pass: push 1.95-2.01 (head ~19%, ear still inside the card), widowed 'dates.' fixed, curly apostrophe, disclosure widened to the whole picture. Critic's editorial note kept: the schedule itself is generic; only beat 4 is PawVeda's own. Open Desk gate variant (24): F2, F3 waived. Sources read this run: PetMD 'Puppy and Dog Vaccinations: A Schedule for Every Life Stage' (Monica Tarantino DVM, rev. Brittany Kleszynski DVM): 'Most puppies begin their first vaccinations around 6–8 weeks of age' ... 'every two to four weeks until a puppy is at least 16 weeks old'; RSPCA Australia Knowledgebase (based on 2024 WSAVA): first core vaccine at 6-8 weeks, booster every 2-4 weeks until at least 16 weeks.",
+  "hook": "When does my puppy need vaccines?",
+  "top5": false,
+  "source_folder": "pawveda-ops/open-desk/specs/2026-12-03-open-puppy-vaccines.json",
+  "made": "2026-12-02",
+  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits; first reel of the new series 'First week home' (added 2 Dec)",
+  "predicted": "reach 60-160; first frame: tan-and-white indie puppy in a towel-lined cardboard box on a balcony, face large and looking up, question on a cream panel above",
+  "thumb_offset_ms": 600,
+  "desk": "open",
+  "series": "First week home",
+  "forward": "the friend who just brought a puppy home",
+  "test": "open-desk"
  }
 ]

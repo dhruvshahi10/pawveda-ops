@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-03-open-puppy-vaccines",
+  "series": "First week home",
+  "plate": "brand/photo/2026-10-19-campaign-bank/covers-L10/indie-puppy-box.jpg",
+  "focus": [
+    52,
+    12
+  ],
+  "push": [
+    1.95,
+    2.01
+  ],
+  "panel": 700,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "When does my puppy need vaccines?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "From about 6–8 weeks old.",
+      "size": "hero"
+    },
+    {
+      "t": 5.9,
+      "ground": "cocoa",
+      "headline": "Then every 2–4 weeks, till at least 16 weeks.",
+      "body": "Source: PetMD. Your vet sets the dates."
+    },
+    {
+      "t": 9.2,
+      "ground": "cream",
+      "headline": "PawVeda’s health record comes with a dog vaccine schedule.",
+      "body": "Send this to a new puppy parent."
+    }
+  ]
+}
