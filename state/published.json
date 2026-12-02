@@ -559,5 +559,22 @@
   "kind": "story_video",
   "permalink": "https://www.instagram.com/stories/pawveda.in/4042651544636146514",
   "trial": false
+ },
+ "2026-12-02-story-01": {
+  "media_id": "18115722188578584",
+  "published_at": "2026-12-02T04:00:38.024338+00:00",
+  "slot": "2026-12-02T09:30:00+05:30",
+  "kind": "story_video",
+  "permalink": "https://www.instagram.com/stories/pawveda.in/4043007225244357340",
+  "trial": false
+ },
+ "2026-12-02-open-cat-dahi": {
+  "media_id": "18104853377564234",
+  "published_at": "2026-12-02T04:01:17.475962+00:00",
+  "slot": "2026-12-02T09:30:00+05:30",
+  "kind": "reel",
+  "permalink": "https://www.instagram.com/reel/DgbpfeUpgnY/",
+  "trial": false,
+  "first_comment_id": "18021158972994735"
  }
 }
