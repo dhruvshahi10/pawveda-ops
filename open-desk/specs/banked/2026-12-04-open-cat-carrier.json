@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-04-open-cat-carrier",
+  "series": "First week home",
+  "plate": "brand/photo/2026-10-19-campaign-bank/covers-L10/carrier-open-cat.jpg",
+  "focus": [
+    52,
+    22
+  ],
+  "push": [
+    2.5,
+    2.58
+  ],
+  "panel": 780,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "How do I get my cat into her carrier?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "Leave it out, her blanket inside.",
+      "size": "hero",
+      "foot": "Source: Cat Friendly Homes."
+    },
+    {
+      "t": 7.4,
+      "ground": "cream",
+      "headline": "PawVeda’s Vet Brief: what happened, her meds and what she was exposed to, on one dated page.",
+      "body": "Send this to whoever does her vet trips."
+    }
+  ],
+  "banked_reason": "Banked 3 Dec 09:41 run. Pass 2 (independent) FAIL 1: source line and wordmark under 30 px cap height; 'at home' not shown (the 2.5x push crops the room out); 'door open' not in the recorded Cat Friendly Homes facts (the pages could not be fetched this run); B1 'her story on one dated page' generic; alt called the grille door 'wire'; 'treats near it' beyond the sources. Rewritten once: kit foot 30->40 px and wordmark 34->40 px, answer 'Leave it out, her blanket inside.', Vet Brief line with 'what she was exposed to', line breaks set with non-breaking spaces, caption and alt fixed. Fresh pass 2 FAIL 2: the bedding that proves the answer sits in the bottom 340 px (y ~1680-1920, under Instagram's caption overlay); beat 3 line 1 ends on 'what'; the bedding is a terry towel, not a blanket. Second fail, so banked. Plate covers-L10/carrier-open-cat.jpg is clean (no AI defect near the face, checked by both critics); a rebuild needs push ~2.25-2.32 with focus raised so face and towel ride above y 1580, 'her bedding inside', and a non-breaking space in 'what happened'."
+}
