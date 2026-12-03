@@ -1522,26 +1522,27 @@
  },
  {
   "id": "2026-12-01-story-02",
-  "day": 43,
-  "slot": "2026-12-01T12:30:00+05:30",
+  "day": 47,
+  "slot": "2026-12-05T12:30:00+05:30",
   "kind": "story_video",
   "media": [
    "media/2026-12-01-story-02/story.mp4"
   ],
   "caption": "",
   "trial": false,
-  "status": "missed",
+  "status": "scheduled",
   "hold_reason": null,
   "critique": "PASS on re-check after one rewrite (fresh independent critic, 1 Dec ~01:10 IST); pass 2 and fixes in factory out/<id>/copy.md",
   "lane": "stories",
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-01-stories",
-  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'"
+  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'",
+  "reslotted": "2026-12-03: missed 2026-12-01 12:30 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-05 12:30 IST: first empty 12:30 story slot at least 12 h away; the frame names no weekday. Media, caption and gate result unchanged."
  },
  {
   "id": "2026-12-01-aunty-late-day",
-  "day": 43,
-  "slot": "2026-12-01T13:00:00+05:30",
+  "day": 48,
+  "slot": "2026-12-06T19:00:00+05:30",
   "kind": "reel",
   "media": [
    "media/2026-12-01-aunty-late-day/reel.mp4"
@@ -1550,7 +1551,7 @@
   "alt": [],
   "first_comment": "Who does your lane dog wait for? One word.",
   "trial": false,
-  "status": "missed",
+  "status": "scheduled",
   "hold_reason": null,
   "critique": "PASS (pass 2, independent critic, frames 0/1/3 s + timeline, 28 Nov): no hard fails; F1-F6 S1-S3 B1 yes (F6 is marginal: only a small head shift 0->1 s).",
   "hook": "Her aunty is late today. She's not leaving.",
@@ -1559,7 +1560,8 @@
   "made": "2026-11-28",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 300-900",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "reslotted": "2026-12-03: missed 2026-12-01 13:00 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-06 19:00 IST: T-B arm 1; first empty feed slot at least 12 h away. Media, caption and gate result unchanged."
  },
  {
   "id": "2026-12-01-story-03",
@@ -1703,25 +1705,26 @@
  },
  {
   "id": "2026-12-02-story-02",
-  "day": 44,
-  "slot": "2026-12-02T12:30:00+05:30",
+  "day": 51,
+  "slot": "2026-12-09T12:30:00+05:30",
   "kind": "story_video",
   "media": [
    "media/2026-12-02-story-02/story.mp4"
   ],
   "caption": "",
   "trial": false,
-  "status": "missed",
+  "status": "scheduled",
   "hold_reason": null,
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-02-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-02-stories",
+  "reslotted": "2026-12-03: missed 2026-12-02 12:30 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-09 12:30 IST: the frame says 'Wednesday:', so it moves to the next Wednesday. Media, caption and gate result unchanged."
  },
  {
   "id": "2026-12-02-aunty-late-night",
-  "day": 44,
-  "slot": "2026-12-02T13:00:00+05:30",
+  "day": 49,
+  "slot": "2026-12-07T19:00:00+05:30",
   "kind": "reel",
   "media": [
    "media/2026-12-02-aunty-late-night/reel.mp4"
@@ -1730,7 +1733,7 @@
   "alt": [],
   "first_comment": "Who does your lane dog wait for? One word.",
   "trial": false,
-  "status": "missed",
+  "status": "scheduled",
   "hold_reason": null,
   "critique": "PASS (pass 2, independent critic, frames 0/1/3 s + timeline, 28 Nov): no hard fails; F1-F6 S1-S3 B1 yes. Editorial note: caption, on-screen line and first comment are identical to 2026-12-01-aunty-late-day, posted the day before.",
   "hook": "Her aunty is late today. She's not leaving.",
@@ -1739,7 +1742,8 @@
   "made": "2026-11-28",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach within 30% of arm 1",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "reslotted": "2026-12-03: missed 2026-12-02 13:00 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-07 19:00 IST: T-B arm 2; same slot time the day after arm 1, as the test was built. Media, caption and gate result unchanged."
  },
  {
   "id": "2026-12-02-story-03",
