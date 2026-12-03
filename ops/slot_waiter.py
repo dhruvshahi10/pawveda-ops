@@ -1,10 +1,11 @@
 """Slot waiter: makes a post go out within about a minute of its slot.
 
 GitHub honours the house workflow's schedules only every 1-5 hours, so a 13:00 post could go out
-at 16:13 (5 Nov: 193 min late). This script runs from its own workflow (slot-waiter.yml). When a
-post is due within the next WINDOW_H hours, it sleeps until the slot and then dispatches the house
+at 16:13 (5 Nov: 193 min late). This script is the decision; ops/slot_waiter.sh is the loop that
+calls it every two minutes from its own workflow (slot-waiter.yml) and dispatches the house
 workflow, which re-reads the queue itself, so a cut or hold made while this was waiting still wins.
-It never posts anything and never edits the queue.
+It never posts anything and never edits the queue. (3 Dec 2026: the loop replaced the one-shot
+"sleep until the slot" run, after two days on which no waiter was alive at 12:30 and 13:00.)
 
 Prints one of:  none | dispatch-now <id> | wait <seconds> <id>
 """

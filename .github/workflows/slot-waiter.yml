@@ -1,15 +1,33 @@
 name: slot-waiter
-# Wakes on GitHub's irregular schedule, and if a post is due within 5.5 hours, sleeps until its
-# slot and then dispatches the house workflow. The house run re-reads the queue, so Dhruv's cuts
-# and holds still apply. This workflow never posts and never writes to the repo. Added 7 Nov 2026
-# because 13:00 slots have no slot-nudge scheduled task (5 Nov's 13:00 post went out 193 min late).
+# Keeps one "waiter" alive at all times. The waiter re-reads the queue every two minutes, starts the
+# house workflow (the publisher) within about a minute of every slot, and before its job times out
+# hands over to a fresh run of itself. The house run re-reads the queue, so Dhruv's cuts and holds
+# still apply. This workflow never posts and never writes to the repo.
+#
+# History. Added 7 Nov 2026 as a one-shot (wake on GitHub's schedule, wait for the next slot, start
+# the publisher once, exit). Rewritten 3 Dec 2026 as a chain, because GitHub starts this schedule
+# only two or three times a day: on 1 and 2 Dec no run of any kind started between about 10:00 and
+# 19:00 IST, the 13:02 slot nudge did not push either, and the 12:30 story and 13:00 reel were
+# marked "missed" on both days.
+#
+# What starts a waiter: the schedule below (when GitHub honours it), any push to nudge/ (the slot
+# nudges and the Open Desk push there several times a day), a manual run, and the hand-over from
+# the previous waiter. A run that finds an older waiter still alive exits in a few seconds.
+#
+# To stop it: Actions -> slot-waiter -> "..." -> Disable workflow. The house workflow's own
+# schedules and the nudges keep working without it, late as before.
 on:
   schedule:
     - cron: "13,43 * * * *"
+  push:
+    branches: [main]
+    paths: ["nudge/**"]
   workflow_dispatch:
-concurrency:
-  group: slot-waiter
-  cancel-in-progress: false
+    inputs:
+      handover_from:
+        description: "Run id of the waiter handing over (set by the chain; leave empty by hand)"
+        type: string
+        default: ""
 permissions:
   contents: read
   actions: write
@@ -22,15 +40,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Wait for the next slot, then start the publisher
+      - name: Keep watch, start the publisher at each slot, then hand over
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          read -r action a b < <(python ops/slot_waiter.py)
-          echo "waiter: $action $a $b"
-          if [ "$action" = "none" ]; then exit 0; fi
-          if [ "$action" = "wait" ]; then
-            echo "sleeping $a s for $b"; sleep "$a"
-          fi
-          gh workflow run house.yml -R "$GITHUB_REPOSITORY" --ref main
-          echo "dispatched house for ${b:-$a}"
+          HANDOVER_FROM: ${{ inputs.handover_from }}
+        run: bash ops/slot_waiter.sh
