@@ -1942,7 +1942,7 @@
   ],
   "first_comment": "Save this for the next vet visit.",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS on re-check after one rewrite (fresh independent critic, 1 Dec ~01:45 IST); made for 9 Dec, moved up after 9 of 15 were banked",
   "hook": "When did it start?",
