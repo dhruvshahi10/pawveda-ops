@@ -93,11 +93,11 @@ html,body{width:${W}px;height:${H}px;overflow:hidden;background:var(--cream)}
 .headline{font:600 72px/1.15 "Fraunces";letter-spacing:-.01em;max-width:30ch}
 .headline.hero{font-size:104px}
 .body{font:400 44px/1.4 "Lexend";max-width:32ch}
-.foot{font:400 40px/1.4 "Lexend";color:var(--ink-soft)}
+.foot{font:400 44px/1.4 "Lexend";color:var(--ink-soft)}
 .cocoa .foot{color:var(--sand)}
-.badge{align-self:flex-start;font:500 34px/1 "Lexend";letter-spacing:.06em;text-transform:uppercase;padding:14px 26px;border-radius:999px;color:var(--cream-hero);background:var(--terracotta)}
+.badge{align-self:flex-start;font:500 44px/1 "Lexend";letter-spacing:.06em;text-transform:uppercase;padding:14px 26px;border-radius:999px;color:var(--cream-hero);background:var(--terracotta)}
 .band-danger{background:var(--danger)}.band-warn{background:var(--warn)}.band-ok{background:var(--ok)}
-.mark{position:absolute;left:72px;top:${PANEL - 92}px;font:500 40px/1 "Lexend";display:flex;align-items:center;gap:12px;opacity:.9}
+.mark{position:absolute;left:72px;top:${PANEL - 92}px;font:500 44px/1 "Lexend";display:flex;align-items:center;gap:12px;opacity:.9}
 .dot{width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#E39A80,var(--terracotta) 60%,#B86347)}
 #card{position:absolute;left:0;top:${PANEL}px;width:${W}px;height:${H - PANEL}px;border-radius:44px 44px 0 0;overflow:hidden;background:var(--sand);z-index:5}
 #pic{width:100%;height:100%;object-fit:cover;object-position:${fx}% ${fy}%;transform-origin:${fx}% ${fy}%}
@@ -112,8 +112,18 @@ window.__timelines = window.__timelines || {};
 const tl = gsap.timeline({ paused: true });
 const push = ${JSON.stringify(spec.push || [1.0, 1.1])};
 /* F6: visible camera move inside the first second, then a slow push for the rest. */
+const reveal = ${JSON.stringify(spec.reveal || null)};
+if (reveal) {
+  /* Reveal (added 3 Dec 2026): open tight on the face, move inside the first second, pull out to push[1]
+     between reveal[0] and reveal[1], then a slow push for the rest. */
+  const pan = ${JSON.stringify(spec.pan || [[0, 0], [0, 0]])}; /* [[xPercent,yPercent] at open, [..] after the pull-out] */
+  tl.fromTo('#pic', { scale: push[0], xPercent: pan[0][0], yPercent: pan[0][1] }, { scale: push[0] + 0.05, duration: reveal[0], ease: 'power2.out' }, 0);
+  tl.to('#pic', { scale: push[1], xPercent: pan[1][0], yPercent: pan[1][1], duration: reveal[1] - reveal[0], ease: 'power2.inOut' }, reveal[0]);
+  tl.to('#pic', { scale: push[1] + 0.05, duration: ${duration} - reveal[1], ease: 'none' }, reveal[1]);
+} else {
 tl.fromTo('#pic', { scale: push[0], xPercent: 0 }, { scale: push[0] + 0.06, xPercent: ${(spec.drift ?? -1.5) / 2}, duration: 1.2, ease: 'power2.out' }, 0);
 tl.to('#pic', { scale: push[1], xPercent: ${spec.drift ?? -1.5}, duration: ${duration} - 1.2, ease: 'none' }, 1.2);
+}
 /* Beat 0 is on screen from frame 1 (gate: the line lands at 0 s); later beats wipe in on their cut. */
 ${beats.map((b, i) => i === 0 ? '' : `tl.fromTo('#b${i} .r', { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: 0.38, ease: 'power2.out', stagger: 0.12 }, ${(b.t + 0.04).toFixed(2)});`).join('\n')}
 window.__timelines['main'] = tl;

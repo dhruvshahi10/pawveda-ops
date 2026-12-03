@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-04-open-dog-new-cat",
+  "series": "First week home",
+  "plate": "brand/photo/2026-10-19-campaign-bank/pack/dog-cat-together.jpg",
+  "focus": [
+    62,
+    72
+  ],
+  "push": [
+    1.85,
+    1.25
+  ],
+  "panel": 760,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "Will my dog get along with a new cat?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "They can. Start them apart.",
+      "size": "hero",
+      "foot": "Source: Blue Cross (UK)."
+    },
+    {
+      "t": 7.4,
+      "ground": "cream",
+      "headline": "In PawVeda’s My Pack, each answer is about that one pet.",
+      "body": "Send this to whoever’s bringing a cat home to a dog."
+    }
+  ],
+  "reveal": [
+    1.2,
+    2.4
+  ],
+  "pan": [
+    [
+      28,
+      7
+    ],
+    [
+      -9,
+      0
+    ]
+  ],
+  "banked_reason": "Banked 3 Dec 21:41 run. Sources read this run: Blue Cross (UK), 'Introducing dogs and cats' (updated 22 May 2023): 'it is best to keep them separate at first', 'a spare room is ideal', 'delay the pets from meeting for a few days or even a week', 'if introduced carefully, they can actually get on extremely well'; International Cat Care, 'Introducing cats and dogs' (updated 26 Sep 2025). Writer's check: the answer body ran into the wordmark (cut to one line), the cat's face was clipped at the right edge (reframed), 'Often' was a frequency neither source states (changed to 'They can'). Pass 2 (independent) FAIL 1: F1, the dog's head ~15% of frame height in the two-shot; source line, wordmark and badge under 30 px cap height; 'Source: Blue Cross' reads in India as Blue Cross of India. Rewritten once: kit foot, wordmark and badge to 44 px and a new 'reveal' camera move with 'pan' (opens at 1.85x on the dog, pulls back to the two-shot 1.2-2.4 s), 'Source: Blue Cross (UK).', answer 'They can. Start them apart.' Fresh pass 2 FAIL 2: hero line breaks 'They can. Start / them apart.' and 'Will my dog get / along with / a new cat?' split the sentence and 'get along'; 'each answer is about that one pet' under a 'THE ANSWER' badge implies conversational Pawzitiv chat answers behaviour questions, which 06 still frames as 'coming to PawVeda'. Second fail, so banked. Plate pack/dog-cat-together is clean at the faces (both critics); defects to know: a torn flap on the right sofa cushion, the cat's tail reads as growing from the dog's back when the cat is cropped at 0-1.2 s, a wall calendar with AI lettering (crop it). A rebuild needs: breaks 'They can. / Start them apart.' and 'Will my dog / get along with / a new cat?', a PawVeda line without 'answer' (e.g. 'In PawVeda's My Pack, dog and cat each have their own record.'), an opening push ~1.6-1.7 so the cat's body reads at 0 s."
+}
