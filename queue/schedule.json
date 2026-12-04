@@ -2096,7 +2096,7 @@
   ],
   "first_comment": "Tag the person in your building group who always answers first.",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS on pass 2 (independent critic, 1 Dec ~01:30 IST)",
   "hook": "Four answers. One band.",
