@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-05-open-cat-water-bowl",
+  "series": "First week home",
+  "plate": "brand/photo/2026-10-19-campaign-bank/pack/cat-drinking-bowl.jpg",
+  "focus": [
+    30,
+    100
+  ],
+  "push": [
+    1.22,
+    1.26
+  ],
+  "panel": 760,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "Where should my cat’s water bowl go?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "Away from her food bowl.",
+      "size": "hero",
+      "foot": "Source: Cats Protection (UK)."
+    },
+    {
+      "t": 7.4,
+      "ground": "cream",
+      "headline": "PawVeda Academy: 11 reward-based modules for cats.",
+      "body": "Send this to whoever fills her water bowl."
+    }
+  ],
+  "banked_reason": "Banked 4 Dec 09:41 run. Source read this run: Cats Protection (UK), blog 'Behaviour focus: drinking water' (21 Aug 2015, Behaviour Manager Nicky Trevorrow): 'Many people tend to put their cat's food bowl next to their water bowl.'; 'cats would actually prefer to drink away from their food bowl'; 'ensure that water bowls and food bowls are placed away from each other and away from the litter tray'. PawVeda fact: Academy, 21 reward-based modules (10 dog, 11 cat), 01. Writer's check: push 1.18 left the bowl base in the bottom 340 px (focus 30/100, push 1.22-1.26 lifts it to ~y 1585, face ~26% of frame); '11 / reward-based' widow fixed. Pass 2 (independent) FAIL 1: alt text said 'kitchen floor' but the crop shows no kitchen. Rewritten once: alt 'tiled floor', forward 'whoever keeps her bowls side by side' -> 'whoever fills her water bowl' (critic's tone note), caption quote made verbatim. Fresh pass 2 FAIL 2: body line broke 'Send this to whoever fills her / water bowl.' (a non-breaking space bound 'water bowl.' and stranded 'her'; the kit's body measure is 32ch, ~690 px, narrower than the headline). Everything else passed on both reads: no hard fails, face clean, F1 ~27%. A rebuild needs only: body 'Send this to whoever / fills her water bowl.' (nbsp inside 'fills her water bowl.'), and a tighter PawVeda line if one exists (both critics: the Academy line is bolted on)."
+}
