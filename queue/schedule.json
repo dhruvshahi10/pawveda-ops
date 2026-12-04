@@ -2133,7 +2133,7 @@
   "alt": [],
   "first_comment": "What time does yours start waiting? Just the time.",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS (pass 2 re-gate after rewrite, independent critic, re-read frames 0/1/3 s + timeline + caption.txt + UPLOAD.md, 28 Nov): the strip now ends at 2.8 s (reel.json t1 = 2.8; pixel check confirms it drops between 2.7 and 2.8 s), and frame-3s shows the steel bowl beside her, so F3 is yes. No hard fails; F1-F6 S1-S3 B1 yes.",
   "hook": "7:40 every evening. She knows his scooter.",
