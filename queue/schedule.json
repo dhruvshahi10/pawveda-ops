@@ -2035,7 +2035,7 @@
   ],
   "caption": "",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
