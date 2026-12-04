@@ -34,6 +34,7 @@ Output: `../media/<id>/reel.mp4` (1080x1920, H.264, -14 LUFS, true peak under -1
 - `ground: "cocoa"` is the answer (03: cream is the world, cocoa is the AI). Bands `danger`, `warn`, `ok` are triage
   colours only; anything else is `neutral` (terracotta).
 - Put beat cuts off whole seconds (2.5, 5.9, 9.2) so the 3 s gate frame never lands on a blank cut.
+- `push` is `[start, end]`: the kit tweens to start+0.06 inside the first second, then to `end` over the rest. Keep `end` at least start+0.1, or the picture stalls and drifts back out (found 4 Dec 2026). With `reveal`, `push[1]` is the pulled-out scale.
 - `footage` instead of `plate` uses a real clip (for example from the Drive inbox), muted under the sound bed.
 
 ## What it is made of

@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-05-open-tick-check",
+  "series": "Check at home",
+  "plate": "brand/photo/2026-10-19-campaign-bank/signs/neck-skin-check.jpg",
+  "focus": [
+    55,
+    42
+  ],
+  "push": [
+    1.05,
+    1.1
+  ],
+  "panel": 760,
+  "duration": 13.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "Where do I check my dog for ticks?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "Under his collar, around his ears.",
+      "size": "hero",
+      "foot": "Source: US CDC."
+    },
+    {
+      "t": 6.4,
+      "ground": "cream",
+      "headline": "Found one? Ask your vet what’s next."
+    },
+    {
+      "t": 9.6,
+      "ground": "cream",
+      "headline": "PawVeda’s Vet Brief: one dated page for your vet.",
+      "body": "Send this to whoever walks him."
+    }
+  ],
+  "banked_reason": "Banked 4 Dec 21:41 run. Topic 'Where do I check my dog for ticks?', new series 'Check at home'. Sources read this run: US CDC 'Preventing Ticks on Pets' (15 May 2024) and PDF 'How to Check Your Pet for Ticks' (spots: in and around the ears, around the eyelids, under the collar, under the front legs, between the back legs, between the toes, around the tail; check daily, especially after time outdoors; remove a found tick right away; talk to your vet about tickborne diseases in your area); PetMD 'How to Check a Dog for Ticks' (Hannah Hart DVM, updated 27 Mar 2026). PawVeda fact: the Vet Brief, one dated page (01). Writer's check: beat 4 broke 'what / happened,' (rewritten to 'PawVeda's Vet Brief: / one dated page / for your vet.'). Pass 2 (independent) FAIL 1: caption said 'collar and ears first' and credited the order to the CDC, which ranks nothing. Rewritten once (order dropped; the two CDC sentences split). Fresh pass 2 FAIL 2: (a) S2: 'THE ANSWER' badge over 2 of the CDC's 7 spots reads as the whole answer, and 'around his ears' drops 'in and around'; (b) beat 3 'Found one? Ask your vet what's next.' implies waiting for the vet, while the CDC's next step is to remove it right away; (c) the camera push stalls: in the non-reveal branch the kit tweens to push[0]+0.06 in 1.2 s, then to push[1]; with push [1.05, 1.10] the picture slowly pulls OUT for 12.3 s. Rebuild note: badge '2 of 7 spots' or foot 'Source: US CDC. 5 more in the caption.'; headline 'Under his collar. In and around his ears.'; beat 3 'Found one? Ask your vet about tick diseases near you.'; push[1] at least push[0]+0.1 (e.g. [1.05, 1.16]); focus a little left so the muzzle clears Instagram's right-hand buttons; 'Send this reel to whoever walks him.' Plate signs/neck-skin-check is clean (no AI defect at the focal point on both reads); the backlit inner ear reads deep pink."
+}
