@@ -2173,7 +2173,7 @@
   "alt": [],
   "first_comment": "Has your lane dog ever joined a baraat? Yes or no.",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS (pass 2 re-gate after rewrite, independent critic, re-read frames 0/1/3 s + timeline + caption.txt + UPLOAD.md, 28 Nov): the My Pack line now reads 'one person who looks out for her can keep her record', so the shared-record implication is gone; picture unchanged; no hard fails; F1-F6 S1-S3 B1 yes.",
   "hook": "Baraat tonight. She's leading it.",
