@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-06-open-cold-night-bed",
+  "series": "The season",
+  "plate": "brand/photo/2026-10-19-campaign-bank/pack/winter-sofa-family.jpg",
+  "focus": [
+    58,
+    37
+  ],
+  "push": [
+    2.2,
+    2.35
+  ],
+  "panel": 760,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "Where should my dog sleep on cold nights?",
+      "size": "hero"
+    },
+    {
+      "t": 2.2,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "Off the floor, away from drafts.",
+      "size": "hero",
+      "foot": "Source: ASPCA."
+    },
+    {
+      "t": 6.4,
+      "ground": "cream",
+      "headline": "PawVeda's Today screen carries a seasonal note written for India.",
+      "body": "Send this to whoever decides where he sleeps."
+    }
+  ],
+  "banked": {
+    "date": "2026-12-05 (21:41 IST run)",
+    "why": "Failed pass 2 twice. First independent critic: S1, 'Send this to whoever shares the sofa with him' names only people whose dog is already off the floor, so the forward has no job; also the body line broke 'shares / the sofa with him'. Rewritten once: forward 'whoever decides where he sleeps', answer beat trimmed 5.2 -> 4.2 s, caption 'and shows what's due' (no 'next to', no 'your dog'), 'cosy' in the desk's own wording. Fresh critic: F1, face brow-to-jaw ~275 px (~14% of 1920); the ear-tip-to-chin height (~23%) is not the face; and S1, 'whoever' is not one specific person. No hard fails on either read; the plate's face is clean (both critics zoomed).",
+    "rebuild_note": "Topic is barred from rebuild by the task prompt. Lessons: F1 is now measured brow to jaw, not ear tip to chin (push ~3.1-3.3 on focus 60/38 for this plate); a forward names one role ('the one who puts him to bed at night'), not 'whoever'; a sleeping, three-quarter-from-behind face reads small."
+  }
+}
