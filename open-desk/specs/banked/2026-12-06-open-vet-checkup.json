@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-06-open-vet-checkup",
+  "series": "Vet basics",
+  "plate": "brand/photo/2026-09-19-bank/clinic/dog-on-table-v1.jpg",
+  "focus": [
+    46,
+    0
+  ],
+  "push": [
+    1.04,
+    1.14
+  ],
+  "panel": 860,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "How often does my adult dog need a check‑up?",
+      "size": "hero"
+    },
+    {
+      "t": 2.2,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "For adult dogs"
+      },
+      "headline": "At least once a year.",
+      "size": "hero",
+      "foot": "Source: Merck Veterinary Manual.",
+      "body": "Over 7–8 years old: more often."
+    },
+    {
+      "t": 7.4,
+      "ground": "cream",
+      "headline": "Bring PawVeda’s Vet Brief: his meds, symptoms and what he was exposed to outside, on one dated page.",
+      "body": "Send this to whoever takes him to the vet."
+    }
+  ],
+  "banked": {
+    "date": "2026-12-05 (09:41 IST run)",
+    "why": "Failed pass 2 twice. First independent critic: S2 (screen gave Merck's adult row without saying so), B1 ('his meds and symptoms on one dated page' is logo-swappable; environmental exposure cut), breaks 'How often does /' and 'to whoever / takes', alt text named a steel table and scrubs not visible in the crop, AAHA sentence dropped its qualifier. Rewritten once (badge 'For adult dogs', senior line, exposure back in, breaks reset, answer cut 2.5 -> 2.2 s so the source wipe completes before the 3 s gate frame). Fresh critic: 'Bring PawVeda's Vet Brief' / 'Take ... with you' tells the public to use a beta-only feature (hard fail on availability); 'Over 7-8 years old: more often' is a second, vaguer cadence line (S2); 'exposed to / outside' and 'Send this to / whoever' breaks; a hard-edged pale seam on the chest sits in view all 12.5 s and reads as a shaved or bandaged patch on a vet table.",
+    "rebuild_note": "Topic is barred from rebuild by the task prompt. Lessons: describe a PawVeda feature, never tell the viewer to use it ('PawVeda's Vet Brief puts ...'); a partial-list note uses the source's own words or a badge, not a paraphrased second number; check the plate's chest/body for AI seams, not only the face."
+  }
+}
