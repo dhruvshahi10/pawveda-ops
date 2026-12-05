@@ -1530,7 +1530,7 @@
   ],
   "caption": "",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS on re-check after one rewrite (fresh independent critic, 1 Dec ~01:10 IST); pass 2 and fixes in factory out/<id>/copy.md",
   "lane": "stories",
