@@ -134,6 +134,7 @@ def main(today=None):
         "story_replies": sum((r.get("replies") or 0) for r in story_rows),
         "story_follows": sum((r.get("follows") or 0) for r in story_rows),
         "publisher_first_comments_counted_out": own_first,
+        "reels_with_skip_rate": sum(1 for p in posts if p.get("type") == "reel" and p.get("reels_skip_rate") is not None),
     }
 
     # profile conversion: followers gained per 1,000 new views over the last 14 days, and whether the profile is set

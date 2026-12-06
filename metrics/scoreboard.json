@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-06T19:57:50.231942+00:00",
+ "built_at": "2026-12-06T20:38:04.465341+00:00",
  "today_ist": "2026-12-07",
  "followers": 9,
  "totals": {
@@ -162,6 +162,7 @@
   "story_replies": 0,
   "story_follows": 0,
   "publisher_first_comments_counted_out": 65,
+  "reels_with_skip_rate": 0,
   "follows_per_1000_views_14d": 0.09,
   "profile": "not read yet (insights reads it from 8 Dec)"
  }
