@@ -1571,7 +1571,9 @@
   "lane": "fun",
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-01-c-ai-cant-soften",
-  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning' (veto window waived for today's set, 00 28 Nov)"
+  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning' (veto window waived for today's set, 00 28 Nov)",
+  "fun_format": "Label Court",
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
  },
  {
   "id": "2026-12-01-waiting-close",
@@ -1726,7 +1728,9 @@
   "hook": "Ball not returned.",
   "lane": "fun",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-02-p-ball-not-returned"
+  "source_folder": "pawveda-content-factory/out/2026-12-02-p-ball-not-returned",
+  "fun_format": "her week",
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
  },
  {
   "id": "2026-12-02-story-04",
@@ -1921,7 +1925,9 @@
   "hook": "When did it start?",
   "lane": "fun",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-09-c-before-the-vet"
+  "source_folder": "pawveda-content-factory/out/2026-12-09-c-before-the-vet",
+  "fun_format": "one-picture laugh",
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
  },
  {
   "id": "2026-12-03-story-04",
@@ -2104,7 +2110,9 @@
   "hook": "Four answers. One band.",
   "lane": "fun",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-08-p-four-answers-one-band"
+  "source_folder": "pawveda-content-factory/out/2026-12-08-p-four-answers-one-band",
+  "fun_format": "this or that",
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
  },
  {
   "id": "2026-12-04-story-04",
@@ -2237,7 +2245,9 @@
   "hook": "Who looks out for her?",
   "lane": "fun",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-07-c-who-looks-out-for-her"
+  "source_folder": "pawveda-content-factory/out/2026-12-07-c-who-looks-out-for-her",
+  "fun_format": "Show The Working",
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
  },
  {
   "id": "2026-12-05-his-scooter-indoor",
@@ -2306,7 +2316,9 @@
   "hook": "Dear Santa, I'm a size: the guard's plastic chair.",
   "lane": "fun",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-15-t-dear-santa-chair"
+  "source_folder": "pawveda-content-factory/out/2026-12-15-t-dear-santa-chair",
+  "fun_format": "trend pick",
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
  },
  {
   "id": "2026-12-01-aunty-late-day",
@@ -2352,7 +2364,9 @@
   "hook": "The chai stall opens at 6. Her bench was taken at 5:50.",
   "lane": "fun",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-10-p-chai-stall-bench"
+  "source_folder": "pawveda-content-factory/out/2026-12-10-p-chai-stall-bench",
+  "fun_format": "meme dump",
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
  },
  {
   "id": "2026-12-02-aunty-late-night",
