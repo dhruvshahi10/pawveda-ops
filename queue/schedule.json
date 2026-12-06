@@ -2368,7 +2368,8 @@
   "fun_format": "meme dump",
   "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)",
   "first_comment_was": "Tag the person who's always first at your chai stall.",
-  "first_comment_note": "7 Dec 2026, overnight 10x pass 3: explicit ask removed (Instagram does not recommend posts that ask for a specific word or a tag); new comment passed an independent critic"
+  "first_comment_note": "7 Dec 2026, overnight 10x pass 3: explicit ask removed (Instagram does not recommend posts that ask for a specific word or a tag); new comment passed an independent critic",
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
  },
  {
   "id": "2026-12-02-aunty-late-night",
@@ -2412,7 +2413,8 @@
   "lane": "stories",
   "maker": "house",
   "segment": "2AM Desk (47 §5)",
-  "source_folder": "pawveda-content-factory/out/2026-12-08-stories-prod"
+  "source_folder": "pawveda-content-factory/out/2026-12-08-stories-prod",
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
  },
  {
   "id": "2026-12-02-story-02",
@@ -2430,7 +2432,8 @@
   "lane": "stories",
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-02-stories",
-  "reslotted": "2026-12-03: missed 2026-12-02 12:30 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-09 12:30 IST: the frame says 'Wednesday:', so it moves to the next Wednesday. Media, caption and gate result unchanged."
+  "reslotted": "2026-12-03: missed 2026-12-02 12:30 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-09 12:30 IST: the frame says 'Wednesday:', so it moves to the next Wednesday. Media, caption and gate result unchanged.",
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
  },
  {
   "id": "2026-12-09-story-desk",
@@ -2448,7 +2451,8 @@
   "lane": "stories",
   "maker": "house",
   "segment": "2AM Desk (47 §5)",
-  "source_folder": "pawveda-content-factory/out/2026-12-09-stories-prod"
+  "source_folder": "pawveda-content-factory/out/2026-12-09-stories-prod",
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
  },
  {
   "id": "2026-12-10-story-desk",
@@ -2466,7 +2470,8 @@
   "lane": "stories",
   "maker": "house",
   "segment": "2AM Desk (47 §5)",
-  "source_folder": "pawveda-content-factory/out/2026-12-10-stories-prod"
+  "source_folder": "pawveda-content-factory/out/2026-12-10-stories-prod",
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
  },
  {
   "id": "2026-12-11-story-desk",
@@ -2484,7 +2489,8 @@
   "lane": "stories",
   "maker": "house",
   "segment": "2AM Desk (47 §5)",
-  "source_folder": "pawveda-content-factory/out/2026-12-11-stories-prod"
+  "source_folder": "pawveda-content-factory/out/2026-12-11-stories-prod",
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
  },
  {
   "id": "2026-12-13-story-desk",
@@ -2502,6 +2508,7 @@
   "lane": "stories",
   "maker": "house",
   "segment": "2AM Desk (47 §5)",
-  "source_folder": "pawveda-content-factory/out/2026-12-13-stories-prod"
+  "source_folder": "pawveda-content-factory/out/2026-12-13-stories-prod",
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
  }
 ]
