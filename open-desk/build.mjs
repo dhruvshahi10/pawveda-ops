@@ -92,8 +92,8 @@ html,body{width:${W}px;height:${H}px;overflow:hidden;background:var(--cream)}
 .cocoa .eyebrow{color:var(--cream-hero)}
 .headline{font:600 72px/1.15 "Fraunces";letter-spacing:-.01em;max-width:30ch}
 .headline.hero{font-size:104px}
-.body{font:400 44px/1.4 "Lexend";max-width:32ch}
-.foot{font:400 44px/1.4 "Lexend";color:var(--ink-soft)}
+.body{font:400 48px/1.4 "Lexend";max-width:32ch}
+.foot{font:400 48px/1.4 "Lexend";color:var(--ink-soft)}
 .cocoa .foot{color:var(--sand)}
 .badge{align-self:flex-start;font:500 44px/1 "Lexend";letter-spacing:.06em;text-transform:uppercase;padding:14px 26px;border-radius:999px;color:var(--cream-hero);background:var(--terracotta)}
 .band-danger{background:var(--danger)}.band-warn{background:var(--warn)}.band-ok{background:var(--ok)}

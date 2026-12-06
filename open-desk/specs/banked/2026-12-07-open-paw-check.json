@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-07-open-paw-check",
+  "series": "Check at home",
+  "plate": "brand/photo/2026-10-19-campaign-bank/_derived/paw-pads-check-flip.jpg",
+  "focus": [
+    8,
+    55
+  ],
+  "push": [
+    1.75,
+    1.85
+  ],
+  "panel": 720,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "How often should I check my dog’s paws?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "Every day.",
+      "size": "hero",
+      "foot": "Source: PetMD vet Dr Barri Morrison."
+    },
+    {
+      "t": 5.4,
+      "ground": "cocoa",
+      "headline": "Found a crack that bleeds?",
+      "body": "It’s one of PetMD’s signs to see a vet as soon as possible."
+    },
+    {
+      "t": 8.4,
+      "ground": "cream",
+      "headline": "PawVeda sorts a symptom by urgency, and its AI can’t soften an emergency.",
+      "body": "Send this to your dog’s walker."
+    }
+  ],
+  "drift": 1.5,
+  "banked": {
+    "date": "2026-12-06 (21:41 IST run)",
+    "why": "Failed pass 2 twice. First (independent) FAIL: caption put AQI in the present tense next to SafeWalk (live environmental feeds are 'coming to PawVeda', 06); the SafeWalk pavement-temperature line was logo-swappable and bolted on (indoor rug, no walk; heat in a December post); the vet card named one of PetMD's five see-a-vet signs without saying the list is partial; the dog's nose sat under Instagram's right-hand button rail; a tiny dark speck on the held pad read as blood under 'crack that bleeds'; 'pavement / temperature' split; caption paraphrases softened PetMD ('a lot of licking') and the vet line said 'your dog'. Rewrite: plate mirrored and the speck retouched (_derived/paw-pads-check-flip.jpg) so the face sits left, clear of the rail; vet card 'It's one of PetMD's signs to see a vet as soon as possible'; B1 changed to triage with the can't-soften clause; kit body and foot 44 -> 48 px; caption quotes fixed. Fresh pass 2 FAIL (blocking, one item): the on-screen line 'its AI can't soften an emergency' dropped 'verdict', which misstates 01 and reads as a limitation, and 'sorts a symptom by urgency' alone is logo-swappable; 'can't / soften' split across lines. Non-blocking notes: the forward sits under the product line so it reads as sharing an advert; the limp, half-closed-eye dog beside 'bleeds' and 'emergency' is borderline; the push 1.75 -> 1.85 is weak motion.",
+    "rebuild_note": "Close to passing; every check but B1 and one line break passed on the second read. Rebuild with beat 3 'PawVeda sorts a symptom by urgency. / Its AI can't soften / an emergency verdict.' (break set by hand) and move the forward onto the vet card or the answer beat so it passes on the paw check, not the product line. Sources (PetMD, Barri J. Morrison DVM, 14 Nov 2024; ASPCA Cold Weather Safety Tips) read 6 Dec 2026. Framing that works: plate _derived/paw-pads-check-flip.jpg, panel 720, focus 8/55, push 1.75 -> 1.85, drift 1.5 (brow to jaw ~400 px, 21%; held paw ends ~y1560)."
+  }
+}
