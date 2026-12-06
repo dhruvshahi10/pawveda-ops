@@ -9,7 +9,7 @@ Replies Dhruv approves in the Review Room arrive in queue/outbox.json and are se
 """
 import json, os, re
 import requests
-from common import load, save, now, log, graph, GraphError, IG_ID, DRY
+from common import load, save, now, log, graph, GraphError, IG_ID, DRY, parse
 
 KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
 MODEL = os.environ.get("REPLY_MODEL", "claude-haiku-5-5")
@@ -104,12 +104,19 @@ def send_keyword_dm(cid, kw, state, entry):
 
 def send_outbox(state):
     outbox = load("queue/outbox.json", [])
+    # a held comment that was itself a reply (under our first comment) is answered under the top-level comment, by name
+    where = {h.get("comment_id"): h for h in load("state/held.json", [])}
     sent_any = False
     for item in outbox:
         if item.get("sent_at") or not item.get("message") or not item.get("comment_id"):
             continue
+        h = where.get(item["comment_id"], {})
+        target = h.get("reply_to") or item["comment_id"]
+        message = item["message"]
+        if h.get("under_our_question") and h.get("username") and not message.startswith("@"):
+            message = f"@{h['username']} {message}"
         try:
-            r = graph("POST", f"{item['comment_id']}/replies", json_body={"message": item["message"]})
+            r = graph("POST", f"{target}/replies", json_body={"message": message})
             item["sent_at"] = now().isoformat()
             item["reply_id"] = r.get("id")
             state["replied"][item["comment_id"]] = {"by": "dhruv-approved", "at": item["sent_at"], "text": item["message"]}
@@ -138,19 +145,38 @@ def main():
     for m in media:
         try:
             cs = graph("GET", f"{m['id']}/comments",
-                       {"fields": "id,text,username,timestamp,replies{id,username,text}", "limit": 50}).get("data", [])
+                       {"fields": "id,text,username,timestamp,replies{id,username,text,timestamp}", "limit": 50}).get("data", [])
         except GraphError as e:
             log("comments read failed", m["id"], e)
             continue
+        # Fixed 7 Dec 2026 (overnight 10x, doc 50 pass 4): the publisher's own first comment asks a question, and people
+        # answer it as a reply under that comment. The old loop skipped our own comment and everything under it, so every
+        # answer to our question went unseen: never replied to, and a health reply there never held for Dhruv.
+        items = []
         for c in cs:
+            own_top = (c.get("username") or "").lower() == my_name
+            thread = (c.get("replies") or {}).get("data", [])
+            if own_top:
+                for r in thread:
+                    if (r.get("username") or "").lower() == my_name:
+                        continue
+                    later_ours = [x for x in thread if (x.get("username") or "").lower() == my_name
+                                  and (x.get("timestamp") or "") > (r.get("timestamp") or "")
+                                  and ("@" + (r.get("username") or "").lower()) in (x.get("text") or "").lower()]
+                    items.append({"c": r, "parent": c["id"], "mention": True, "ours": later_ours})
+            else:
+                ours = [r for r in thread if (r.get("username") or "").lower() == my_name]
+                items.append({"c": c, "parent": c["id"], "mention": False, "ours": ours})
+        for it in items:
+            c = it["c"]
             cid = c["id"]
-            if cid in state["seen"] or (c.get("username") or "").lower() == my_name:
+            if cid in state["seen"]:
                 continue
-            ours = [r for r in (c.get("replies") or {}).get("data", []) if (r.get("username") or "").lower() == my_name]
             text = c.get("text") or ""
             entry = {"comment_id": cid, "media_id": m["id"], "permalink": m.get("permalink"), "username": c.get("username"),
-                     "text": text, "at": c.get("timestamp")}
-            if ours:
+                     "text": text, "at": c.get("timestamp"), "reply_to": it["parent"],
+                     "under_our_question": it["mention"]}
+            if it["ours"]:
                 state["seen"][cid] = "already-replied"
                 continue
             if LINKY.search(text):
@@ -165,8 +191,16 @@ def main():
                 held.append(entry)
                 state["seen"][cid] = "held"
                 continue
-            decision = ask_model(text, m.get("caption") or "")
             health = bool(HEALTH.search(text))
+            # a late answer to a weeks-old comment reads as a bot: older than 7 days is logged, not answered (health still held)
+            try:
+                stale = (now() - parse(c.get("timestamp") or "")).days > 7
+            except Exception:
+                stale = False
+            if stale and not health:
+                state["seen"][cid] = "stale"
+                continue
+            decision = ask_model(text, m.get("caption") or "")
             if health or not decision or decision.get("action") == "hold":
                 entry["draft"] = (decision or {}).get("reply", "")
                 entry["category"] = "health" if health else (decision or {}).get("category", "unsure")
@@ -184,10 +218,12 @@ def main():
                 held.append(entry)
                 state["seen"][cid] = "held"
                 continue
+            # Instagram threads are one level deep: an answer to a reply goes under the top-level comment, addressed by name
+            message = (f"@{c.get('username')} " if it["mention"] and c.get("username") else "") + reply
             try:
-                r = graph("POST", f"{cid}/replies", json_body={"message": reply})
+                r = graph("POST", f"{it['parent']}/replies", json_body={"message": message})
                 state["seen"][cid] = "replied"
-                state["replied"][cid] = {"by": "auto", "at": now().isoformat(), "text": reply, "reply_id": r.get("id"), "comment": text}
+                state["replied"][cid] = {"by": "auto", "at": now().isoformat(), "text": message, "reply_id": r.get("id"), "comment": text}
                 replies_sent += 1
                 log("auto-replied", cid)
             except GraphError as e:
