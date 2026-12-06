@@ -1551,7 +1551,7 @@
   "alt": [],
   "first_comment": "Who does your lane dog wait for? One word.",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS (pass 2, independent critic, frames 0/1/3 s + timeline, 28 Nov): no hard fails; F1-F6 S1-S3 B1 yes (F6 is marginal: only a small head shift 0->1 s).",
   "hook": "Her aunty is late today. She's not leaving.",
