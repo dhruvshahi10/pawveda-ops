@@ -62,7 +62,7 @@ def main():
     if DRY:
         log("DRY RUN: insights idle")
         return
-    acct = graph("GET", "me", {"fields": "username,followers_count,follows_count,media_count"})
+    acct = graph("GET", "me", {"fields": "username,name,biography,website,followers_count,follows_count,media_count"})
     media = all_media("id,caption,media_type,media_product_type,permalink,timestamp")
     rows = []
     for m in media:

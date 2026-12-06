@@ -33,4 +33,4 @@ Views per day, last 7 days: **935** (14 days: 826). At that rate the account end
 | story_video/house | 1 | 0 | None | None |
 | story_video/stories | 18 | 0 | None | None |
 
-**Measurement health:** 88 of 93 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 29 of 29; stories with any number 0 of 18 logged (read from the API since 7 Dec: 0, replies 0, follows 0).
+**Measurement health:** 88 of 93 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 29 of 29; stories with any number 0 of 18 logged (read from the API since 7 Dec: 0, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.09. Profile: not read yet (insights reads it from 8 Dec).

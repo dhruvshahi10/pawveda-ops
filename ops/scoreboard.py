@@ -136,6 +136,13 @@ def main(today=None):
         "publisher_first_comments_counted_out": own_first,
     }
 
+    # profile conversion: followers gained per 1,000 new views over the last 14 days, and whether the profile is set
+    f14 = next((c for c in cum if c[0] >= (today - dt.timedelta(days=14)).isoformat()), None)
+    if f14 and cum and cum[-1][1] > f14[1] and f14[2] is not None and cum[-1][2] is not None:
+        health["follows_per_1000_views_14d"] = round(1000 * (cum[-1][2] - f14[2]) / (cum[-1][1] - f14[1]), 2)
+    health["profile"] = {"name": acct.get("name"), "bio_set": bool(acct.get("biography")), "link": acct.get("website")} \
+        if "biography" in acct or "website" in acct else "not read yet (insights reads it from 8 Dec)"
+
     cps = []
     best_views = max((p.get("views") or 0) for p in posts) if posts else 0
     best_reach = max((p.get("reach") or 0) for p in posts) if posts else 0
@@ -183,7 +190,9 @@ def main(today=None):
           f"reels in the last 14 days with a written prediction {health['reels_14d_with_prediction']} of {health['reels_14d_logged']}; "
           f"stories with any number {health['stories_with_any_number']} of {health['stories_logged']} logged "
           f"(read from the API since 7 Dec: {health['stories_read_from_api']}, replies {health['story_replies']}, "
-          f"follows {health['story_follows']}).", ""]
+          f"follows {health['story_follows']}). "
+          f"Followers per 1,000 new views, last 14 days: {health.get('follows_per_1000_views_14d')}. "
+          f"Profile: {health['profile']}.", ""]
     open(os.path.join(ROOT, "metrics", "SCOREBOARD.md"), "w", encoding="utf-8").write("\n".join(L))
     print(f"scoreboard: views {tot['views']:,} ({bar['views']['pct']}%), comments by people {tot['comments_by_people']}, "
           f"shares {tot['shares']}, reel days queued {reel_days}, projection {proj:,}")
