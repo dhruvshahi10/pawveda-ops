@@ -2,6 +2,8 @@ name: shorts-kit
 # Run by hand (Actions → shorts-kit → Run workflow). Builds the YouTube Shorts test kit:
 # youtube/KIT.md is committed; the videos come as one artifact named "shorts-kit" on the run page.
 on:
+  push:
+    paths: ["youtube/REQUEST"]   # the house rebuilds the kit by editing this file
   workflow_dispatch:
     inputs:
       how_many:
@@ -25,7 +27,7 @@ jobs:
       - env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          HOW_MANY: ${{ inputs.how_many }}
+          HOW_MANY: ${{ inputs.how_many || '5' }}
         run: python ops/shorts_kit.py
       - uses: actions/upload-artifact@v4
         with:
