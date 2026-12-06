@@ -2356,7 +2356,7 @@
   "alt": [
    "An AI-generated black-and-tan indie dog rests her chin on a wooden bench at a roadside chai stall in the early morning. Caption: The chai stall opens at 6. Her bench was taken at 5:50."
   ],
-  "first_comment": "Tag the person who's always first at your chai stall.",
+  "first_comment": "What do the regulars at your chai stall call the dog who beats them to the bench?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -2366,7 +2366,9 @@
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-10-p-chai-stall-bench",
   "fun_format": "meme dump",
-  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)",
+  "first_comment_was": "Tag the person who's always first at your chai stall.",
+  "first_comment_note": "7 Dec 2026, overnight 10x pass 3: explicit ask removed (Instagram does not recommend posts that ask for a specific word or a tag); new comment passed an independent critic"
  },
  {
   "id": "2026-12-02-aunty-late-night",
@@ -2378,7 +2380,7 @@
   ],
   "caption": "Do street dogs wait for the same person every day?\n\nRani does. The aunty on the first floor has looked out for her since October, and PawVeda's My Pack can hold a community dog, so she can keep Rani's record.\n\nThe dog is AI-generated; it isn't a real pet. The people are AI-generated too.\n\n#IndieDogs #StreetDogsOfIndia #DesiPets #PawVeda",
   "alt": [],
-  "first_comment": "Who does your lane dog wait for? One word.",
+  "first_comment": "Who does your lane dog wait up for?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -2390,7 +2392,9 @@
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach within 30% of arm 1",
   "thumb_offset_ms": 600,
-  "reslotted": "2026-12-03: missed 2026-12-02 13:00 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-07 19:00 IST: T-B arm 2; same slot time the day after arm 1, as the test was built. Media, caption and gate result unchanged."
+  "reslotted": "2026-12-03: missed 2026-12-02 13:00 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-07 19:00 IST: T-B arm 2; same slot time the day after arm 1, as the test was built. Media, caption and gate result unchanged.",
+  "first_comment_was": "Who does your lane dog wait for? One word.",
+  "first_comment_note": "7 Dec 2026, overnight 10x pass 3: explicit ask removed (Instagram does not recommend posts that ask for a specific word or a tag); new comment passed an independent critic"
  },
  {
   "id": "2026-12-08-story-desk",
