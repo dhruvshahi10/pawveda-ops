@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-06T21:13:42.340297+00:00",
+ "built_at": "2026-12-06T21:53:49.178835+00:00",
  "today_ist": "2026-12-07",
  "followers": 9,
  "totals": {
@@ -182,6 +182,15 @@
   "publisher_first_comments_counted_out": 65,
   "reels_with_skip_rate": 0,
   "follows_per_1000_views_14d": 0.09,
-  "profile": "not read yet (insights reads it from 8 Dec)"
+  "profile": "not read yet (insights reads it from 8 Dec)",
+  "comment_desk": {
+   "seen": 0,
+   "auto_replied": 0,
+   "held_waiting": 0,
+   "dm": {
+    "ok": null,
+    "meaning": "DM desk has not run yet"
+   }
+  }
  }
 }

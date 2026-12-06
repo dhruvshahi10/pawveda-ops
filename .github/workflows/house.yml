@@ -53,6 +53,14 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DRY_RUN: ${{ inputs.dry_run && 'true' || '' }}
         run: python ops/comments.py
+      - name: DM counter (read-only; counts only, the repo is public)
+        if: always()
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          DRY_RUN: ${{ inputs.dry_run && 'true' || '' }}
+        run: python ops/dms.py
       - name: Save state
         if: always()
         run: |

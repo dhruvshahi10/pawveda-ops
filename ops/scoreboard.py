@@ -151,6 +151,13 @@ def main(today=None):
     health["profile"] = {"name": acct.get("name"), "bio_set": bool(acct.get("biography")), "link": acct.get("website")} \
         if "biography" in acct or "website" in acct else "not read yet (insights reads it from 8 Dec)"
 
+    # the comment desk and DM desk, so a blind desk shows up (pass 4: it had seen nothing since 20 Oct and no one knew)
+    cstate = load("state/comments.json", {"seen": {}, "replied": {}})
+    heldl = load("state/held.json", [])
+    health["comment_desk"] = {"seen": len(cstate.get("seen", {})), "auto_replied": sum(1 for v in cstate.get("replied", {}).values() if v.get("by") == "auto"),
+                              "held_waiting": sum(1 for h in heldl if h.get("status") == "held"),
+                              "dm": load("state/dm_status.json", {"ok": None, "meaning": "DM desk has not run yet"})}
+
     cps = []
     best_views = max((p.get("views") or 0) for p in posts) if posts else 0
     best_reach = max((p.get("reach") or 0) for p in posts) if posts else 0
@@ -204,7 +211,10 @@ def main(today=None):
           f"(read from the API since 7 Dec: {health['stories_read_from_api']}, replies {health['story_replies']}, "
           f"follows {health['story_follows']}). "
           f"Followers per 1,000 new views, last 14 days: {health.get('follows_per_1000_views_14d')}. "
-          f"Profile: {health['profile']}.", ""]
+          f"Profile: {health['profile']}. "
+          f"Comment desk: {health['comment_desk']['seen']} comments by people seen, {health['comment_desk']['auto_replied']} answered, "
+          f"{health['comment_desk']['held_waiting']} held for Dhruv; DMs: "
+          f"{('readable, ' + str(health['comment_desk']['dm'].get('new_conversations_with_a_reply')) + ' new to answer in the app') if health['comment_desk']['dm'].get('ok') else health['comment_desk']['dm'].get('meaning') or health['comment_desk']['dm'].get('error')}.", ""]
     open(os.path.join(ROOT, "metrics", "SCOREBOARD.md"), "w", encoding="utf-8").write("\n".join(L))
     print(f"scoreboard: views {tot['views']:,} ({bar['views']['pct']}%), comments by people {tot['comments_by_people']}, "
           f"shares {tot['shares']}, reel days queued {reel_days}, projection {proj:,}")

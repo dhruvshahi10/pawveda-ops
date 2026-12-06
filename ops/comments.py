@@ -111,6 +111,9 @@ def send_outbox(state):
         if item.get("sent_at") or not item.get("message") or not item.get("comment_id"):
             continue
         h = where.get(item["comment_id"], {})
+        if h.get("channel") == "dm":
+            item["error"] = "a DM: reply from the Instagram app (the API cannot send it yet)"
+            continue
         target = h.get("reply_to") or item["comment_id"]
         message = item["message"]
         if h.get("under_our_question") and h.get("username") and not message.startswith("@"):

@@ -35,4 +35,4 @@ Views per day, last 7 days: **935** (14 days: 826). At that rate the account end
 
 **Sends per 1,000 reach, all posts:** 0.19 (Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral).
 
-**Measurement health:** 88 of 93 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 29 of 29; stories with any number 0 of 18 logged (read from the API since 7 Dec: 0, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.09. Profile: not read yet (insights reads it from 8 Dec).
+**Measurement health:** 88 of 93 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 29 of 29; stories with any number 0 of 18 logged (read from the API since 7 Dec: 0, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.09. Profile: not read yet (insights reads it from 8 Dec). Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: DM desk has not run yet.
