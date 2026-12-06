@@ -1521,49 +1521,6 @@
   "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'"
  },
  {
-  "id": "2026-12-01-story-02",
-  "day": 47,
-  "slot": "2026-12-05T12:30:00+05:30",
-  "kind": "story_video",
-  "media": [
-   "media/2026-12-01-story-02/story.mp4"
-  ],
-  "caption": "",
-  "trial": false,
-  "status": "published",
-  "hold_reason": null,
-  "critique": "PASS on re-check after one rewrite (fresh independent critic, 1 Dec ~01:10 IST); pass 2 and fixes in factory out/<id>/copy.md",
-  "lane": "stories",
-  "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-01-stories",
-  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'",
-  "reslotted": "2026-12-03: missed 2026-12-01 12:30 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-05 12:30 IST: first empty 12:30 story slot at least 12 h away; the frame names no weekday. Media, caption and gate result unchanged."
- },
- {
-  "id": "2026-12-01-aunty-late-day",
-  "day": 48,
-  "slot": "2026-12-06T19:00:00+05:30",
-  "kind": "reel",
-  "media": [
-   "media/2026-12-01-aunty-late-day/reel.mp4"
-  ],
-  "caption": "Do street dogs wait for the same person every day?\n\nRani does. The aunty on the first floor has looked out for her since October, and PawVeda's My Pack can hold a community dog, so she can keep Rani's record.\n\nThe dog is AI-generated; it isn't a real pet. The people are AI-generated too.\n\n#IndieDogs #StreetDogsOfIndia #DesiPets #PawVeda",
-  "alt": [],
-  "first_comment": "Who does your lane dog wait for? One word.",
-  "trial": false,
-  "status": "published",
-  "hold_reason": null,
-  "critique": "PASS (pass 2, independent critic, frames 0/1/3 s + timeline, 28 Nov): no hard fails; F1-F6 S1-S3 B1 yes (F6 is marginal: only a small head shift 0->1 s).",
-  "hook": "Her aunty is late today. She's not leaving.",
-  "top5": false,
-  "source_folder": "pawveda-content-factory/out/2026-12-01-aunty-late-day",
-  "made": "2026-11-28",
-  "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
-  "predicted": "reach 300-900",
-  "thumb_offset_ms": 600,
-  "reslotted": "2026-12-03: missed 2026-12-01 13:00 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-06 19:00 IST: T-B arm 1; first empty feed slot at least 12 h away. Media, caption and gate result unchanged."
- },
- {
   "id": "2026-12-01-story-03",
   "day": 43,
   "slot": "2026-12-01T15:45:00+05:30",
@@ -1704,46 +1661,33 @@
   "source_folder": "pawveda-content-factory/out/2026-12-02-stories"
  },
  {
-  "id": "2026-12-02-story-02",
-  "day": 51,
-  "slot": "2026-12-09T12:30:00+05:30",
-  "kind": "story_video",
-  "media": [
-   "media/2026-12-02-story-02/story.mp4"
-  ],
-  "caption": "",
-  "trial": false,
-  "status": "scheduled",
-  "hold_reason": null,
-  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
-  "lane": "stories",
-  "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-02-stories",
-  "reslotted": "2026-12-03: missed 2026-12-02 12:30 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-09 12:30 IST: the frame says 'Wednesday:', so it moves to the next Wednesday. Media, caption and gate result unchanged."
- },
- {
-  "id": "2026-12-02-aunty-late-night",
-  "day": 49,
-  "slot": "2026-12-07T19:00:00+05:30",
+  "id": "2026-12-02-open-cat-dahi",
+  "day": 44,
+  "slot": "2026-12-02T09:30:00+05:30",
   "kind": "reel",
   "media": [
-   "media/2026-12-02-aunty-late-night/reel.mp4"
+   "media/2026-12-02-open-cat-dahi/reel.mp4"
   ],
-  "caption": "Do street dogs wait for the same person every day?\n\nRani does. The aunty on the first floor has looked out for her since October, and PawVeda's My Pack can hold a community dog, so she can keep Rani's record.\n\nThe dog is AI-generated; it isn't a real pet. The people are AI-generated too.\n\n#IndieDogs #StreetDogsOfIndia #DesiPets #PawVeda",
-  "alt": [],
-  "first_comment": "Who does your lane dog wait for? One word.",
+  "caption": "Can my cat have dahi?\n\nBetter to skip it. Cornell's Feline Health Center says milk isn't generally recommended as a treat for cats, because many cats are lactose-intolerant and can develop stomach trouble from dairy products. Dahi is a dairy product.\n\nPawVeda helps you decide when to see a vet; it doesn't replace one. If your cat seems unwell after eating something, a vet is the right call.\n\nFor anything packaged, PawVeda's NutriLens reads the label for your cat, not a generic cat.\n\nSend this to whoever feeds her when you're out.\n\nSources: Cornell Feline Health Center (Cornell University College of Veterinary Medicine), \"Feeding Your Cat\"; ASPCA, \"People Foods to Avoid Feeding Your Pets\" (Milk/Dairy).\n\nThe cat and the kitchen in this video are AI-generated; the cat isn't a real pet.\n\n#CatsOfIndia #IndianCats #CatCare #PetParentsIndia",
+  "alt": [
+   "An AI-generated brown tabby cat sits on a kitchen counter by a window, head bowed towards a small steel bowl of dahi (curd) in front of her; a switched-off gas stove stands to the right. On-screen text: Can my cat have dahi? Then, on a dark brown panel: The answer: Better to skip it. Cornell's Feline Health Center: many cats are lactose-intolerant, and dairy can upset their stomach. Then: Packaged food? PawVeda's NutriLens reads the label for your cat. Send this to whoever feeds her."
+  ],
+  "first_comment": "Does your cat get a taste of dahi at home? Yes or no.",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
-  "critique": "PASS (pass 2, independent critic, frames 0/1/3 s + timeline, 28 Nov): no hard fails; F1-F6 S1-S3 B1 yes. Editorial note: caption, on-screen line and first comment are identical to 2026-12-01-aunty-late-day, posted the day before.",
-  "hook": "Her aunty is late today. She's not leaving.",
+  "critique": "PASS on pass 2 after one rewrite (fresh independent critic, frames 0/1/3/7/11/12.3 s, 1 Dec): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 legibility, safe zones and words-match all yes; vet line in caption (food-safety topic). Pass 1 (writer): first render put the dahi bowl in the bottom 340 px; re-framed (focus 56/82, push 1.40-1.46, panel 680) so the dahi sits above y 1580 and the face is ~19% of frame height; beat 4 body shortened to one line to clear the wordmark. First pass 2 (independent critic) FAILED S1: the forward ('whoever shares dahi') pointed at the person doing what the reel says to skip, and the alt text named a grille and two burners not in the crop. Rewritten once: forward 'whoever feeds her', NutriLens line bridged with 'Packaged food?', alt text corrected. Open Desk gate variant (24): F2, F3 waived. Sources read this run: Cornell Feline Health Center, 'Feeding Your Cat' (vet.cornell.edu), Treats: 'Milk is not generally recommended as a treat for cats, as many cats are lactose-intolerant' (cats can develop GI problems if fed dairy products); ASPCA, 'People Foods to Avoid Feeding Your Pets', Milk/Dairy: pets lack significant lactase; dairy can cause diarrhea or digestive upset.",
+  "hook": "Can my cat have dahi?",
   "top5": false,
-  "source_folder": "pawveda-content-factory/out/2026-12-02-aunty-late-night",
-  "made": "2026-11-28",
-  "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
-  "predicted": "reach within 30% of arm 1",
+  "source_folder": "pawveda-ops/open-desk/specs/2026-12-02-open-cat-dahi.json",
+  "made": "2026-12-01",
+  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits; first Open Desk reel with a cat (series 'Can my dog eat this?', cat question)",
+  "predicted": "reach 30-150; first frame: brown tabby on a kitchen counter, head bowed three-quarter over a steel katori of dahi, question on a cream panel above",
   "thumb_offset_ms": 600,
-  "reslotted": "2026-12-03: missed 2026-12-02 13:00 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-07 19:00 IST: T-B arm 2; same slot time the day after arm 1, as the test was built. Media, caption and gate result unchanged."
+  "desk": "open",
+  "series": "Can my dog eat this?",
+  "forward": "whoever feeds her when you're out",
+  "test": "open-desk"
  },
  {
   "id": "2026-12-02-story-03",
@@ -1857,6 +1801,35 @@
   "lane": "stories",
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-03-stories"
+ },
+ {
+  "id": "2026-12-03-open-puppy-vaccines",
+  "day": 45,
+  "slot": "2026-12-03T09:30:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-03-open-puppy-vaccines/reel.mp4"
+  ],
+  "caption": "When does my puppy need vaccines?\n\nMost puppies start their first vaccines at around 6–8 weeks old, then get a dose every 2–4 weeks until they're at least 16 weeks old. That's PetMD's schedule, and RSPCA Australia's, which follows the 2024 WSAVA vaccination guidelines. Your vet sets the exact dates and which vaccines your puppy gets.\n\nPawVeda helps you decide when to see a vet; it doesn't replace one. If your puppy seems unwell, a vet is the right call.\n\nPawVeda's health record starts every dog and cat with a species-default vaccine schedule, kept beside their vet visits.\n\nSend this to the friend who just brought a puppy home.\n\nSources: PetMD, \"Puppy and Dog Vaccinations: A Schedule for Every Life Stage\" (Monica Tarantino, DVM; reviewed by Brittany Kleszynski, DVM); RSPCA Australia Knowledgebase, \"What vaccinations should my dog receive?\"\n\nEverything in this video's picture is AI-generated, the puppy included; the puppy isn't a real pet.\n\n#PuppyCare #IndieDogs #NewPuppy #PuppyVaccination #PetParentsIndia",
+  "alt": [
+   "An AI-generated tan-and-white indie puppy sits in a cardboard box lined with a cream towel on a balcony, potted plants and a railing behind, looking up and to one side. On-screen text: When does my puppy need vaccines? Then, on a dark brown panel: The answer: From about 6–8 weeks old. Then every 2–4 weeks, till at least 16 weeks. Source: PetMD. Your vet sets the dates. Then: PawVeda’s health record comes with a dog vaccine schedule. Send this to a new puppy parent."
+  ],
+  "first_comment": "Did your puppy have a first vaccine before coming home? Yes or no.",
+  "trial": false,
+  "status": "published",
+  "hold_reason": null,
+  "critique": "PASS on pass 2 (fresh independent critic, frames 0/1/3/7/11/12.3 s, 2 Dec 09:41 run): no hard fails; F1 (marginal, head ~17% at push 1.85) F4 F5 F6 S1 S2 S3 B1, legibility (smallest 34 px), safe zones and words-match all yes; vet line in caption (vaccine topic). Pass 1 (writer): first render had beat 4's body running into the wordmark and the head ~15% of frame; beats 3-4 restructured, push raised 1.25 -> 1.85, focus 52/12 so the ear tip clears the card edge. Critic's non-blocking notes applied after the pass: push 1.95-2.01 (head ~19%, ear still inside the card), widowed 'dates.' fixed, curly apostrophe, disclosure widened to the whole picture. Critic's editorial note kept: the schedule itself is generic; only beat 4 is PawVeda's own. Open Desk gate variant (24): F2, F3 waived. Sources read this run: PetMD 'Puppy and Dog Vaccinations: A Schedule for Every Life Stage' (Monica Tarantino DVM, rev. Brittany Kleszynski DVM): 'Most puppies begin their first vaccinations around 6–8 weeks of age' ... 'every two to four weeks until a puppy is at least 16 weeks old'; RSPCA Australia Knowledgebase (based on 2024 WSAVA): first core vaccine at 6-8 weeks, booster every 2-4 weeks until at least 16 weeks.",
+  "hook": "When does my puppy need vaccines?",
+  "top5": false,
+  "source_folder": "pawveda-ops/open-desk/specs/2026-12-03-open-puppy-vaccines.json",
+  "made": "2026-12-02",
+  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits; first reel of the new series 'First week home' (added 2 Dec)",
+  "predicted": "reach 60-160; first frame: tan-and-white indie puppy in a towel-lined cardboard box on a balcony, face large and looking up, question on a cream panel above",
+  "thumb_offset_ms": 600,
+  "desk": "open",
+  "series": "First week home",
+  "forward": "the friend who just brought a puppy home",
+  "test": "open-desk"
  },
  {
   "id": "2026-12-03-story-02",
@@ -2007,6 +1980,35 @@
   "lane": "stories",
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-03-stories"
+ },
+ {
+  "id": "2026-12-03-open-litter-boxes",
+  "day": 45,
+  "slot": "2026-12-03T21:30:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-03-open-litter-boxes/reel.mp4"
+  ],
+  "caption": "How many litter boxes does my cat need?\n\nOne per cat, plus one extra. So a cat who lives alone needs two boxes, and two cats need three. That's the rule Dr Audrey Cook, a professor at Texas A&M's veterinary school, gives in its Pet Talk series, and the AAFP and ISFM house-soiling guidelines give the same count.\n\nPawVeda's My Pack gives every cat in the house her own health record, and every answer Pawzitiv gives is about that cat, not a generic one.\n\nSend this to the friend with two cats.\n\nSources: Texas A&M College of Veterinary Medicine & Biomedical Sciences, Pet Talk, \"A Guide To Litter Box Etiquette\" (Dr Audrey Cook, 2023); AAFP/ISFM Feline House-Soiling Guidelines (2014).\n\nEverything in this video's picture is AI-generated, the cat included; she isn't a real pet.\n\n#CatParentsIndia #IndianCats #LitterBox #CatCare #CatsOfIndia",
+  "alt": [
+   "An AI-generated tabby cat steps out of a grey litter tray in a tiled bathroom, litter scattered on the floor, a wall pipe and the edge of a bucket behind. On-screen text: How many litter boxes does my cat need? Then, on a dark brown panel: The answer: One per cat, plus one. Source: Texas A&M vet school. Then: PawVeda’s My Pack: one health record per cat. Send this to the friend with two cats."
+  ],
+  "first_comment": "Does your cat have more than one litter box? Yes or no.",
+  "trial": false,
+  "status": "published",
+  "hold_reason": null,
+  "critique": "PASS on pass 2 (fresh independent critic, frames 0/1/3/5/10 s and the full plate at 3x, 2 Dec 21:41 run): no hard fails; F1 (face ~24% of frame at 0 s) F4 F5 F6 S1 S2 S3 B1, legibility (smallest line ~30 px), safe zones and words-match all yes; no vet line needed (not a symptom, food-safety, medicine or emergency topic). First pass 2 (independent) FAIL: S2, the rule said twice on screen ('One per cat, plus one.' then 'One cat? Two boxes. Two cats? Three.'), and alt text named a tap outside the crop. Rewritten once: one answer beat, worked example kept to the caption, alt fixed, #NewKitten swapped; panel 700 -> 780 so the source foot clears the wordmark. Pass 1 (writer): first framing (push 1.9) hid the tray, so focus 64/56 at push 1.55-1.60 shows tray and face; 'Two / cats, three' line break and a widowed 'record.' fixed. Critic notes kept: the lifted far leg ends soft with no toes (away from the focal point); the source line sits at the 30 px floor. Open Desk gate variant (24): F2, F3 waived. Source read this run: Texas A&M VMBS Pet Talk 'A Guide To Litter Box Etiquette' (7 Sep 2023), Dr Audrey Cook: 'The house should have one box for each cat plus one extra, so two for one cat, three for two cats, and so on'; AAFP/ISFM Feline House-Soiling Guidelines (2014), already cited in factory out/2026-11-17-litter-box-apartments. PawVeda fact from 01: My Pack multi-pet first-class; every AI answer conditioned on the specific pet.",
+  "hook": "How many litter boxes does my cat need?",
+  "top5": false,
+  "source_folder": "pawveda-ops/open-desk/specs/2026-12-03-open-litter-boxes.json",
+  "made": "2026-12-02",
+  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits; series 'First week home', three beats (question, one answer, PawVeda line)",
+  "predicted": "reach 50-150; first frame: tabby cat stepping out of a grey litter tray in a tiled bathroom, face large and looking ahead, question on a cream panel above",
+  "thumb_offset_ms": 600,
+  "desk": "open",
+  "series": "First week home",
+  "forward": "the friend with two cats",
+  "test": "open-desk"
  },
  {
   "id": "2026-12-04-story-01",
@@ -2162,6 +2164,25 @@
   "source_folder": "pawveda-content-factory/out/2026-12-04-stories"
  },
  {
+  "id": "2026-12-01-story-02",
+  "day": 47,
+  "slot": "2026-12-05T12:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-01-story-02/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "published",
+  "hold_reason": null,
+  "critique": "PASS on re-check after one rewrite (fresh independent critic, 1 Dec ~01:10 IST); pass 2 and fixes in factory out/<id>/copy.md",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-01-stories",
+  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'",
+  "reslotted": "2026-12-03: missed 2026-12-01 12:30 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-05 12:30 IST: first empty 12:30 story slot at least 12 h away; the frame names no weekday. Media, caption and gate result unchanged."
+ },
+ {
   "id": "2026-12-05-baraat-leading",
   "day": 47,
   "slot": "2026-12-05T13:00:00+05:30",
@@ -2288,6 +2309,30 @@
   "source_folder": "pawveda-content-factory/out/2026-12-15-t-dear-santa-chair"
  },
  {
+  "id": "2026-12-01-aunty-late-day",
+  "day": 48,
+  "slot": "2026-12-06T19:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-01-aunty-late-day/reel.mp4"
+  ],
+  "caption": "Do street dogs wait for the same person every day?\n\nRani does. The aunty on the first floor has looked out for her since October, and PawVeda's My Pack can hold a community dog, so she can keep Rani's record.\n\nThe dog is AI-generated; it isn't a real pet. The people are AI-generated too.\n\n#IndieDogs #StreetDogsOfIndia #DesiPets #PawVeda",
+  "alt": [],
+  "first_comment": "Who does your lane dog wait for? One word.",
+  "trial": false,
+  "status": "published",
+  "hold_reason": null,
+  "critique": "PASS (pass 2, independent critic, frames 0/1/3 s + timeline, 28 Nov): no hard fails; F1-F6 S1-S3 B1 yes (F6 is marginal: only a small head shift 0->1 s).",
+  "hook": "Her aunty is late today. She's not leaving.",
+  "top5": false,
+  "source_folder": "pawveda-content-factory/out/2026-12-01-aunty-late-day",
+  "made": "2026-11-28",
+  "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
+  "predicted": "reach 300-900",
+  "thumb_offset_ms": 600,
+  "reslotted": "2026-12-03: missed 2026-12-01 13:00 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-06 19:00 IST: T-B arm 1; first empty feed slot at least 12 h away. Media, caption and gate result unchanged."
+ },
+ {
   "id": "2026-12-10-p-chai-stall-bench",
   "day": 49,
   "slot": "2026-12-07T16:00:00+05:30",
@@ -2310,90 +2355,135 @@
   "source_folder": "pawveda-content-factory/out/2026-12-10-p-chai-stall-bench"
  },
  {
-  "id": "2026-12-02-open-cat-dahi",
-  "day": 44,
-  "slot": "2026-12-02T09:30:00+05:30",
+  "id": "2026-12-02-aunty-late-night",
+  "day": 49,
+  "slot": "2026-12-07T19:00:00+05:30",
   "kind": "reel",
   "media": [
-   "media/2026-12-02-open-cat-dahi/reel.mp4"
+   "media/2026-12-02-aunty-late-night/reel.mp4"
   ],
-  "caption": "Can my cat have dahi?\n\nBetter to skip it. Cornell's Feline Health Center says milk isn't generally recommended as a treat for cats, because many cats are lactose-intolerant and can develop stomach trouble from dairy products. Dahi is a dairy product.\n\nPawVeda helps you decide when to see a vet; it doesn't replace one. If your cat seems unwell after eating something, a vet is the right call.\n\nFor anything packaged, PawVeda's NutriLens reads the label for your cat, not a generic cat.\n\nSend this to whoever feeds her when you're out.\n\nSources: Cornell Feline Health Center (Cornell University College of Veterinary Medicine), \"Feeding Your Cat\"; ASPCA, \"People Foods to Avoid Feeding Your Pets\" (Milk/Dairy).\n\nThe cat and the kitchen in this video are AI-generated; the cat isn't a real pet.\n\n#CatsOfIndia #IndianCats #CatCare #PetParentsIndia",
-  "alt": [
-   "An AI-generated brown tabby cat sits on a kitchen counter by a window, head bowed towards a small steel bowl of dahi (curd) in front of her; a switched-off gas stove stands to the right. On-screen text: Can my cat have dahi? Then, on a dark brown panel: The answer: Better to skip it. Cornell's Feline Health Center: many cats are lactose-intolerant, and dairy can upset their stomach. Then: Packaged food? PawVeda's NutriLens reads the label for your cat. Send this to whoever feeds her."
-  ],
-  "first_comment": "Does your cat get a taste of dahi at home? Yes or no.",
+  "caption": "Do street dogs wait for the same person every day?\n\nRani does. The aunty on the first floor has looked out for her since October, and PawVeda's My Pack can hold a community dog, so she can keep Rani's record.\n\nThe dog is AI-generated; it isn't a real pet. The people are AI-generated too.\n\n#IndieDogs #StreetDogsOfIndia #DesiPets #PawVeda",
+  "alt": [],
+  "first_comment": "Who does your lane dog wait for? One word.",
   "trial": false,
-  "status": "published",
+  "status": "scheduled",
   "hold_reason": null,
-  "critique": "PASS on pass 2 after one rewrite (fresh independent critic, frames 0/1/3/7/11/12.3 s, 1 Dec): no hard fails; F1 F4 F5 F6 S1 S2 S3 B1 legibility, safe zones and words-match all yes; vet line in caption (food-safety topic). Pass 1 (writer): first render put the dahi bowl in the bottom 340 px; re-framed (focus 56/82, push 1.40-1.46, panel 680) so the dahi sits above y 1580 and the face is ~19% of frame height; beat 4 body shortened to one line to clear the wordmark. First pass 2 (independent critic) FAILED S1: the forward ('whoever shares dahi') pointed at the person doing what the reel says to skip, and the alt text named a grille and two burners not in the crop. Rewritten once: forward 'whoever feeds her', NutriLens line bridged with 'Packaged food?', alt text corrected. Open Desk gate variant (24): F2, F3 waived. Sources read this run: Cornell Feline Health Center, 'Feeding Your Cat' (vet.cornell.edu), Treats: 'Milk is not generally recommended as a treat for cats, as many cats are lactose-intolerant' (cats can develop GI problems if fed dairy products); ASPCA, 'People Foods to Avoid Feeding Your Pets', Milk/Dairy: pets lack significant lactase; dairy can cause diarrhea or digestive upset.",
-  "hook": "Can my cat have dahi?",
+  "critique": "PASS (pass 2, independent critic, frames 0/1/3 s + timeline, 28 Nov): no hard fails; F1-F6 S1-S3 B1 yes. Editorial note: caption, on-screen line and first comment are identical to 2026-12-01-aunty-late-day, posted the day before.",
+  "hook": "Her aunty is late today. She's not leaving.",
   "top5": false,
-  "source_folder": "pawveda-ops/open-desk/specs/2026-12-02-open-cat-dahi.json",
-  "made": "2026-12-01",
-  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits; first Open Desk reel with a cat (series 'Can my dog eat this?', cat question)",
-  "predicted": "reach 30-150; first frame: brown tabby on a kitchen counter, head bowed three-quarter over a steel katori of dahi, question on a cream panel above",
+  "source_folder": "pawveda-content-factory/out/2026-12-02-aunty-late-night",
+  "made": "2026-11-28",
+  "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
+  "predicted": "reach within 30% of arm 1",
   "thumb_offset_ms": 600,
-  "desk": "open",
-  "series": "Can my dog eat this?",
-  "forward": "whoever feeds her when you're out",
-  "test": "open-desk"
+  "reslotted": "2026-12-03: missed 2026-12-02 13:00 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-07 19:00 IST: T-B arm 2; same slot time the day after arm 1, as the test was built. Media, caption and gate result unchanged."
  },
  {
-  "id": "2026-12-03-open-puppy-vaccines",
-  "day": 45,
-  "slot": "2026-12-03T09:30:00+05:30",
-  "kind": "reel",
+  "id": "2026-12-08-story-desk",
+  "day": 50,
+  "slot": "2026-12-08T21:30:00+05:30",
+  "kind": "story_video",
   "media": [
-   "media/2026-12-03-open-puppy-vaccines/reel.mp4"
+   "media/2026-12-08-story-desk/story.mp4"
   ],
-  "caption": "When does my puppy need vaccines?\n\nMost puppies start their first vaccines at around 6–8 weeks old, then get a dose every 2–4 weeks until they're at least 16 weeks old. That's PetMD's schedule, and RSPCA Australia's, which follows the 2024 WSAVA vaccination guidelines. Your vet sets the exact dates and which vaccines your puppy gets.\n\nPawVeda helps you decide when to see a vet; it doesn't replace one. If your puppy seems unwell, a vet is the right call.\n\nPawVeda's health record starts every dog and cat with a species-default vaccine schedule, kept beside their vet visits.\n\nSend this to the friend who just brought a puppy home.\n\nSources: PetMD, \"Puppy and Dog Vaccinations: A Schedule for Every Life Stage\" (Monica Tarantino, DVM; reviewed by Brittany Kleszynski, DVM); RSPCA Australia Knowledgebase, \"What vaccinations should my dog receive?\"\n\nEverything in this video's picture is AI-generated, the puppy included; the puppy isn't a real pet.\n\n#PuppyCare #IndieDogs #NewPuppy #PuppyVaccination #PetParentsIndia",
-  "alt": [
-   "An AI-generated tan-and-white indie puppy sits in a cardboard box lined with a cream towel on a balcony, potted plants and a railing behind, looking up and to one side. On-screen text: When does my puppy need vaccines? Then, on a dark brown panel: The answer: From about 6–8 weeks old. Then every 2–4 weeks, till at least 16 weeks. Source: PetMD. Your vet sets the dates. Then: PawVeda’s health record comes with a dog vaccine schedule. Send this to a new puppy parent."
-  ],
-  "first_comment": "Did your puppy have a first vaccine before coming home? Yes or no.",
+  "caption": "",
   "trial": false,
-  "status": "published",
+  "status": "scheduled",
   "hold_reason": null,
-  "critique": "PASS on pass 2 (fresh independent critic, frames 0/1/3/7/11/12.3 s, 2 Dec 09:41 run): no hard fails; F1 (marginal, head ~17% at push 1.85) F4 F5 F6 S1 S2 S3 B1, legibility (smallest 34 px), safe zones and words-match all yes; vet line in caption (vaccine topic). Pass 1 (writer): first render had beat 4's body running into the wordmark and the head ~15% of frame; beats 3-4 restructured, push raised 1.25 -> 1.85, focus 52/12 so the ear tip clears the card edge. Critic's non-blocking notes applied after the pass: push 1.95-2.01 (head ~19%, ear still inside the card), widowed 'dates.' fixed, curly apostrophe, disclosure widened to the whole picture. Critic's editorial note kept: the schedule itself is generic; only beat 4 is PawVeda's own. Open Desk gate variant (24): F2, F3 waived. Sources read this run: PetMD 'Puppy and Dog Vaccinations: A Schedule for Every Life Stage' (Monica Tarantino DVM, rev. Brittany Kleszynski DVM): 'Most puppies begin their first vaccinations around 6–8 weeks of age' ... 'every two to four weeks until a puppy is at least 16 weeks old'; RSPCA Australia Knowledgebase (based on 2024 WSAVA): first core vaccine at 6-8 weeks, booster every 2-4 weeks until at least 16 weeks.",
-  "hook": "When does my puppy need vaccines?",
-  "top5": false,
-  "source_folder": "pawveda-ops/open-desk/specs/2026-12-03-open-puppy-vaccines.json",
-  "made": "2026-12-02",
-  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits; first reel of the new series 'First week home' (added 2 Dec)",
-  "predicted": "reach 60-160; first frame: tan-and-white indie puppy in a towel-lined cardboard box on a balcony, face large and looking up, question on a cream panel above",
-  "thumb_offset_ms": 600,
-  "desk": "open",
-  "series": "First week home",
-  "forward": "the friend who just brought a puppy home",
-  "test": "open-desk"
+  "critique": "PASS (independent critic re-check after one rewrite), 7 Dec ~02:30 IST",
+  "lane": "stories",
+  "maker": "house",
+  "segment": "2AM Desk (47 §5)",
+  "source_folder": "pawveda-content-factory/out/2026-12-08-stories-prod"
  },
  {
-  "id": "2026-12-03-open-litter-boxes",
-  "day": 45,
-  "slot": "2026-12-03T21:30:00+05:30",
-  "kind": "reel",
+  "id": "2026-12-02-story-02",
+  "day": 51,
+  "slot": "2026-12-09T12:30:00+05:30",
+  "kind": "story_video",
   "media": [
-   "media/2026-12-03-open-litter-boxes/reel.mp4"
+   "media/2026-12-02-story-02/story.mp4"
   ],
-  "caption": "How many litter boxes does my cat need?\n\nOne per cat, plus one extra. So a cat who lives alone needs two boxes, and two cats need three. That's the rule Dr Audrey Cook, a professor at Texas A&M's veterinary school, gives in its Pet Talk series, and the AAFP and ISFM house-soiling guidelines give the same count.\n\nPawVeda's My Pack gives every cat in the house her own health record, and every answer Pawzitiv gives is about that cat, not a generic one.\n\nSend this to the friend with two cats.\n\nSources: Texas A&M College of Veterinary Medicine & Biomedical Sciences, Pet Talk, \"A Guide To Litter Box Etiquette\" (Dr Audrey Cook, 2023); AAFP/ISFM Feline House-Soiling Guidelines (2014).\n\nEverything in this video's picture is AI-generated, the cat included; she isn't a real pet.\n\n#CatParentsIndia #IndianCats #LitterBox #CatCare #CatsOfIndia",
-  "alt": [
-   "An AI-generated tabby cat steps out of a grey litter tray in a tiled bathroom, litter scattered on the floor, a wall pipe and the edge of a bucket behind. On-screen text: How many litter boxes does my cat need? Then, on a dark brown panel: The answer: One per cat, plus one. Source: Texas A&M vet school. Then: PawVeda’s My Pack: one health record per cat. Send this to the friend with two cats."
-  ],
-  "first_comment": "Does your cat have more than one litter box? Yes or no.",
+  "caption": "",
   "trial": false,
-  "status": "published",
+  "status": "scheduled",
   "hold_reason": null,
-  "critique": "PASS on pass 2 (fresh independent critic, frames 0/1/3/5/10 s and the full plate at 3x, 2 Dec 21:41 run): no hard fails; F1 (face ~24% of frame at 0 s) F4 F5 F6 S1 S2 S3 B1, legibility (smallest line ~30 px), safe zones and words-match all yes; no vet line needed (not a symptom, food-safety, medicine or emergency topic). First pass 2 (independent) FAIL: S2, the rule said twice on screen ('One per cat, plus one.' then 'One cat? Two boxes. Two cats? Three.'), and alt text named a tap outside the crop. Rewritten once: one answer beat, worked example kept to the caption, alt fixed, #NewKitten swapped; panel 700 -> 780 so the source foot clears the wordmark. Pass 1 (writer): first framing (push 1.9) hid the tray, so focus 64/56 at push 1.55-1.60 shows tray and face; 'Two / cats, three' line break and a widowed 'record.' fixed. Critic notes kept: the lifted far leg ends soft with no toes (away from the focal point); the source line sits at the 30 px floor. Open Desk gate variant (24): F2, F3 waived. Source read this run: Texas A&M VMBS Pet Talk 'A Guide To Litter Box Etiquette' (7 Sep 2023), Dr Audrey Cook: 'The house should have one box for each cat plus one extra, so two for one cat, three for two cats, and so on'; AAFP/ISFM Feline House-Soiling Guidelines (2014), already cited in factory out/2026-11-17-litter-box-apartments. PawVeda fact from 01: My Pack multi-pet first-class; every AI answer conditioned on the specific pet.",
-  "hook": "How many litter boxes does my cat need?",
-  "top5": false,
-  "source_folder": "pawveda-ops/open-desk/specs/2026-12-03-open-litter-boxes.json",
-  "made": "2026-12-02",
-  "format_note": "Open Desk (doc 44): type panel over picture card, HyperFrames render, procedural sound, no credits; series 'First week home', three beats (question, one answer, PawVeda line)",
-  "predicted": "reach 50-150; first frame: tabby cat stepping out of a grey litter tray in a tiled bathroom, face large and looking ahead, question on a cream panel above",
-  "thumb_offset_ms": 600,
-  "desk": "open",
-  "series": "First week home",
-  "forward": "the friend with two cats",
-  "test": "open-desk"
+  "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
+  "lane": "stories",
+  "maker": "house",
+  "source_folder": "pawveda-content-factory/out/2026-12-02-stories",
+  "reslotted": "2026-12-03: missed 2026-12-02 12:30 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-09 12:30 IST: the frame says 'Wednesday:', so it moves to the next Wednesday. Media, caption and gate result unchanged."
+ },
+ {
+  "id": "2026-12-09-story-desk",
+  "day": 51,
+  "slot": "2026-12-09T21:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-09-story-desk/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic re-check after one rewrite), 7 Dec ~02:30 IST",
+  "lane": "stories",
+  "maker": "house",
+  "segment": "2AM Desk (47 §5)",
+  "source_folder": "pawveda-content-factory/out/2026-12-09-stories-prod"
+ },
+ {
+  "id": "2026-12-10-story-desk",
+  "day": 52,
+  "slot": "2026-12-10T21:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-10-story-desk/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic re-check after one rewrite), 7 Dec ~02:30 IST",
+  "lane": "stories",
+  "maker": "house",
+  "segment": "2AM Desk (47 §5)",
+  "source_folder": "pawveda-content-factory/out/2026-12-10-stories-prod"
+ },
+ {
+  "id": "2026-12-11-story-desk",
+  "day": 53,
+  "slot": "2026-12-11T21:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-11-story-desk/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic re-check after one rewrite), 7 Dec ~02:30 IST",
+  "lane": "stories",
+  "maker": "house",
+  "segment": "2AM Desk (47 §5)",
+  "source_folder": "pawveda-content-factory/out/2026-12-11-stories-prod"
+ },
+ {
+  "id": "2026-12-13-story-desk",
+  "day": 55,
+  "slot": "2026-12-13T21:30:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/2026-12-13-story-desk/story.mp4"
+  ],
+  "caption": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (independent critic re-check after one rewrite), 7 Dec ~02:30 IST",
+  "lane": "stories",
+  "maker": "house",
+  "segment": "2AM Desk (47 §5)",
+  "source_folder": "pawveda-content-factory/out/2026-12-13-stories-prod"
  }
 ]
