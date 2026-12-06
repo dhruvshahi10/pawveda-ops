@@ -1,0 +1,50 @@
+name: token-guard
+# Added 7 Dec 2026 (overnight pass 1). IG_TOKEN is a 60-day token set on about 20 Oct; nothing in this repo ever
+# refreshed it, so publishing, comments and insights all stop around 19 Dec, in the middle of the bar's last
+# fortnight. Instagram lets a long-lived token be refreshed for another 60 days (GET /refresh_access_token).
+# A refreshed token can come back as a new string, so this job only refreshes when it can also save the new
+# value: that needs a secret SECRETS_PAT (fine-grained token, this repo only, "Secrets: read and write").
+# Without it, the job checks the token still works and FAILS on purpose from 12 Dec, so GitHub emails Dhruv.
+on:
+  schedule:
+    - cron: "17 3 * * 1,4"   # Mon and Thu 08:47 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check, and refresh when the new token can be saved
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          SECRETS_PAT: ${{ secrets.SECRETS_PAT }}
+          GH_REPO: ${{ github.repository }}
+          ISSUED_FALLBACK: "2026-10-20"
+        run: |
+          set -e
+          mkdir -p state
+          me=$(curl -s -G https://graph.instagram.com/v25.0/me -d fields=username -H "Authorization: Bearer $IG_TOKEN")
+          echo "$me" | grep -q '"username"' || { echo "::error::IG_TOKEN no longer works: $me"; exit 1; }
+          issued=$(python3 -c "import json;print(json.load(open('state/token.json')).get('issued','$ISSUED_FALLBACK'))" 2>/dev/null || echo "$ISSUED_FALLBACK")
+          if [ -n "$SECRETS_PAT" ]; then
+            r=$(curl -s -G https://graph.instagram.com/refresh_access_token -d grant_type=ig_refresh_token -d access_token="$IG_TOKEN")
+            new=$(echo "$r" | python3 -c "import sys,json;print(json.load(sys.stdin).get('access_token',''))")
+            days=$(echo "$r" | python3 -c "import sys,json;print(int(json.load(sys.stdin).get('expires_in',0))//86400)")
+            [ -n "$new" ] || { echo "::error::refresh failed: $r"; exit 1; }
+            echo "$new" | GH_TOKEN="$SECRETS_PAT" gh secret set IG_TOKEN --repo "$GH_REPO"
+            issued=$(date -u +%F)
+            echo "{\"issued\": \"$issued\", \"valid_days\": $days, \"how\": \"refreshed by token-guard\"}" > state/token.json
+            echo "IG_TOKEN refreshed and saved; valid $days days"
+          fi
+          left=$(python3 -c "import datetime as d;print(60-(d.date.today()-d.date.fromisoformat('$issued')).days)")
+          echo "IG_TOKEN issued $issued, about $left days left"
+          git config user.name "pawveda-house"; git config user.email "house@users.noreply.github.com"
+          git add state/token.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "token-guard: $issued" && git pull --rebase -X ours && git push)
+          if [ "$left" -le 7 ]; then
+            echo "::error::IG_TOKEN expires in about $left days. Add the SECRETS_PAT secret (see ops/TOKEN.md) or paste a new token into IG_TOKEN."
+            exit 1
+          fi

@@ -1,0 +1,36 @@
+# PawVeda scoreboard, 2026-12-07
+
+Built by `ops/scoreboard.py` from the repo's own files. Every post's newest reading from any snapshot;
+comments are **by people** (the publisher's own first comments are taken out).
+
+| Bar by 31 Dec | Have | Need | % | Needed per day from today |
+|---|---|---|---|---|
+| views | 20,783 | 1,000,000 | 2.08% | 39,169 |
+| comments by people | 5 | 10,000 | 0.05% | 400 |
+| likes | 438 | 100,000 | 0.44% | 3,982 |
+| shares | 3 | 100,000 | 0.0% | 4,000 |
+
+Views per day, last 7 days: **935** (14 days: 826). At that rate the account ends 31 Dec near **44,158 views**, 4.4% of the bar. Followers: 9.
+
+| Checkpoint | By | State |
+|---|---|---|
+| first share; one reel past 1,000 reach | 2026-11-22 | met |
+| one reel past 10,000 views; 100 comments by people | 2026-11-30 | missed |
+| one reel past 100,000 views; 1,000 shares | 2026-12-15 | open |
+| the bar | 2026-12-31 | open |
+
+**Queue:** 0 unbroken day(s) with a reel queued from tomorrow (any post: 4); last reel queued 2026-12-07. A day with only a story is not a reach day.
+
+| Lane | Posts | Measured | Median reach | Max |
+|---|---|---|---|---|
+| carousel/fun | 3 | 3 | 1 | 2 |
+| carousel/house | 5 | 5 | 1 | 2 |
+| image/fun | 3 | 2 | 1.0 | 1 |
+| image/house | 4 | 4 | 1.0 | 2 |
+| reel/house | 45 | 42 | 134.0 | 1181 |
+| reel/lofi | 7 | 7 | 112 | 118 |
+| reel/open-desk | 9 | 9 | 105 | 153 |
+| story_video/house | 1 | 0 | None | None |
+| story_video/stories | 18 | 0 | None | None |
+
+**Measurement health:** 88 of 93 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 29 of 29; stories with any number 0 of 18 logged (read from the API since 7 Dec: 0, replies 0, follows 0).

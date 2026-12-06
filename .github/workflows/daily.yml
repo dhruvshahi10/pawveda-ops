@@ -23,6 +23,9 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python ops/insights.py
+      - name: Scoreboard (bar, run rate, reel days queued, lanes)
+        if: always()
+        run: python ops/scoreboard.py
       - run: |
           git config user.name "pawveda-house"
           git config user.email "house@users.noreply.github.com"

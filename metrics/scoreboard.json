@@ -1,0 +1,166 @@
+{
+ "built_at": "2026-12-06T19:55:23.496668+00:00",
+ "today_ist": "2026-12-07",
+ "followers": 9,
+ "totals": {
+  "views": 20783,
+  "reach": 16698,
+  "likes": 438,
+  "comments": 70,
+  "shares": 3,
+  "saved": 15,
+  "comments_by_people": 5
+ },
+ "bar": {
+  "views": {
+   "have": 20783,
+   "need": 1000000,
+   "pct": 2.08,
+   "per_day_needed": 39169
+  },
+  "comments_by_people": {
+   "have": 5,
+   "need": 10000,
+   "pct": 0.05,
+   "per_day_needed": 400
+  },
+  "likes": {
+   "have": 438,
+   "need": 100000,
+   "pct": 0.44,
+   "per_day_needed": 3982
+  },
+  "shares": {
+   "have": 3,
+   "need": 100000,
+   "pct": 0.0,
+   "per_day_needed": 4000
+  }
+ },
+ "days_left": 25,
+ "views_per_day_7d": 935,
+ "views_per_day_14d": 826,
+ "projected_views_31_dec": 44158,
+ "best_reel_views": 1584,
+ "best_reach": 1181,
+ "checkpoints": [
+  {
+   "by": "2026-11-22",
+   "what": "first share; one reel past 1,000 reach",
+   "state": "met"
+  },
+  {
+   "by": "2026-11-30",
+   "what": "one reel past 10,000 views; 100 comments by people",
+   "state": "missed"
+  },
+  {
+   "by": "2026-12-15",
+   "what": "one reel past 100,000 views; 1,000 shares",
+   "state": "open"
+  },
+  {
+   "by": "2026-12-31",
+   "what": "the bar",
+   "state": "open"
+  }
+ ],
+ "queue": {
+  "reel_days_unbroken": 0,
+  "any_post_days_unbroken": 4,
+  "last_reel_queued": "2026-12-07",
+  "per_day": {
+   "2026-12-07": {
+    "image": 1,
+    "reel": 1
+   },
+   "2026-12-08": {
+    "story_video": 1
+   },
+   "2026-12-09": {
+    "story_video": 2
+   },
+   "2026-12-10": {
+    "story_video": 1
+   },
+   "2026-12-11": {
+    "story_video": 1
+   },
+   "2026-12-13": {
+    "story_video": 1
+   }
+  }
+ },
+ "lanes": {
+  "carousel/fun": {
+   "posts": 3,
+   "measured": 3,
+   "median_reach": 1,
+   "max_reach": 2
+  },
+  "carousel/house": {
+   "posts": 5,
+   "measured": 5,
+   "median_reach": 1,
+   "max_reach": 2
+  },
+  "image/fun": {
+   "posts": 3,
+   "measured": 2,
+   "median_reach": 1.0,
+   "max_reach": 1
+  },
+  "image/house": {
+   "posts": 4,
+   "measured": 4,
+   "median_reach": 1.0,
+   "max_reach": 2
+  },
+  "reel/house": {
+   "posts": 45,
+   "measured": 42,
+   "median_reach": 134.0,
+   "max_reach": 1181
+  },
+  "reel/lofi": {
+   "posts": 7,
+   "measured": 7,
+   "median_reach": 112,
+   "max_reach": 118
+  },
+  "reel/open-desk": {
+   "posts": 9,
+   "measured": 9,
+   "median_reach": 105,
+   "max_reach": 153
+  },
+  "story_video/house": {
+   "posts": 1,
+   "measured": 0,
+   "median_reach": null,
+   "max_reach": null
+  },
+  "story_video/stories": {
+   "posts": 18,
+   "measured": 0,
+   "median_reach": null,
+   "max_reach": null
+  }
+ },
+ "fun_lane_retire_flags": [],
+ "measurement": {
+  "posts_on_account": 93,
+  "posts_with_numbers": 88,
+  "missing_snapshot_days": [
+   "2026-12-03"
+  ],
+  "reels_14d_logged": 29,
+  "reels_14d_with_prediction": 29,
+  "stories_logged": 18,
+  "stories_with_any_number": 0,
+  "stories_read_from_api": 0,
+  "story_replies": 0,
+  "story_follows": 0,
+  "publisher_first_comments_counted_out": 65
+ }
+}

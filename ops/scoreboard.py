@@ -1,0 +1,193 @@
+"""The one honest scoreboard (overnight 10x, pass 1, 7 Dec 2026).
+
+Every run used to total the bar its own way: some summed metrics/latest.json (the 50 newest posts only),
+some counted the publisher's own first comments as comments, and nobody computed the run rate the bar
+needs. This script does it once, the same way every day, from files already in the repo. No API calls.
+
+Writes metrics/scoreboard.json (for scheduled tasks and the House app) and metrics/SCOREBOARD.md (for people).
+Run: python3 ops/scoreboard.py            (the daily workflow runs it after insights)
+"""
+import glob, json, os, statistics as st, collections
+import datetime as dt
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+BAR = {"views": 1_000_000, "comments_by_people": 10_000, "likes": 100_000, "shares": 100_000}
+BAR_DATE = dt.date(2026, 12, 31)
+CHECKPOINTS = [  # 00-OPERATING-MANUAL, ownership rule
+    ("2026-11-22", "first share; one reel past 1,000 reach"),
+    ("2026-11-30", "one reel past 10,000 views; 100 comments by people"),
+    ("2026-12-15", "one reel past 100,000 views; 1,000 shares"),
+    ("2026-12-31", "the bar"),
+]
+FUN_RETIRE_REACH = 20  # 47 / 00: a fun-lane format at median reach <= 20 after two posts is retired
+
+
+def load(rel, default):
+    try:
+        with open(os.path.join(ROOT, rel), encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def med(xs):
+    xs = [x for x in xs if x is not None]
+    return st.median(xs) if xs else None
+
+
+def main(today=None):
+    today = today or dt.datetime.now(IST).date()
+    snaps = sorted(glob.glob(os.path.join(ROOT, "metrics", "2026-*.json")))
+    newest, cum, followers = {}, [], None
+    for f in snaps:
+        d = json.load(open(f, encoding="utf-8"))
+        for p in d.get("posts", []):
+            newest[p["media_id"]] = p          # each post's newest reading from any snapshot
+        followers = d.get("account", {}).get("followers_count", followers)
+        cum.append((os.path.basename(f)[:10], sum((p.get("views") or 0) for p in newest.values()),
+                    d.get("account", {}).get("followers_count")))
+    posts = list(newest.values())
+    tot = {k: sum((p.get(k) or 0) for p in posts) for k in ["views", "reach", "likes", "comments", "shares", "saved"]}
+
+    published = load("state/published.json", {})
+    queue = load("queue/schedule.json", [])
+    queue = queue.get("posts", queue) if isinstance(queue, dict) else queue
+    by_id = {e["id"]: e for e in queue}
+    media_ids = set(newest)
+    own_first = sum(1 for v in published.values() if v.get("first_comment_id") and v.get("media_id") in media_ids)
+    tot["comments_by_people"] = max(0, tot["comments"] - own_first)
+
+    # run rate from the cumulative views series (newest reading per post, per snapshot day)
+    def rate(days):
+        if len(cum) < 2:
+            return None
+        end_day, end_v, _ = cum[-1]
+        target = (dt.date.fromisoformat(end_day) - dt.timedelta(days=days)).isoformat()
+        start = next((c for c in cum if c[0] >= target), cum[0])
+        span = (dt.date.fromisoformat(end_day) - dt.date.fromisoformat(start[0])).days or 1
+        return round((end_v - start[1]) / span)
+    r7, r14 = rate(7), rate(14)
+    days_left = max(1, (BAR_DATE - today).days + 1)
+    bar = {}
+    for k, need in BAR.items():
+        have = tot[k]
+        bar[k] = {"have": have, "need": need, "pct": round(100 * have / need, 2),
+                  "per_day_needed": round(max(0, need - have) / days_left)}
+    proj = tot["views"] + (r7 or 0) * days_left
+
+    # reach by lane: published entry joined to queue entry and newest metrics
+    lanes = collections.defaultdict(list)
+    for pid, p in published.items():
+        e = by_id.get(pid, {})
+        lane = e.get("lane") or e.get("maker") or ("open-desk" if e.get("desk") == "open" or "-open-" in pid
+                                                    else "lofi" if "lofi" in pid else "house")
+        key = f'{p.get("kind")}/{lane}'
+        m = newest.get(p.get("media_id"))
+        lanes[key].append(m.get("reach") if m else None)
+    lane_rows = {k: {"posts": len(v), "measured": sum(x is not None for x in v), "median_reach": med(v),
+                     "max_reach": max([x for x in v if x is not None], default=None)} for k, v in sorted(lanes.items())}
+
+    # fun-lane retire check, per format (47 §3): entries carry "lane": "fun" and a "format" or "series" name
+    fun = collections.defaultdict(list)
+    for pid, p in published.items():
+        e = by_id.get(pid, {})
+        if e.get("lane") == "fun":
+            m = newest.get(p.get("media_id"))
+            fun[e.get("fun_format") or e.get("series") or e.get("format_note") or pid].append(m.get("reach") if m else None)
+    fun_flags = [{"format": k, "posts": len(v), "median_reach": med(v)} for k, v in fun.items()
+                 if len(v) >= 2 and (med(v) or 0) <= FUN_RETIRE_REACH]
+
+    # queue truth: an unbroken run of days with a REEL queued, not just any entry (a story is not a reach post)
+    sched = [e for e in queue if e.get("status") == "scheduled"]
+    def run_days(pred):
+        days, d = 0, today + dt.timedelta(days=1)
+        have = {e["slot"][:10] for e in sched if pred(e)}
+        while d.isoformat() in have:
+            days, d = days + 1, d + dt.timedelta(days=1)
+        return days
+    reel_days = run_days(lambda e: e.get("kind") == "reel")
+    any_days = run_days(lambda e: True)
+    last_reel = max((e["slot"][:10] for e in sched if e.get("kind") == "reel"), default=None)
+    per_day = collections.defaultdict(collections.Counter)
+    for e in sched:
+        per_day[e["slot"][:10]][e.get("kind")] += 1
+
+    # measurement health
+    have_days = {os.path.basename(f)[:10] for f in snaps}
+    first = dt.date.fromisoformat(min(have_days)) if have_days else today
+    missing = [(first + dt.timedelta(days=i)).isoformat() for i in range((today - first).days)
+               if (first + dt.timedelta(days=i)).isoformat() not in have_days][-10:]
+    log = [json.loads(l) for l in open(os.path.join(ROOT, "metrics", "learning-log.jsonl"), encoding="utf-8") if l.strip()] \
+        if os.path.exists(os.path.join(ROOT, "metrics", "learning-log.jsonl")) else []
+    cutoff = (today - dt.timedelta(days=14)).isoformat()
+    recent = [l for l in log if l.get("date", "") >= cutoff and l.get("format") == "reel"]
+    stories_logged = [l for l in log if l.get("format") == "story_video"]
+    acct = load("metrics/latest.json", {}).get("account", {})
+    story_rows = [r for r in load("metrics/stories.json", {}).values() if r.get("reach") is not None]
+    health = {
+        "posts_on_account": acct.get("media_count"), "posts_with_numbers": len(posts),
+        "missing_snapshot_days": missing,
+        "reels_14d_logged": len(recent), "reels_14d_with_prediction": sum(1 for l in recent if l.get("predicted")),
+        "stories_logged": len(stories_logged), "stories_with_any_number": sum(1 for l in stories_logged if l.get("reach") is not None),
+        "stories_read_from_api": len(story_rows),
+        "story_replies": sum((r.get("replies") or 0) for r in story_rows),
+        "story_follows": sum((r.get("follows") or 0) for r in story_rows),
+        "publisher_first_comments_counted_out": own_first,
+    }
+
+    cps = []
+    best_views = max((p.get("views") or 0) for p in posts) if posts else 0
+    best_reach = max((p.get("reach") or 0) for p in posts) if posts else 0
+    for date, what in CHECKPOINTS:
+        if date == "2026-11-22":
+            met = tot["shares"] >= 1 and best_reach >= 1000
+        elif date == "2026-11-30":
+            met = best_views >= 10_000 and tot["comments_by_people"] >= 100
+        elif date == "2026-12-15":
+            met = best_views >= 100_000 and tot["shares"] >= 1_000
+        else:
+            met = all(bar[k]["have"] >= bar[k]["need"] for k in bar)
+        state = "met" if met else ("missed" if today.isoformat() > date else "open")
+        cps.append({"by": date, "what": what, "state": state})
+
+    out = {"built_at": dt.datetime.now(dt.timezone.utc).isoformat(), "today_ist": today.isoformat(),
+           "followers": followers, "totals": tot, "bar": bar, "days_left": days_left,
+           "views_per_day_7d": r7, "views_per_day_14d": r14, "projected_views_31_dec": proj,
+           "best_reel_views": best_views, "best_reach": best_reach, "checkpoints": cps,
+           "queue": {"reel_days_unbroken": reel_days, "any_post_days_unbroken": any_days, "last_reel_queued": last_reel,
+                     "per_day": {d: dict(c) for d, c in sorted(per_day.items())}},
+           "lanes": lane_rows, "fun_lane_retire_flags": fun_flags, "measurement": health}
+    json.dump(out, open(os.path.join(ROOT, "metrics", "scoreboard.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    L = [f"# PawVeda scoreboard, {today.isoformat()}", "",
+         "Built by `ops/scoreboard.py` from the repo's own files. Every post's newest reading from any snapshot;",
+         "comments are **by people** (the publisher's own first comments are taken out).", "",
+         "| Bar by 31 Dec | Have | Need | % | Needed per day from today |", "|---|---|---|---|---|"]
+    for k, b in bar.items():
+        L.append(f"| {k.replace('_', ' ')} | {b['have']:,} | {b['need']:,} | {b['pct']}% | {b['per_day_needed']:,} |")
+    L += ["", f"Views per day, last 7 days: **{r7:,}** (14 days: {r14:,}). At that rate the account ends 31 Dec near "
+              f"**{proj:,} views**, {round(100 * proj / BAR['views'], 1)}% of the bar. Followers: {followers}.", "",
+          "| Checkpoint | By | State |", "|---|---|---|"]
+    L += [f"| {c['what']} | {c['by']} | {c['state']} |" for c in cps]
+    L += ["", f"**Queue:** {reel_days} unbroken day(s) with a reel queued from tomorrow (any post: {any_days}); "
+              f"last reel queued {last_reel}. A day with only a story is not a reach day.", "",
+          "| Lane | Posts | Measured | Median reach | Max |", "|---|---|---|---|---|"]
+    L += [f"| {k} | {v['posts']} | {v['measured']} | {v['median_reach']} | {v['max_reach']} |" for k, v in lane_rows.items()]
+    if fun_flags:
+        L += ["", "**Fun-lane formats at the 47 retire line** (median reach <= 20 after two posts): "
+              + "; ".join(f"{f['format']} ({f['posts']} posts, median {f['median_reach']})" for f in fun_flags)]
+    L += ["", "**Measurement health:** "
+          f"{health['posts_with_numbers']} of {health['posts_on_account']} posts have numbers; "
+          f"missing snapshot days {', '.join(missing) or 'none'}; "
+          f"reels in the last 14 days with a written prediction {health['reels_14d_with_prediction']} of {health['reels_14d_logged']}; "
+          f"stories with any number {health['stories_with_any_number']} of {health['stories_logged']} logged "
+          f"(read from the API since 7 Dec: {health['stories_read_from_api']}, replies {health['story_replies']}, "
+          f"follows {health['story_follows']}).", ""]
+    open(os.path.join(ROOT, "metrics", "SCOREBOARD.md"), "w", encoding="utf-8").write("\n".join(L))
+    print(f"scoreboard: views {tot['views']:,} ({bar['views']['pct']}%), comments by people {tot['comments_by_people']}, "
+          f"shares {tot['shares']}, reel days queued {reel_days}, projection {proj:,}")
+
+
+if __name__ == "__main__":
+    main()
