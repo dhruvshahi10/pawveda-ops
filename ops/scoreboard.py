@@ -78,6 +78,7 @@ def main(today=None):
 
     # reach by lane: published entry joined to queue entry and newest metrics
     lanes = collections.defaultdict(list)
+    sends = collections.defaultdict(lambda: [0, 0])   # shares, reach per lane (Round 2 target: above 3 per 1,000)
     for pid, p in published.items():
         e = by_id.get(pid, {})
         lane = e.get("lane") or e.get("maker") or ("open-desk" if e.get("desk") == "open" or "-open-" in pid
@@ -85,8 +86,14 @@ def main(today=None):
         key = f'{p.get("kind")}/{lane}'
         m = newest.get(p.get("media_id"))
         lanes[key].append(m.get("reach") if m else None)
+        if m:
+            sends[key][0] += m.get("shares") or 0
+            sends[key][1] += m.get("reach") or 0
     lane_rows = {k: {"posts": len(v), "measured": sum(x is not None for x in v), "median_reach": med(v),
-                     "max_reach": max([x for x in v if x is not None], default=None)} for k, v in sorted(lanes.items())}
+                     "max_reach": max([x for x in v if x is not None], default=None),
+                     "shares": sends[k][0],
+                     "sends_per_1000_reach": round(1000 * sends[k][0] / sends[k][1], 2) if sends[k][1] else None}
+                 for k, v in sorted(lanes.items())}
 
     # fun-lane retire check, per format (47 §3): entries carry "lane": "fun" and a "format" or "series" name
     fun = collections.defaultdict(list)
@@ -180,8 +187,12 @@ def main(today=None):
     L += [f"| {c['what']} | {c['by']} | {c['state']} |" for c in cps]
     L += ["", f"**Queue:** {reel_days} unbroken day(s) with a reel queued from tomorrow (any post: {any_days}); "
               f"last reel queued {last_reel}. A day with only a story is not a reach day.", "",
-          "| Lane | Posts | Measured | Median reach | Max |", "|---|---|---|---|---|"]
-    L += [f"| {k} | {v['posts']} | {v['measured']} | {v['median_reach']} | {v['max_reach']} |" for k, v in lane_rows.items()]
+          "| Lane | Posts | Measured | Median reach | Max | Shares | Sends per 1,000 reach |", "|---|---|---|---|---|---|---|"]
+    L += [f"| {k} | {v['posts']} | {v['measured']} | {v['median_reach']} | {v['max_reach']} | {v['shares']} | "
+          f"{v['sends_per_1000_reach']} |" for k, v in lane_rows.items()]
+    tot_reach = sum(x[1] for x in sends.values())
+    L += ["", f"**Sends per 1,000 reach, all posts:** {round(1000 * tot['shares'] / tot_reach, 2) if tot_reach else None} "
+              "(Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral)."]
     if fun_flags:
         L += ["", "**Fun-lane formats at the 47 retire line** (median reach <= 20 after two posts): "
               + "; ".join(f"{f['format']} ({f['posts']} posts, median {f['median_reach']})" for f in fun_flags)]

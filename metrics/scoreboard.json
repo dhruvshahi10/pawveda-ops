@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-06T20:38:04.465341+00:00",
+ "built_at": "2026-12-06T21:13:42.340297+00:00",
  "today_ist": "2026-12-07",
  "followers": 9,
  "totals": {
@@ -96,55 +96,73 @@
    "posts": 3,
    "measured": 3,
    "median_reach": 1,
-   "max_reach": 2
+   "max_reach": 2,
+   "shares": 0,
+   "sends_per_1000_reach": 0.0
   },
   "carousel/house": {
    "posts": 5,
    "measured": 5,
    "median_reach": 1,
-   "max_reach": 2
+   "max_reach": 2,
+   "shares": 0,
+   "sends_per_1000_reach": 0.0
   },
   "image/fun": {
    "posts": 3,
    "measured": 2,
    "median_reach": 1.0,
-   "max_reach": 1
+   "max_reach": 1,
+   "shares": 0,
+   "sends_per_1000_reach": 0.0
   },
   "image/house": {
    "posts": 4,
    "measured": 4,
    "median_reach": 1.0,
-   "max_reach": 2
+   "max_reach": 2,
+   "shares": 0,
+   "sends_per_1000_reach": 0.0
   },
   "reel/house": {
    "posts": 45,
    "measured": 42,
    "median_reach": 134.0,
-   "max_reach": 1181
+   "max_reach": 1181,
+   "shares": 3,
+   "sends_per_1000_reach": 0.21
   },
   "reel/lofi": {
    "posts": 7,
    "measured": 7,
    "median_reach": 112,
-   "max_reach": 118
+   "max_reach": 118,
+   "shares": 0,
+   "sends_per_1000_reach": 0.0
   },
   "reel/open-desk": {
    "posts": 9,
    "measured": 9,
    "median_reach": 105,
-   "max_reach": 153
+   "max_reach": 153,
+   "shares": 0,
+   "sends_per_1000_reach": 0.0
   },
   "story_video/house": {
    "posts": 1,
    "measured": 0,
    "median_reach": null,
-   "max_reach": null
+   "max_reach": null,
+   "shares": 0,
+   "sends_per_1000_reach": null
   },
   "story_video/stories": {
    "posts": 18,
    "measured": 0,
    "median_reach": null,
-   "max_reach": null
+   "max_reach": null,
+   "shares": 0,
+   "sends_per_1000_reach": null
   }
  },
  "fun_lane_retire_flags": [],

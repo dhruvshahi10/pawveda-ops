@@ -21,16 +21,18 @@ Views per day, last 7 days: **935** (14 days: 826). At that rate the account end
 
 **Queue:** 0 unbroken day(s) with a reel queued from tomorrow (any post: 4); last reel queued 2026-12-07. A day with only a story is not a reach day.
 
-| Lane | Posts | Measured | Median reach | Max |
-|---|---|---|---|---|
-| carousel/fun | 3 | 3 | 1 | 2 |
-| carousel/house | 5 | 5 | 1 | 2 |
-| image/fun | 3 | 2 | 1.0 | 1 |
-| image/house | 4 | 4 | 1.0 | 2 |
-| reel/house | 45 | 42 | 134.0 | 1181 |
-| reel/lofi | 7 | 7 | 112 | 118 |
-| reel/open-desk | 9 | 9 | 105 | 153 |
-| story_video/house | 1 | 0 | None | None |
-| story_video/stories | 18 | 0 | None | None |
+| Lane | Posts | Measured | Median reach | Max | Shares | Sends per 1,000 reach |
+|---|---|---|---|---|---|---|
+| carousel/fun | 3 | 3 | 1 | 2 | 0 | 0.0 |
+| carousel/house | 5 | 5 | 1 | 2 | 0 | 0.0 |
+| image/fun | 3 | 2 | 1.0 | 1 | 0 | 0.0 |
+| image/house | 4 | 4 | 1.0 | 2 | 0 | 0.0 |
+| reel/house | 45 | 42 | 134.0 | 1181 | 3 | 0.21 |
+| reel/lofi | 7 | 7 | 112 | 118 | 0 | 0.0 |
+| reel/open-desk | 9 | 9 | 105 | 153 | 0 | 0.0 |
+| story_video/house | 1 | 0 | None | None | 0 | None |
+| story_video/stories | 18 | 0 | None | None | 0 | None |
+
+**Sends per 1,000 reach, all posts:** 0.19 (Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral).
 
 **Measurement health:** 88 of 93 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 29 of 29; stories with any number 0 of 18 logged (read from the API since 7 Dec: 0, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.09. Profile: not read yet (insights reads it from 8 Dec).
