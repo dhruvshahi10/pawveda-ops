@@ -1,0 +1,41 @@
+name: shorts-kit
+# Run by hand (Actions → shorts-kit → Run workflow). Builds the YouTube Shorts test kit:
+# youtube/KIT.md is committed; the videos come as one artifact named "shorts-kit" on the run page.
+on:
+  workflow_dispatch:
+    inputs:
+      how_many:
+        description: "How many reels"
+        default: "5"
+concurrency:
+  group: house
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  kit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          HOW_MANY: ${{ inputs.how_many }}
+        run: python ops/shorts_kit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shorts-kit
+          path: |
+            youtube/kit/*.mp4
+            youtube/KIT.md
+          retention-days: 30
+      - run: |
+          git config user.name "pawveda-house"
+          git config user.email "house@users.noreply.github.com"
+          git add youtube/KIT.md
+          git diff --cached --quiet || (git commit -m "shorts kit $(date -u +%F)" && git pull --rebase -X ours && git push)

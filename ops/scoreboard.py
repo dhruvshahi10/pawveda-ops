@@ -158,6 +158,18 @@ def main(today=None):
                               "held_waiting": sum(1 for h in heldl if h.get("status") == "held"),
                               "dm": load("state/dm_status.json", {"ok": None, "meaning": "DM desk has not run yet"})}
 
+    # beyond our own feed (overnight pass 7): link health, collab posts, unlock distances
+    links = load("state/links.json", {})
+    q_all = load("queue/schedule.json", [])
+    beyond = {"waitlist_loads": links.get("waitlist_ok"), "join_pawveda_in_live": (links.get("join") or {}).get("points_at_github_pages"),
+              "pawveda_in_parked": (links.get("apex") or {}).get("parked"), "links_what_to_do": links.get("what_to_do", "link check has not run yet"),
+              "collab_posts_published": sum(1 for e in q_all if e.get("collaborators") and e.get("status") == "published"),
+              "collab_posts_queued": sum(1 for e in q_all if e.get("collaborators") and e.get("status") == "queued"),
+              "unlocks": [{"what": "Trial Reels (reported threshold for professional accounts; check in the app)", "need_followers": 200,
+                           "have": followers, "left": max(0, 200 - (followers or 0))}],
+              "youtube_kit": "youtube/KIT.md" if os.path.exists(os.path.join(ROOT, "youtube", "KIT.md")) else "not built (Actions -> shorts-kit)"}
+    health["beyond_feed"] = beyond
+
     cps = []
     best_views = max((p.get("views") or 0) for p in posts) if posts else 0
     best_reach = max((p.get("reach") or 0) for p in posts) if posts else 0
@@ -215,6 +227,12 @@ def main(today=None):
           f"Comment desk: {health['comment_desk']['seen']} comments by people seen, {health['comment_desk']['auto_replied']} answered, "
           f"{health['comment_desk']['held_waiting']} held for Dhruv; DMs: "
           f"{('readable, ' + str(health['comment_desk']['dm'].get('new_conversations_with_a_reply')) + ' new to answer in the app') if health['comment_desk']['dm'].get('ok') else health['comment_desk']['dm'].get('meaning') or health['comment_desk']['dm'].get('error')}.", ""]
+    b = health["beyond_feed"]
+    L += ["## Beyond our own feed", "",
+          f"Waitlist loads: {b['waitlist_loads']}. join.pawveda.in live: {b['join_pawveda_in_live']}. "
+          f"pawveda.in parked: {b['pawveda_in_parked']}. {b['links_what_to_do']}", "",
+          f"Collab posts published {b['collab_posts_published']}, queued {b['collab_posts_queued']}. "
+          f"Trial Reels: {b['unlocks'][0]['left']} followers to go. YouTube kit: {b['youtube_kit']}.", ""]
     open(os.path.join(ROOT, "metrics", "SCOREBOARD.md"), "w", encoding="utf-8").write("\n".join(L))
     print(f"scoreboard: views {tot['views']:,} ({bar['views']['pct']}%), comments by people {tot['comments_by_people']}, "
           f"shares {tot['shares']}, reel days queued {reel_days}, projection {proj:,}")
