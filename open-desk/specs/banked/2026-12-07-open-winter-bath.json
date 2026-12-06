@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-07-open-winter-bath",
+  "series": "The season",
+  "plate": "brand/photo/2026-09-19-bank/pack/towel-wet-dog.jpg",
+  "focus": [
+    100,
+    42
+  ],
+  "push": [
+    1.12,
+    1.22
+  ],
+  "panel": 800,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "Can I bathe my dog in winter?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "As little as possible in cold spells.",
+      "size": "hero",
+      "foot": "Source: ASPCA."
+    },
+    {
+      "t": 6.9,
+      "ground": "cream",
+      "headline": "PawVeda’s Today screen adds a seasonal note written for India.",
+      "body": "Send this to the one who bathes him."
+    }
+  ],
+  "drift": 0,
+  "banked": {
+    "date": "2026-12-06 (09:41 IST run)",
+    "why": "The one rewrite of 2026-12-07-open-paw-licking (new plate and topic). Fresh pass 2 (independent) FAIL: B1, 'PawVeda's Today screen adds a seasonal note written for India' fails the logo-swap test and says nothing about bathing (the third reel where this line was called bolted on); the hook broke 'Can I bathe my / dog in winter?'; and the dog reads as anxious (ears flat and back, head low, raised brows) next to a cold-weather message, with fused fingers on the lower hand. Passed F1 (~430 px brow to jaw), F4, F5, F6, S1, S2 (ASPCA 'as little as possible during cold spells'), S3, legibility, safe zones, words-match, caption and vet line. Second fail, so banked.",
+    "rebuild_note": "Topic barred from rebuild by the task prompt. Lessons: the Today screen's seasonal note is not a B1 fact any more (three critics); set the hero break by hand at 0 s too ('Can I bathe / my dog in winter?'); a wet dog being towelled reads anxious. Plate pack/towel-wet-dog: anxious face, right eye at the plate's right edge, fused fingers on the lower hand."
+  }
+}

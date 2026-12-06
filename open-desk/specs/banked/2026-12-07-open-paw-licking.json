@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-07-open-paw-licking",
+  "series": "Check at home",
+  "plate": "brand/photo/2026-10-19-campaign-bank/signs/paw-licking-dog.jpg",
+  "focus": [
+    58,
+    96
+  ],
+  "push": [
+    1.0,
+    1.1
+  ],
+  "panel": 800,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "Why does my dog keep licking his paws?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "A little is normal. Nonstop isn’t.",
+      "size": "hero",
+      "foot": "Source: AKC’s chief vet, Dr Jerry Klein."
+    },
+    {
+      "t": 6.2,
+      "ground": "cocoa",
+      "headline": "Nonstop? Look at his paws first.",
+      "body": "Check the nails, between the toes and pads, and the tops of his feet. Then ask your vet."
+    },
+    {
+      "t": 9.4,
+      "ground": "cream",
+      "headline": "PawVeda sorts a symptom into Emergency, Visit soon or Monitor.",
+      "body": "Send this to the one who walks him."
+    }
+  ],
+  "banked": {
+    "date": "2026-12-06 (09:41 IST run)",
+    "why": "Failed pass 2 (independent) once: S2, 'Nonstop isn't' distorts AKC's 'frequently and intensely'; B1, 'sorts a symptom into Emergency, Visit soon or Monitor' is logo-swappable without the can't-soften clause; safe zone, the paw sits at y 1580-1815 under Instagram's caption overlay; words vs picture, the tongue is on the wrist ~100 px above the paw; breaks 'paws?' widow, 'his / paws first', 'toes and / pads'; caption shortened PetMD's see-a-vet list. No hard fails. The safe-zone fault cannot be fixed on this plate: the paw is ~200 plate px from the bottom edge, so no crop or push lifts it above y 1580. The one rewrite moved to plate 2026-09-19-bank pack/towel-wet-dog as 2026-12-07-open-winter-bath.",
+    "rebuild_note": "Topic and copy are sound and sourced (AKC, Dr Jerry Klein, updated 1 Apr 2026; PetMD reviewed by Barri J. Morrison DVM). Needs a plate where the tongue is on the paw and the paw sits above y 1580. Plate signs/paw-licking-dog is clean (calm dog, face clean; toes soft and uncountable at large size) but unusable for a paw question."
+  }
+}
