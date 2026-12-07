@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-06T23:55:54.776614+00:00",
+ "built_at": "2026-12-07T00:32:45.146174+00:00",
  "today_ist": "2026-12-07",
  "followers": 9,
  "totals": {
@@ -165,6 +165,56 @@
    "sends_per_1000_reach": null
   }
  },
+ "shapes": {
+  "lane-dog-story": {
+   "posts": 22,
+   "median_reach": 335.0,
+   "max_reach": 1181,
+   "reach_900_plus": 8
+  },
+  "story": {
+   "posts": 19,
+   "median_reach": null,
+   "max_reach": null,
+   "reach_900_plus": 0
+  },
+  "early-mixed": {
+   "posts": 12,
+   "median_reach": 109,
+   "max_reach": 191,
+   "reach_900_plus": 0
+  },
+  "symptom-question": {
+   "posts": 11,
+   "median_reach": 121,
+   "max_reach": 604,
+   "reach_900_plus": 0
+  },
+  "food-or-care-card": {
+   "posts": 9,
+   "median_reach": 105,
+   "max_reach": 153,
+   "reach_900_plus": 0
+  },
+  "feed-carousel": {
+   "posts": 8,
+   "median_reach": 1.0,
+   "max_reach": 2,
+   "reach_900_plus": 0
+  },
+  "feed-image": {
+   "posts": 7,
+   "median_reach": 1.0,
+   "max_reach": 2,
+   "reach_900_plus": 0
+  },
+  "lofi": {
+   "posts": 7,
+   "median_reach": 112,
+   "max_reach": 118,
+   "reach_900_plus": 0
+  }
+ },
  "fun_lane_retire_flags": [],
  "measurement": {
   "posts_on_account": 93,
@@ -211,7 +261,7 @@
      "left": 191
     }
    ],
-   "youtube_kit": "not built (Actions -> shorts-kit)"
+   "youtube_kit": "youtube/KIT.md"
   }
  }
 }

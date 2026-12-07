@@ -33,6 +33,17 @@ Views per day, last 7 days: **935** (14 days: 826). At that rate the account end
 | story_video/house | 1 | 0 | None | None | 0 | None |
 | story_video/stories | 18 | 0 | None | None | 0 | None |
 
+| Shape (pass 8) | Posts | Median reach | Max | Reach 900+ |
+|---|---|---|---|---|
+| lane-dog-story | 22 | 335.0 | 1181 | 8 |
+| story | 19 | None | None | 0 |
+| early-mixed | 12 | 109 | 191 | 0 |
+| symptom-question | 11 | 121 | 604 | 0 |
+| food-or-care-card | 9 | 105 | 153 | 0 |
+| feed-carousel | 8 | 1.0 | 2 | 0 |
+| feed-image | 7 | 1.0 | 2 | 0 |
+| lofi | 7 | 112 | 118 | 0 |
+
 **Sends per 1,000 reach, all posts:** 0.19 (Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral).
 
 **Measurement health:** 88 of 93 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 29 of 29; stories with any number 0 of 18 logged (read from the API since 7 Dec: 0, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.09. Profile: not read yet (insights reads it from 8 Dec). Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
@@ -41,4 +52,4 @@ Views per day, last 7 days: **935** (14 days: 826). At that rate the account end
 
 Waitlist loads: True. join.pawveda.in live: False. pawveda.in parked: True. join.pawveda.in has no DNS record pointing at GitHub Pages. At the pawveda.in registrar add CNAME join -> dhruvshahi10.github.io. The house restores docs/CNAME the next day by itself.
 
-Collab posts published 0, queued 0. Trial Reels: 191 followers to go. YouTube kit: not built (Actions -> shorts-kit).
+Collab posts published 0, queued 0. Trial Reels: 191 followers to go. YouTube kit: youtube/KIT.md.

@@ -34,7 +34,9 @@
   "critique": "PASS (second pass)",
   "hook": "Tonight is the dress rehearsal.",
   "top5": true,
-  "source_folder": "1-POST-NEXT/_DIWALI-RUN/01-Tue-20-Oct-DUSSEHRA-dress-rehearsal"
+  "source_folder": "1-POST-NEXT/_DIWALI-RUN/01-Tue-20-Oct-DUSSEHRA-dress-rehearsal",
+  "shape": "feed-carousel",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-10-21-rehearsal-which-dog",
@@ -54,7 +56,9 @@
   "hook": "Last night was the rehearsal. Which dog did you have?",
   "top5": false,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/02-Wed-21-Oct-rehearsal-which-dog",
-  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action"
+  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action",
+  "shape": "early-mixed",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-10-22-ek-kishmish",
@@ -75,7 +79,9 @@
   "critique": "PASS",
   "hook": "Ek kishmish se kya hoga?",
   "top5": false,
-  "source_folder": "1-POST-NEXT/_DIWALI-RUN/03-Thu-22-Oct-ek-kishmish"
+  "source_folder": "1-POST-NEXT/_DIWALI-RUN/03-Thu-22-Oct-ek-kishmish",
+  "shape": "feed-image",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-10-23-pick-her-room",
@@ -95,7 +101,9 @@
   "hook": "16 days. Pick her room.",
   "top5": false,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/04-Fri-23-Oct-pick-her-room",
-  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action"
+  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action",
+  "shape": "early-mixed",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-10-24-lift-his-lip",
@@ -133,7 +141,9 @@
   "hook": "His nose is wet. Lift his lip anyway.",
   "top5": false,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/05-Sat-24-Oct-lift-his-lip",
-  "released": "2026-10-22: Dhruv in chat, post as built"
+  "released": "2026-10-22: Dhruv in chat, post as built",
+  "shape": "feed-carousel",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-10-25-cat-goes-under",
@@ -153,7 +163,9 @@
   "hook": "Your cat won't come to you. She'll go under something.",
   "top5": true,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/06-Sun-25-Oct-cat-goes-under",
-  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action"
+  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action",
+  "shape": "early-mixed",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-10-26-cat-24-hours",
@@ -174,7 +186,9 @@
   "critique": "PASS",
   "hook": "\"She'll eat when she's hungry.\"",
   "top5": false,
-  "source_folder": "1-POST-NEXT/_DIWALI-RUN/07-Mon-26-Oct-cat-24-hours"
+  "source_folder": "1-POST-NEXT/_DIWALI-RUN/07-Mon-26-Oct-cat-24-hours",
+  "shape": "feed-image",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-10-27-tail-height",
@@ -194,7 +208,9 @@
   "hook": "12 days. The diya sits at tail height.",
   "top5": false,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/08-Tue-27-Oct-tail-height",
-  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action"
+  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action",
+  "shape": "early-mixed",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-10-28-airplane-mode",
@@ -229,7 +245,9 @@
   "repackaged_from": "carousel",
   "repackaged_at": "2026-10-27",
   "changed": "format: carousel to slide reel, same approved slides and caption",
-  "predicted": "reach 40-180 like the other reels; watch share under 20% because of length"
+  "predicted": "reach 40-180 like the other reels; watch share under 20% because of length",
+  "shape": "early-mixed",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-10-29-cant-find-your-dog",
@@ -253,7 +271,9 @@
    "with": " The waitlist is in our bio.",
    "without": ""
   },
-  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action"
+  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action",
+  "shape": "early-mixed",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-10-30-carrier-comfort",
@@ -275,7 +295,9 @@
   "hook": "The carrier only comes out for the vet.",
   "top5": false,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/11-Fri-30-Oct-carrier-comfort",
-  "changed": "reverted to original image 28 Oct (Dhruv): slide-reel rejected"
+  "changed": "reverted to original image 28 Oct (Dhruv): slide-reel rejected",
+  "shape": "feed-image",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-10-31-who-shuts-the-door",
@@ -295,7 +317,9 @@
   "hook": "8 days. Who shuts the door?",
   "top5": false,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/12-Sat-31-Oct-who-shuts-the-door",
-  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action"
+  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action",
+  "shape": "early-mixed",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-01-roti-depends",
@@ -333,7 +357,9 @@
   "hook": "Roti? Depends on which dog.",
   "top5": false,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/13-Sun-01-Nov-roti-depends",
-  "changed": "reverted to original carousel 28 Oct (Dhruv): slide-reel rejected"
+  "changed": "reverted to original carousel 28 Oct (Dhruv): slide-reel rejected",
+  "shape": "feed-carousel",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-02-the-puddle",
@@ -355,7 +381,9 @@
   "hook": "Not from the puddle.",
   "top5": false,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/14-Mon-02-Nov-the-puddle",
-  "changed": "reverted to original image 28 Oct (Dhruv): slide-reel rejected"
+  "changed": "reverted to original image 28 Oct (Dhruv): slide-reel rejected",
+  "shape": "feed-image",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-03-c4-low-table-story",
@@ -373,7 +401,9 @@
   "critique": "PASS 4.1 -> moved to STORY",
   "hook": "The low table (story)",
   "top5": false,
-  "source_folder": "1-POST-NEXT/_DIWALI-RUN/STORIES-DIWALI-RUN/Tue-03-Nov-low-table-STORY-REEL"
+  "source_folder": "1-POST-NEXT/_DIWALI-RUN/STORIES-DIWALI-RUN/Tue-03-Nov-low-table-STORY-REEL",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-03-dahi-check-first",
@@ -411,7 +441,9 @@
   "hook": "Dahi: yes, no, or depends?",
   "top5": false,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/15-Tue-03-Nov-dahi-CHECK-FIRST",
-  "changed": "reverted to original carousel 28 Oct (Dhruv): slide-reel rejected"
+  "changed": "reverted to original carousel 28 Oct (Dhruv): slide-reel rejected",
+  "shape": "feed-carousel",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-04-laddoo-just-one",
@@ -431,7 +463,9 @@
   "hook": "Every Diwali, one guest feeds the dog a laddoo.",
   "top5": false,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/16-Wed-04-Nov-laddoo-just-one",
-  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action"
+  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action",
+  "shape": "early-mixed",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-05-c4b-walk-in-daylight",
@@ -452,7 +486,9 @@
   "top5": false,
   "source_folder": "pawveda-content-factory/out/2026-11-05-c4b-walk-in-daylight",
   "made": "2026-10-29",
-  "format_note": "reel with real motion and sound (24-QUALITY-BAR 2026-10-28)"
+  "format_note": "reel with real motion and sound (24-QUALITY-BAR 2026-10-28)",
+  "shape": "early-mixed",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-05-diwali-carousel",
@@ -490,7 +526,9 @@
    "with": " The waitlist is in our bio.",
    "without": ""
   },
-  "changed": "reverted to original carousel 28 Oct (Dhruv): slide-reel rejected"
+  "changed": "reverted to original carousel 28 Oct (Dhruv): slide-reel rejected",
+  "shape": "feed-carousel",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-06-hero-film",
@@ -514,7 +552,9 @@
    "with": ", and the waitlist is in our bio.\n\nIf your dog",
    "without": ". If your dog"
   },
-  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action"
+  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action",
+  "shape": "early-mixed",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-07-count-them",
@@ -534,7 +574,9 @@
   "hook": "Choti Diwali. Count them before the first rocket.",
   "top5": false,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/19-Sat-07-Nov-count-them",
-  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action"
+  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action",
+  "shape": "early-mixed",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-08-diwali-someone-in-the-room",
@@ -554,7 +596,9 @@
   "hook": "Diwali. One room. One shut door.",
   "top5": true,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/20-Sun-08-Nov-DIWALI-someone-in-the-room",
-  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action"
+  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action",
+  "shape": "early-mixed",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-09-morning-after",
@@ -574,7 +618,9 @@
   "hook": "The morning after. Walk the lane before she does.",
   "top5": false,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/21-Mon-09-Nov-morning-after",
-  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action"
+  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action",
+  "shape": "symptom-question",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-10-four-names-1-kaali",
@@ -597,7 +643,9 @@
   "made": "2026-11-06",
   "format_note": "lab track (doc 35), 13:00 companion; reel with real motion and sound (24-QUALITY-BAR)",
   "lab": true,
-  "thumb_offset_ms": 3600
+  "thumb_offset_ms": 3600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-10-still-jumpy",
@@ -617,7 +665,9 @@
   "hook": "Diwali's over. Still jumpy?",
   "top5": false,
   "source_folder": "1-POST-NEXT/_DIWALI-RUN/22-Tue-10-Nov-still-jumpy",
-  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action"
+  "trial_fallback": "400 OAuthException 10: Application does not have permission for this action",
+  "shape": "symptom-question",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-11-wait-or-go-cough",
@@ -644,7 +694,9 @@
   "waitlist_swap": {
    "with": "\n\nPawVeda is in beta, and the waitlist link is in our bio.",
    "without": ""
-  }
+  },
+  "shape": "symptom-question",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-11-aqi-should-you-walk",
@@ -665,7 +717,9 @@
   "top5": false,
   "source_folder": "pawveda-content-factory/out/2026-11-11-aqi-should-you-walk",
   "made": "2026-10-29",
-  "format_note": "reel with real motion and sound (24-QUALITY-BAR 2026-10-28)"
+  "format_note": "reel with real motion and sound (24-QUALITY-BAR 2026-10-28)",
+  "shape": "symptom-question",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-12-what-monitor-means-long",
@@ -690,7 +744,9 @@
   "waitlist_swap": {
    "with": " The link is in our bio.",
    "without": ""
-  }
+  },
+  "shape": "symptom-question",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-13-four-names-2-biscuit",
@@ -713,7 +769,9 @@
   "made": "2026-11-06",
   "format_note": "lab track (doc 35), 13:00 companion; reel with real motion and sound (24-QUALITY-BAR)",
   "lab": true,
-  "thumb_offset_ms": 2300
+  "thumb_offset_ms": 2300,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-13-cant-say-diagnosed",
@@ -738,7 +796,9 @@
   "waitlist_swap": {
    "with": " The link is in our bio.",
    "without": ""
-  }
+  },
+  "shape": "symptom-question",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-14-wait-or-go",
@@ -763,7 +823,9 @@
   "waitlist_swap": {
    "with": "\n\nPawVeda is in beta, and the waitlist link is in our bio.",
    "without": ""
-  }
+  },
+  "shape": "symptom-question",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-14-same-food-different-pet",
@@ -794,7 +856,9 @@
   "cut_reason": "feed-only post retired 8 Nov",
   "cut_by": "house",
   "cut_at": "2026-11-09T07:50:00+05:30",
-  "cut_note": "Ownership rule (00, 8 Nov): feed-only posts are converted to reels or cut. Conversion needs the factory, which this run could not reach."
+  "cut_note": "Ownership rule (00, 8 Nov): feed-only posts are converted to reels or cut. Conversion needs the factory, which this run could not reach.",
+  "shape": "feed-image",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-15-four-names-3-rani",
@@ -817,7 +881,9 @@
   "made": "2026-11-06",
   "format_note": "lab track (doc 35), 13:00 companion; reel with real motion and sound (24-QUALITY-BAR)",
   "lab": true,
-  "thumb_offset_ms": 2300
+  "thumb_offset_ms": 2300,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-15-first-cold-night-indie",
@@ -843,7 +909,9 @@
    "with": " The link is in our bio.",
    "without": ""
   },
-  "note": "Posts on 15 Nov regardless of the IMD forecast (Dhruv, 29 Oct: 'still post')."
+  "note": "Posts on 15 Nov regardless of the IMD forecast (Dhruv, 29 Oct: 'still post').",
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-16-what-monitor-means-short",
@@ -864,7 +932,9 @@
   "top5": false,
   "source_folder": "pawveda-content-factory/out/2026-11-16-what-monitor-means-short",
   "made": "2026-10-29",
-  "format_note": "reel with real motion and sound (24-QUALITY-BAR 2026-10-28)"
+  "format_note": "reel with real motion and sound (24-QUALITY-BAR 2026-10-28)",
+  "shape": "symptom-question",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-17-four-names-4-tiger",
@@ -887,7 +957,9 @@
   "made": "2026-11-06",
   "format_note": "lab track (doc 35), 13:00 companion; reel with real motion and sound (24-QUALITY-BAR)",
   "lab": true,
-  "thumb_offset_ms": 2200
+  "thumb_offset_ms": 2200,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-17-litter-box-apartments",
@@ -926,7 +998,9 @@
   "cut_reason": "feed-only post retired 8 Nov",
   "cut_by": "house",
   "cut_at": "2026-11-09T07:50:00+05:30",
-  "cut_note": "Ownership rule (00, 8 Nov): feed-only posts are converted to reels or cut. Conversion needs the factory, which this run could not reach."
+  "cut_note": "Ownership rule (00, 8 Nov): feed-only posts are converted to reels or cut. Conversion needs the factory, which this run could not reach.",
+  "shape": "feed-carousel",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-18-wait-or-go-limp",
@@ -953,7 +1027,9 @@
   "waitlist_swap": {
    "with": "\n\nPawVeda is in beta, and the waitlist link is in our bio.",
    "without": ""
-  }
+  },
+  "shape": "symptom-question",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-18-simba-four-answers",
@@ -978,7 +1054,9 @@
   "waitlist_swap": {
    "with": " The link is in our bio.",
    "without": ""
-  }
+  },
+  "shape": "symptom-question",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-19-four-names-5-one-page",
@@ -1005,7 +1083,9 @@
   "waitlist_swap": {
    "with": "\n\nPawVeda is in beta, and the waitlist link is in our bio.",
    "without": ""
-  }
+  },
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-19-blocked-by-name",
@@ -1026,7 +1106,9 @@
   "top5": false,
   "source_folder": "pawveda-content-factory/out/2026-11-19-blocked-by-name",
   "made": "2026-10-29",
-  "format_note": "reel with real motion and sound (24-QUALITY-BAR 2026-10-28)"
+  "format_note": "reel with real motion and sound (24-QUALITY-BAR 2026-10-28)",
+  "shape": "symptom-question",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-23-lofi-cooker-box",
@@ -1050,7 +1132,9 @@
   "format_note": "lo-fi test (00, 8 Nov), light gate: hard lines only",
   "predicted": "reach 100-400",
   "thumb_offset_ms": 600,
-  "test": "lofi"
+  "test": "lofi",
+  "shape": "lofi",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-24-shaadi-on-our-lane",
@@ -1073,7 +1157,9 @@
   "made": "2026-11-22",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 500-1,500; likes 30+; 1+ share; 2+ comments from people",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-25-lofi-roti-supervisor",
@@ -1097,7 +1183,9 @@
   "format_note": "lo-fi test (00, 8 Nov), light gate: hard lines only",
   "predicted": "reach 100-400",
   "thumb_offset_ms": 600,
-  "test": "lofi"
+  "test": "lofi",
+  "shape": "lofi",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-25-her-chair",
@@ -1120,7 +1208,9 @@
   "made": "2026-11-22",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 300-1,000; comments with where their gate dog sleeps",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-26-lofi-front-page",
@@ -1144,7 +1234,9 @@
   "format_note": "lo-fi test (00, 8 Nov), light gate: hard lines only",
   "predicted": "reach 100-400",
   "thumb_offset_ms": 600,
-  "test": "lofi"
+  "test": "lofi",
+  "shape": "lofi",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-26-milk-day-milkman",
@@ -1167,7 +1259,9 @@
   "made": "2026-11-22",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 300-1,000; saves; comments naming the morning person",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-27-lofi-follows-the-dhoop",
@@ -1191,7 +1285,9 @@
   "format_note": "lo-fi test (00, 8 Nov), light gate: hard lines only",
   "predicted": "reach 100-400",
   "thumb_offset_ms": 600,
-  "test": "lofi"
+  "test": "lofi",
+  "shape": "lofi",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-27-four-names-one-record",
@@ -1214,7 +1310,9 @@
   "made": "2026-11-22",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 300-1,000; the week's most comments (gate-dog names)",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-28-lofi-istri-basket",
@@ -1238,7 +1336,9 @@
   "format_note": "lo-fi test (00, 8 Nov), light gate: hard lines only",
   "predicted": "reach 100-400",
   "thumb_offset_ms": 600,
-  "test": "lofi"
+  "test": "lofi",
+  "shape": "lofi",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-28-new-in-the-building",
@@ -1261,7 +1361,9 @@
   "made": "2026-11-22",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 300-1,000; forwards to people who just moved",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-29-open-grape",
@@ -1290,7 +1392,9 @@
   "desk": "open",
   "series": "Can my dog eat this?",
   "forward": "whoever keeps the fruit bowl at home",
-  "test": "open-desk"
+  "test": "open-desk",
+  "shape": "food-or-care-card",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-29-lofi-milkman-bike",
@@ -1314,7 +1418,9 @@
   "format_note": "lo-fi test (00, 8 Nov), light gate: hard lines only",
   "predicted": "reach 100-400",
   "thumb_offset_ms": 600,
-  "test": "lofi"
+  "test": "lofi",
+  "shape": "lofi",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-29-sunday-cricket",
@@ -1337,7 +1443,9 @@
   "made": "2026-11-22",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 400-1,500; shares to cricket groups; likes",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-29-open-crocin",
@@ -1366,7 +1474,9 @@
   "desk": "open",
   "series": "Show the working",
   "forward": "whoever keeps the medicine drawer at home",
-  "test": "open-desk"
+  "test": "open-desk",
+  "shape": "food-or-care-card",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-30-open-ghee",
@@ -1395,7 +1505,9 @@
   "desk": "open",
   "series": "Can my dog eat this?",
   "forward": "whoever adds ghee to his roti at home",
-  "test": "open-desk"
+  "test": "open-desk",
+  "shape": "food-or-care-card",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-30-lofi-scooter-seat",
@@ -1419,7 +1531,9 @@
   "format_note": "lo-fi test (00, 8 Nov), light gate: hard lines only",
   "predicted": "reach 100-400 (same as its six)",
   "thumb_offset_ms": 600,
-  "test": "lofi"
+  "test": "lofi",
+  "shape": "lofi",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-30-cold-gate-anyway",
@@ -1442,7 +1556,9 @@
   "made": "2026-11-28",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 600-1,800, 2+ shares",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-11-30-open-roti",
@@ -1471,7 +1587,9 @@
   "desk": "open",
   "series": "Can my dog eat this?",
   "forward": "whoever slips him a piece of roti at dinner",
-  "test": "open-desk"
+  "test": "open-desk",
+  "shape": "food-or-care-card",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-01-open-chai",
@@ -1500,7 +1618,9 @@
   "desk": "open",
   "series": "Can my dog eat this?",
   "forward": "whoever pours him the last of the chai",
-  "test": "open-desk"
+  "test": "open-desk",
+  "shape": "food-or-care-card",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-01-story-01",
@@ -1518,7 +1638,9 @@
   "lane": "stories",
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-01-stories",
-  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'"
+  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-01-story-03",
@@ -1536,7 +1658,9 @@
   "lane": "stories",
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-01-stories",
-  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'"
+  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-01-c-ai-cant-soften",
@@ -1573,7 +1697,9 @@
   "source_folder": "pawveda-content-factory/out/2026-12-01-c-ai-cant-soften",
   "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning' (veto window waived for today's set, 00 28 Nov)",
   "fun_format": "Label Court",
-  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)",
+  "shape": "feed-carousel",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-01-waiting-close",
@@ -1596,7 +1722,9 @@
   "made": "2026-11-28",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 500-1,500",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-01-open-sweater",
@@ -1625,7 +1753,9 @@
   "desk": "open",
   "series": "The season",
   "forward": "whoever does the morning walk",
-  "test": "open-desk"
+  "test": "open-desk",
+  "shape": "food-or-care-card",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-01-story-05",
@@ -1643,7 +1773,9 @@
   "lane": "stories",
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-01-stories",
-  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'"
+  "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-02-story-01",
@@ -1660,7 +1792,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-02-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-02-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-02-open-cat-dahi",
@@ -1689,7 +1823,9 @@
   "desk": "open",
   "series": "Can my dog eat this?",
   "forward": "whoever feeds her when you're out",
-  "test": "open-desk"
+  "test": "open-desk",
+  "shape": "food-or-care-card",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-02-story-03",
@@ -1706,7 +1842,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-02-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-02-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-02-p-ball-not-returned",
@@ -1730,7 +1868,9 @@
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-02-p-ball-not-returned",
   "fun_format": "her week",
-  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)",
+  "shape": "feed-image",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-02-story-04",
@@ -1747,7 +1887,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-02-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-02-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-02-shaadi-stage",
@@ -1770,7 +1912,9 @@
   "made": "2026-11-28",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 500-2,000; the week's most shares",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-02-story-05",
@@ -1787,7 +1931,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-02-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-02-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-03-story-01",
@@ -1804,7 +1950,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-03-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-03-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-03-open-puppy-vaccines",
@@ -1833,7 +1981,9 @@
   "desk": "open",
   "series": "First week home",
   "forward": "the friend who just brought a puppy home",
-  "test": "open-desk"
+  "test": "open-desk",
+  "shape": "food-or-care-card",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-03-story-02",
@@ -1850,7 +2000,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-03-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-03-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-03-wait-or-go-gate",
@@ -1874,7 +2026,9 @@
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 300-900; 5+ comments from people",
   "thumb_offset_ms": 600,
-  "test": "breaks F4"
+  "test": "breaks F4",
+  "shape": "symptom-question",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-03-story-03",
@@ -1891,7 +2045,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-03-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-03-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-09-c-before-the-vet",
@@ -1927,7 +2083,9 @@
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-09-c-before-the-vet",
   "fun_format": "one-picture laugh",
-  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)",
+  "shape": "feed-carousel",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-03-story-04",
@@ -1944,7 +2102,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-03-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-03-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-03-waiting-small",
@@ -1968,7 +2128,9 @@
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach under half of arm 1",
   "thumb_offset_ms": 600,
-  "test": "breaks F1"
+  "test": "breaks F1",
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-03-story-05",
@@ -1985,7 +2147,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-03-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-03-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-03-open-litter-boxes",
@@ -2014,7 +2178,9 @@
   "desk": "open",
   "series": "First week home",
   "forward": "the friend with two cats",
-  "test": "open-desk"
+  "test": "open-desk",
+  "shape": "food-or-care-card",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-04-story-01",
@@ -2031,7 +2197,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-04-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-04-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-04-story-02",
@@ -2048,7 +2216,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-04-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-04-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-04-chai-stall-bench",
@@ -2071,7 +2241,9 @@
   "made": "2026-11-28",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 400-1,200",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-04-story-03",
@@ -2088,7 +2260,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-04-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-04-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-08-p-four-answers-one-band",
@@ -2112,7 +2286,9 @@
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-08-p-four-answers-one-band",
   "fun_format": "this or that",
-  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)",
+  "shape": "feed-image",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-04-story-04",
@@ -2129,7 +2305,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-04-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-04-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-04-his-scooter-street",
@@ -2152,7 +2330,9 @@
   "made": "2026-11-28",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 400-1,200",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-04-story-05",
@@ -2169,7 +2349,9 @@
   "critique": "PASS (independent critic pass 2, or re-check after one rewrite), 1 Dec ~01:50 IST",
   "lane": "stories",
   "maker": "house",
-  "source_folder": "pawveda-content-factory/out/2026-12-04-stories"
+  "source_folder": "pawveda-content-factory/out/2026-12-04-stories",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-01-story-02",
@@ -2188,7 +2370,9 @@
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-01-stories",
   "released": "2026-12-01 00:24 IST: Dhruv in chat, 'start today ie tuesday morning'",
-  "reslotted": "2026-12-03: missed 2026-12-01 12:30 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-05 12:30 IST: first empty 12:30 story slot at least 12 h away; the frame names no weekday. Media, caption and gate result unchanged."
+  "reslotted": "2026-12-03: missed 2026-12-01 12:30 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-05 12:30 IST: first empty 12:30 story slot at least 12 h away; the frame names no weekday. Media, caption and gate result unchanged.",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-05-baraat-leading",
@@ -2211,7 +2395,9 @@
   "made": "2026-11-28",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 500-1,500",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-07-c-who-looks-out-for-her",
@@ -2247,7 +2433,9 @@
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-07-c-who-looks-out-for-her",
   "fun_format": "Show The Working",
-  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)",
+  "shape": "feed-carousel",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-05-his-scooter-indoor",
@@ -2271,7 +2459,9 @@
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach under half of arm 1",
   "thumb_offset_ms": 600,
-  "test": "breaks F2"
+  "test": "breaks F2",
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-06-ours-calls-her",
@@ -2294,7 +2484,9 @@
   "made": "2026-11-28",
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 400-1,200; the week's most comments (10+)",
-  "thumb_offset_ms": 600
+  "thumb_offset_ms": 600,
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-15-t-dear-santa-chair",
@@ -2318,7 +2510,9 @@
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-15-t-dear-santa-chair",
   "fun_format": "trend pick",
-  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)"
+  "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)",
+  "shape": "feed-image",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-01-aunty-late-day",
@@ -2342,7 +2536,9 @@
   "format_note": "Round 2 shape (00, 22 Nov): face at 0 s, street, her person, line about her",
   "predicted": "reach 300-900",
   "thumb_offset_ms": 600,
-  "reslotted": "2026-12-03: missed 2026-12-01 13:00 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-06 19:00 IST: T-B arm 1; first empty feed slot at least 12 h away. Media, caption and gate result unchanged."
+  "reslotted": "2026-12-03: missed 2026-12-01 13:00 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-06 19:00 IST: T-B arm 1; first empty feed slot at least 12 h away. Media, caption and gate result unchanged.",
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-10-p-chai-stall-bench",
@@ -2369,7 +2565,9 @@
   "fun_format_note": "tagged 7 Dec by overnight pass 1 from the slot weekday (47 §3 rotation)",
   "first_comment_was": "Tag the person who's always first at your chai stall.",
   "first_comment_note": "7 Dec 2026, overnight 10x pass 3: explicit ask removed (Instagram does not recommend posts that ask for a specific word or a tag); new comment passed an independent critic",
-  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4.",
+  "shape": "feed-image",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-02-aunty-late-night",
@@ -2395,7 +2593,9 @@
   "thumb_offset_ms": 600,
   "reslotted": "2026-12-03: missed 2026-12-02 13:00 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-07 19:00 IST: T-B arm 2; same slot time the day after arm 1, as the test was built. Media, caption and gate result unchanged.",
   "first_comment_was": "Who does your lane dog wait for? One word.",
-  "first_comment_note": "7 Dec 2026, overnight 10x pass 3: explicit ask removed (Instagram does not recommend posts that ask for a specific word or a tag); new comment passed an independent critic"
+  "first_comment_note": "7 Dec 2026, overnight 10x pass 3: explicit ask removed (Instagram does not recommend posts that ask for a specific word or a tag); new comment passed an independent critic",
+  "shape": "lane-dog-story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-08-story-desk",
@@ -2414,7 +2614,9 @@
   "maker": "house",
   "segment": "2AM Desk (47 §5)",
   "source_folder": "pawveda-content-factory/out/2026-12-08-stories-prod",
-  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4.",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-02-story-02",
@@ -2433,7 +2635,9 @@
   "maker": "house",
   "source_folder": "pawveda-content-factory/out/2026-12-02-stories",
   "reslotted": "2026-12-03: missed 2026-12-02 12:30 IST (publisher did not run between about 10:00 and 19:00 IST that day (no failure recorded)); moved to 2026-12-09 12:30 IST: the frame says 'Wednesday:', so it moves to the next Wednesday. Media, caption and gate result unchanged.",
-  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4.",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-09-story-desk",
@@ -2452,7 +2656,9 @@
   "maker": "house",
   "segment": "2AM Desk (47 §5)",
   "source_folder": "pawveda-content-factory/out/2026-12-09-stories-prod",
-  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4.",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-10-story-desk",
@@ -2471,7 +2677,9 @@
   "maker": "house",
   "segment": "2AM Desk (47 §5)",
   "source_folder": "pawveda-content-factory/out/2026-12-10-stories-prod",
-  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4.",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-11-story-desk",
@@ -2490,7 +2698,9 @@
   "maker": "house",
   "segment": "2AM Desk (47 §5)",
   "source_folder": "pawveda-content-factory/out/2026-12-11-stories-prod",
-  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4.",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  },
  {
   "id": "2026-12-13-story-desk",
@@ -2509,6 +2719,8 @@
   "maker": "house",
   "segment": "2AM Desk (47 §5)",
   "source_folder": "pawveda-content-factory/out/2026-12-13-stories-prod",
-  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4."
+  "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4.",
+  "shape": "story",
+  "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
  }
 ]

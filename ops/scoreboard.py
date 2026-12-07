@@ -89,6 +89,14 @@ def main(today=None):
         if m:
             sends[key][0] += m.get("shares") or 0
             sends[key][1] += m.get("reach") or 0
+    # reach by shape (overnight pass 8): the unit the house keeps or kills; "breakouts" = reach 900+
+    shapes = collections.defaultdict(list)
+    for pid, p in published.items():
+        m = newest.get(p.get("media_id"))
+        shapes[by_id.get(pid, {}).get("shape", "untagged")].append(m.get("reach") if m else None)
+    shape_rows = {k: {"posts": len(v), "median_reach": med(v), "max_reach": max([x for x in v if x is not None], default=None),
+                      "reach_900_plus": sum(1 for x in v if x and x >= 900)}
+                  for k, v in sorted(shapes.items(), key=lambda kv: -len(kv[1]))}
     lane_rows = {k: {"posts": len(v), "measured": sum(x is not None for x in v), "median_reach": med(v),
                      "max_reach": max([x for x in v if x is not None], default=None),
                      "shares": sends[k][0],
@@ -191,7 +199,7 @@ def main(today=None):
            "best_reel_views": best_views, "best_reach": best_reach, "checkpoints": cps,
            "queue": {"reel_days_unbroken": reel_days, "any_post_days_unbroken": any_days, "last_reel_queued": last_reel,
                      "per_day": {d: dict(c) for d, c in sorted(per_day.items())}},
-           "lanes": lane_rows, "fun_lane_retire_flags": fun_flags, "measurement": health}
+           "lanes": lane_rows, "shapes": shape_rows, "fun_lane_retire_flags": fun_flags, "measurement": health}
     json.dump(out, open(os.path.join(ROOT, "metrics", "scoreboard.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     L = [f"# PawVeda scoreboard, {today.isoformat()}", "",
@@ -209,6 +217,8 @@ def main(today=None):
           "| Lane | Posts | Measured | Median reach | Max | Shares | Sends per 1,000 reach |", "|---|---|---|---|---|---|---|"]
     L += [f"| {k} | {v['posts']} | {v['measured']} | {v['median_reach']} | {v['max_reach']} | {v['shares']} | "
           f"{v['sends_per_1000_reach']} |" for k, v in lane_rows.items()]
+    L += ["", "| Shape (pass 8) | Posts | Median reach | Max | Reach 900+ |", "|---|---|---|---|---|"]
+    L += [f"| {k} | {v['posts']} | {v['median_reach']} | {v['max_reach']} | {v['reach_900_plus']} |" for k, v in shape_rows.items()]
     tot_reach = sum(x[1] for x in sends.values())
     L += ["", f"**Sends per 1,000 reach, all posts:** {round(1000 * tot['shares'] / tot_reach, 2) if tot_reach else None} "
               "(Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral)."]
