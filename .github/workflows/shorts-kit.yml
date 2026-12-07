@@ -10,7 +10,7 @@ on:
         description: "How many reels"
         default: "5"
 concurrency:
-  group: house
+  group: shorts-kit   # never queue behind or in front of the publisher (one pending run per group)
   cancel-in-progress: false
 permissions:
   contents: write
