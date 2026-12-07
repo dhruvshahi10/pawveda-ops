@@ -2722,5 +2722,59 @@
   "keep_rule": "00, 1 Dec 2026 (Dhruv's ask, binding): stories five a day and the 16:00 fun lane are not converted or cut by the 8 Nov rule; the Monday-run prompt's step 3 ('a story entry is cut', 'carousel or single image converted or cut') predates it and 00 wins over the prompt. Tagged 7 Dec, overnight 10x pass 4.",
   "shape": "story",
   "shape_note": "tagged by overnight pass 8 from the id (7 Dec); check by eye before trusting a single row"
+ },
+ {
+  "id": "2026-12-08-x-sleeping-breaths",
+  "day": 50,
+  "slot": "2026-12-08T19:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-08-x-sleeping-breaths/reel.mp4"
+  ],
+  "caption": "How many breaths a minute is normal for a sleeping dog or cat?\n\nFor most healthy dogs and cats, 15–30 breaths a minute while asleep is normal. Count each rise of the chest for 30 seconds and double it, or count for a full minute. For cats, don't count while they're purring.\n\nIf the rate is consistently above 30, or stays high over a couple of hours, call your vet. A cat breathing with her mouth open or panting needs a vet now.\n\nDescribe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor. PawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your pet right now, a vet is the right call.\n\nFor whoever's up with her at night.\n\nSources: VCA Animal Hospitals, home breathing rate evaluation; AAHA, respiratory distress in pets; PDSA, breathing problems in cats. Made with AI: drawn and animated in code.\n\n#DogHealthIndia #CatHealth #PetParentsIndia #IndieDogs",
+  "alt": [],
+  "first_comment": "What's one thing your dog or cat does in their sleep that you've learned to watch?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (pass 2, independent critic, 7 Dec, after one rewrite): 24 code-explainer gate, 52, hard lines; every claim traced to blueprint sources. firstseconds PASS; copycheck ok; loudness -15.0/-14.9 LUFS.",
+  "hook": "How fast should she breathe asleep?",
+  "top5": false,
+  "source_folder": "pawveda-content-factory/out/2026-12-08-x-sleeping-breaths",
+  "made": "2026-12-07",
+  "format_note": "code explainer (Dhruv, 7 Dec 22:40 IST, 24): drawn and animated in code, 0 credits",
+  "predicted": "new shape, no base rate: first pool (under 200) most likely; a save or send is the signal",
+  "thumb_offset_ms": 600,
+  "shape": "code-explainer",
+  "origin": "ad-hoc",
+  "test": "code-explainer",
+  "maker": "house"
+ },
+ {
+  "id": "2026-12-09-x-lilies-cats",
+  "day": 51,
+  "slot": "2026-12-09T19:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-09-x-lilies-cats/reel.mp4"
+  ],
+  "caption": "Are lilies poisonous to cats?\n\nLilies in the true lily and daylily families are very dangerous for cats. The entire plant is toxic: stem, leaves, flowers, pollen, even the water in the vase. Lily poisoning can cause fatal kidney failure in less than 3 days.\n\nAny lily contact: call a vet now. Seen 18 hours or more later, the kidney damage is generally permanent. Peace lilies and calla lilies are different: they irritate the mouth but don't cause kidney failure.\n\nDescribe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor. PawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nFor whoever brings flowers home.\n\nSource: US FDA, Animal Health Literacy, lilies and cats. Made with AI: drawn and animated in code.\n\n#CatsOfIndia #CatHealth #PetParentsIndia",
+  "alt": [],
+  "first_comment": "Which flowers end up in your home most often?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (pass 2, independent critic, 7 Dec, after one rewrite): 24 code-explainer gate, 52, hard lines; every claim traced to blueprint sources. firstseconds PASS; copycheck ok; loudness -15.0/-14.9 LUFS.",
+  "hook": "Are lilies safe if you have a cat?",
+  "top5": false,
+  "source_folder": "pawveda-content-factory/out/2026-12-09-x-lilies-cats",
+  "made": "2026-12-07",
+  "format_note": "code explainer (Dhruv, 7 Dec 22:40 IST, 24): drawn and animated in code, 0 credits",
+  "predicted": "new shape, no base rate: first pool (under 200) most likely; a save or send is the signal",
+  "thumb_offset_ms": 600,
+  "shape": "code-explainer",
+  "origin": "ad-hoc",
+  "test": "code-explainer",
+  "maker": "house"
  }
 ]
