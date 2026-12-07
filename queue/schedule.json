@@ -2776,5 +2776,32 @@
   "origin": "ad-hoc",
   "test": "code-explainer",
   "maker": "house"
+ },
+ {
+  "id": "2026-12-08-x-onion-gravy-cats",
+  "day": 50,
+  "slot": "2026-12-08T16:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-08-x-onion-gravy-cats/reel.mp4"
+  ],
+  "caption": "Can cats eat food with onion or garlic?\n\nOnion and garlic can damage a cat's or dog's red blood cells. Raw, cooked, dried and granulated forms have all caused poisoning; dried flakes and powders are a particular concern. Cats are the most sensitive: less than a teaspoon of cooked onion has made a cat ill. Signs can take days to show.\n\nKeep curry, gravy and sabzi bowls out of reach. If your cat has eaten some, call your vet.\n\nDescribe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor. PawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nFor whoever cooks the sabzi.\n\nSource: Merck Veterinary Manual, garlic and onion toxicosis in animals. Made with AI: drawn and animated in code.\n\n#CatsOfIndia #CatHealth #PetParentsIndia",
+  "alt": [],
+  "first_comment": "Where does your cat wait while you cook?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS (pass 2, independent critic, 7 Dec, after one rewrite): 24 code-explainer gate, 52, hard lines; every claim traced to Merck. firstseconds PASS; copycheck ok; loudness -14.9 LUFS.",
+  "hook": "Can my cat lick the curry bowl?",
+  "top5": false,
+  "source_folder": "pawveda-content-factory/out/2026-12-08-x-onion-gravy-cats",
+  "made": "2026-12-07",
+  "format_note": "code explainer (Dhruv, 7 Dec 22:40 IST, 24): drawn and animated in code, 0 credits",
+  "predicted": "new shape, no base rate: first pool (under 200) most likely; a save or send is the signal",
+  "thumb_offset_ms": 600,
+  "shape": "code-explainer",
+  "origin": "ad-hoc",
+  "test": "code-explainer",
+  "maker": "house"
  }
 ]
