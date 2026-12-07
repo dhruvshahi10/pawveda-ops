@@ -1,22 +1,22 @@
 {
- "built_at": "2026-12-07T00:32:45.146174+00:00",
+ "built_at": "2026-12-07T00:38:39.069700+00:00",
  "today_ist": "2026-12-07",
  "followers": 9,
  "totals": {
-  "views": 20783,
-  "reach": 16698,
-  "likes": 438,
-  "comments": 70,
+  "views": 21396,
+  "reach": 17212,
+  "likes": 470,
+  "comments": 73,
   "shares": 3,
-  "saved": 15,
+  "saved": 17,
   "comments_by_people": 5
  },
  "bar": {
   "views": {
-   "have": 20783,
+   "have": 21396,
    "need": 1000000,
-   "pct": 2.08,
-   "per_day_needed": 39169
+   "pct": 2.14,
+   "per_day_needed": 39144
   },
   "comments_by_people": {
    "have": 5,
@@ -25,10 +25,10 @@
    "per_day_needed": 400
   },
   "likes": {
-   "have": 438,
+   "have": 470,
    "need": 100000,
-   "pct": 0.44,
-   "per_day_needed": 3982
+   "pct": 0.47,
+   "per_day_needed": 3981
   },
   "shares": {
    "have": 3,
@@ -38,9 +38,9 @@
   }
  },
  "days_left": 25,
- "views_per_day_7d": 935,
- "views_per_day_14d": 826,
- "projected_views_31_dec": 44158,
+ "views_per_day_7d": 901,
+ "views_per_day_14d": 870,
+ "projected_views_31_dec": 43921,
  "best_reel_views": 1584,
  "best_reach": 1181,
  "checkpoints": [
@@ -95,7 +95,7 @@
   "carousel/fun": {
    "posts": 3,
    "measured": 3,
-   "median_reach": 1,
+   "median_reach": 2,
    "max_reach": 2,
    "shares": 0,
    "sends_per_1000_reach": 0.0
@@ -110,8 +110,8 @@
   },
   "image/fun": {
    "posts": 3,
-   "measured": 2,
-   "median_reach": 1.0,
+   "measured": 3,
+   "median_reach": 1,
    "max_reach": 1,
    "shares": 0,
    "sends_per_1000_reach": 0.0
@@ -126,7 +126,7 @@
   },
   "reel/house": {
    "posts": 45,
-   "measured": 42,
+   "measured": 44,
    "median_reach": 134.0,
    "max_reach": 1181,
    "shares": 3,
@@ -168,7 +168,7 @@
  "shapes": {
   "lane-dog-story": {
    "posts": 22,
-   "median_reach": 335.0,
+   "median_reach": 312.5,
    "max_reach": 1181,
    "reach_900_plus": 8
   },
@@ -204,7 +204,7 @@
   },
   "feed-image": {
    "posts": 7,
-   "median_reach": 1.0,
+   "median_reach": 1,
    "max_reach": 2,
    "reach_900_plus": 0
   },
@@ -217,8 +217,8 @@
  },
  "fun_lane_retire_flags": [],
  "measurement": {
-  "posts_on_account": 93,
-  "posts_with_numbers": 88,
+  "posts_on_account": 97,
+  "posts_with_numbers": 91,
   "missing_snapshot_days": [
    "2026-12-03"
   ],
@@ -229,10 +229,14 @@
   "stories_read_from_api": 0,
   "story_replies": 0,
   "story_follows": 0,
-  "publisher_first_comments_counted_out": 65,
-  "reels_with_skip_rate": 0,
-  "follows_per_1000_views_14d": 0.09,
-  "profile": "not read yet (insights reads it from 8 Dec)",
+  "publisher_first_comments_counted_out": 68,
+  "reels_with_skip_rate": 69,
+  "follows_per_1000_views_14d": 0.08,
+  "profile": {
+   "name": "PawVeda • Dog & Cat Health",
+   "bio_set": true,
+   "link": "https://join.pawveda.in"
+  },
   "comment_desk": {
    "seen": 0,
    "auto_replied": 0,
@@ -249,7 +253,7 @@
   "beyond_feed": {
    "waitlist_loads": true,
    "join_pawveda_in_live": false,
-   "pawveda_in_parked": true,
+   "pawveda_in_parked": null,
    "links_what_to_do": "join.pawveda.in has no DNS record pointing at GitHub Pages. At the pawveda.in registrar add CNAME join -> dhruvshahi10.github.io. The house restores docs/CNAME the next day by itself.",
    "collab_posts_published": 0,
    "collab_posts_queued": 0,
