@@ -54,7 +54,8 @@ if (spec.footage) {
 const [fx, fy] = spec.focus || [50, 45];
 
 /* ---------- type panel beats ---------- */
-const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// \n in a spec string is a hand-set line break (7 Dec 2026, evening run: breaks set by hand, not left to wrap)
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\n/g, '<br>');
 const beatHtml = (b, i) => {
   const t0 = b.t, t1 = beats[i + 1]?.t ?? duration;
   const ground = b.ground === 'cocoa' ? 'cocoa' : 'cream';

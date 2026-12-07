@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-08-open-shaadi-bones",
+  "series": "E-lane-food",
+  "plate": "brand/photo/2026-10-19-campaign-bank/covers-L10/baraat-gate-dog.jpg",
+  "focus": [
+    43,
+    47
+  ],
+  "push": [
+    2.5,
+    2.65
+  ],
+  "drift": -1,
+  "panel": 760,
+  "duration": 13.9,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "Can Bhuri have\nchicken bones\nfrom the shaadi?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "No bones\nfor her.",
+      "size": "hero"
+    },
+    {
+      "t": 4.5,
+      "ground": "cocoa",
+      "body": "Cooked chicken bones\ncan easily break\ninto sharp pieces\nwhen a dog chews them.",
+      "foot": "Source: Dr Sandra Mitchell, PetMD."
+    },
+    {
+      "t": 7.6,
+      "ground": "cream",
+      "headline": "Already ate one?",
+      "body": "Keep a close eye on her.\nIf symptoms start,\nget her to a vet right away."
+    },
+    {
+      "t": 10.4,
+      "ground": "cream",
+      "headline": "A community dog\ncan be added to My Pack\nand given a health record.",
+      "body": "For whoever feeds the dogs\non your lane."
+    }
+  ],
+  "test": "breaks F1 (face small at 0 s, labelled arm, 24 learning rule 2); E-lane-food arm 1",
+  "banked": {
+    "date": "2026-12-07 (21:41 IST run)",
+    "why": "Failed pass 2 twice. First (independent) FAIL, one blocking item: line breaks split phrases on three beats ('can / easily break', 'sharp / pieces'; 'No. Keep them / away from her.' read as keeping the bones; 'For whoever feeds / the dogs'). Rewritten once (answer 'No bones / for her.', fact set as four phrase lines with its source line directly under it, for_line 'For whoever feeds the dogs / on your lane.', caption vet line 'after eating a bone', alt text fixed to the crop). Fresh pass 2 FAIL, one blocking item, caption only: 'PetMD says ... if any symptoms start, to seek veterinary attention immediately' dropped the source's 'or they are a puppy' clause, which a lane feeder with a litter could read as watch-and-wait. Everything else passed on the fresh read: no hard fails, quotes verbatim, F1 readable as a labelled arm (head y~944-1185), F4, F5, S1, S2, S3, B1 verbatim, legibility, safe zones, line breaks, alt text, plate clean.",
+    "rebuild": "Ready as is: the caption_draft below already carries the fix ('or if it's a puppy'). Spec, plate and framing unchanged. Optional: puppy carve-out on screen; nudge the cocoa beats ~16 px down (badge pill top y236 sits inside Instagram's top bar to y~250); a larger push (2.5 -> 2.8) so the move reads; a person checks at phone size the rounded shape between belly and inner hind leg (x230-300, y1330-1400) that could read male under 'her'.",
+    "caption_draft": "CAPTION:\nCan dogs eat chicken bones? It's shaadi season on Bhuri's lane.\n\nNo bones for her. Dr Sandra C. Mitchell, DVM, writes on PetMD: \"Once a chicken bone is cooked, it becomes much more fragile and can easily break into sharp pieces when a pup chews them.\" And: \"As a rule, don't feed bones to your dog at all, and don't allow your pup any access to them.\"\n\nIf she has already eaten one, PetMD says to keep a very close eye on her, and if any symptoms start, or if it's a puppy, to seek veterinary attention immediately.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If a dog on your lane is unwell after eating a bone, a vet is the right call.\n\nA community dog can be added to My Pack and given a health record. That's PawVeda, in beta.\n\nFor whoever feeds the dogs on your lane.\n\nSource: PetMD, \"What To Do if Your Dog Ate a Chicken Bone\" (Sandra C. Mitchell, DVM; reviewed by Barri J. Morrison, DVM; updated 31 May 2024).\n\nThe dog and the people in this video are AI-generated; it isn't a real case.\n\n#IndieDogs #StreetDogsOfIndia #CommunityDogs #CanDogsEat #ChickenBones\n\nALT TEXT:\nA 13.9-second reel. Top panel on cream: \"Can Bhuri have chicken bones from the shaadi?\" Below, at night, a tan street dog with a reddish-brown collar stands behind a tall iron gate, looking at the camera, while people in white-and-gold band uniforms, blurred, fill the lane behind her under strings of lights. The camera pushes in slowly. Dark brown panel: \"The answer. No bones for her.\" Then: \"Cooked chicken bones can easily break into sharp pieces when a dog chews them. Source: Dr Sandra Mitchell, PetMD.\" Then, on cream: \"Already ate one? Keep a close eye on her. If symptoms start, get her to a vet right away.\" Last: \"A community dog can be added to My Pack and given a health record. For whoever feeds the dogs on your lane.\" The dog and the people are AI-generated.\n\nFIRST COMMENT:\nWhat happens to the shaadi leftovers on your lane?\n"
+  }
+}
