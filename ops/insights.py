@@ -2,12 +2,12 @@
 reach column (which Meta has announced it is removing). Writes metrics/<date>.json and metrics/latest.json."""
 from common import load, save, now, log, graph, GraphError, IG_ID, DRY, IST
 
-# reels_skip_rate (share of views that left inside 3 s) and reposts added 7 Dec 2026 (doc 50 pass 2; doc 40 run 2's
+# reels_skip_rate (share of views that left inside 3 s) added 7 Dec 2026 (reposts dropped the same day: null on every post, and asking for it forced a slow per-metric fallback) (doc 50 pass 2; doc 40 run 2's
 # trial): the only direct mark for a reel's first seconds. Meta marks skip rate as estimated; fetch() records a refused
 # metric as None without losing the others.
 REEL = ["reach", "views", "likes", "comments", "shares", "saved", "total_interactions",
-        "ig_reels_avg_watch_time", "ig_reels_video_view_total_time", "reels_skip_rate", "reposts"]
-FEED = ["reach", "views", "likes", "comments", "shares", "saved", "total_interactions", "reposts"]
+        "ig_reels_avg_watch_time", "ig_reels_video_view_total_time", "reels_skip_rate"]
+FEED = ["reach", "views", "likes", "comments", "shares", "saved", "total_interactions"]
 # Stories (added 7 Dec 2026, overnight pass 1): 18 of 18 logged stories had no number, because /media never
 # returns stories and story insights vanish 24 h after posting. This daily run (00:05 IST) is inside 24 h of every
 # story posted that day, so it reads them from /stories and keeps them in metrics/stories.json for good.

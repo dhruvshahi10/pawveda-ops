@@ -41,6 +41,9 @@ def main():
             continue
         if any(str((m.get("from") or {}).get("id") or "") != my_id for m in msgs):
             waiting += 1
+    if prev.get("ok") is True and waiting == 0 and prev.get("conversations_read") == len(convs):
+        log("DM counter: nothing new; state left as it is (no commit churn)")
+        return
     status.update({"ok": True, "conversations_read": len(convs), "new_conversations_with_a_reply": waiting,
                    "total_since_7_dec": (prev.get("total_since_7_dec") or 0) + waiting,
                    "what_to_do": "open Instagram → Messages; answer the same day; health ones with the vet line"})

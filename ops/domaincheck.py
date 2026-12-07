@@ -45,7 +45,7 @@ def main():
     out = {
         "checked_at": now().isoformat(),
         "waitlist": fetch(WAITLIST),
-        "join": {"ips": join_ips, "points_at_github_pages": bool(join_ips) and set(join_ips) <= GH_PAGES},
+        "join": {"ips": join_ips, "points_at_github_pages": any(ip in GH_PAGES for ip in join_ips)},
         "apex": fetch("https://pawveda.in"),
     }
     cname = path("docs", "CNAME")

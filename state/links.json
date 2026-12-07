@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-07T00:38:38.824746+00:00",
+ "checked_at": "2026-12-07T01:58:45.299136+00:00",
  "waitlist": {
   "status": 200,
   "final_url": "https://dhruvshahi10.github.io/pawveda-ops/",
@@ -10,8 +10,9 @@
   "points_at_github_pages": false
  },
  "apex": {
-  "status": null,
-  "error": "HTTPSConnectionPool(host='pawveda.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '["
+  "status": 200,
+  "final_url": "https://pawveda.in/",
+  "parked": true
  },
  "waitlist_ok": true,
  "what_to_do": "join.pawveda.in has no DNS record pointing at GitHub Pages. At the pawveda.in registrar add CNAME join -> dhruvshahi10.github.io. The house restores docs/CNAME the next day by itself."

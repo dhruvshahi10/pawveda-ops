@@ -44,7 +44,7 @@ Views per day, last 7 days: **901** (14 days: 870). At that rate the account end
 | feed-image | 7 | 1 | 2 | 0 |
 | lofi | 7 | 112 | 118 | 0 |
 
-**Predictions (pass 9):** reach inside the written range 16, below 13, above 2; a share predicted 5 times, happened 0. Write the next range from the base rate: lane-dog story: 40% past 900 (8 of 20, 9 Nov-5 Dec); every other reel shape 0 of 27.
+**Predictions (pass 9):** reach inside the written range 16, below 13, above 2; a share predicted 5 times, happened 0. Write the next range from the base rate: lane-dog story 8 of 22 past 900 overall, 2 of 10 in the last 10; every other reel shape 0 past 900.
 
 | Test tag | Reels | Median reach | Max |
 |---|---|---|---|
@@ -62,6 +62,6 @@ Last 14 reels, verdict by band (copy these into the learning log; do not re-judg
 
 ## Beyond our own feed
 
-Waitlist loads: True. join.pawveda.in live: False. pawveda.in parked: None. join.pawveda.in has no DNS record pointing at GitHub Pages. At the pawveda.in registrar add CNAME join -> dhruvshahi10.github.io. The house restores docs/CNAME the next day by itself.
+Waitlist loads: True. join.pawveda.in live: False. pawveda.in parked: True. join.pawveda.in has no DNS record pointing at GitHub Pages. At the pawveda.in registrar add CNAME join -> dhruvshahi10.github.io. The house restores docs/CNAME the next day by itself.
 
 Collab posts published 0, queued 0. Trial Reels: 191 followers to go. YouTube kit: youtube/KIT.md.

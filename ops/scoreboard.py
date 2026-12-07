@@ -43,7 +43,7 @@ def main(today=None):
     for f in snaps:
         d = json.load(open(f, encoding="utf-8"))
         for p in d.get("posts", []):
-            newest[p["media_id"]] = p          # each post's newest reading from any snapshot
+            if p.get("media_id"): newest[p["media_id"]] = p          # each post's newest reading from any snapshot
         followers = d.get("account", {}).get("followers_count", followers)
         cum.append((os.path.basename(f)[:10], sum((p.get("views") or 0) for p in newest.values()),
                     d.get("account", {}).get("followers_count")))
@@ -53,10 +53,12 @@ def main(today=None):
     published = load("state/published.json", {})
     queue = load("queue/schedule.json", [])
     queue = queue.get("posts", queue) if isinstance(queue, dict) else queue
-    by_id = {e["id"]: e for e in queue}
+    by_id = {e.get("id"): e for e in queue if e.get("id")}
     media_ids = set(newest)
     own_first = sum(1 for v in published.values() if v.get("first_comment_id") and v.get("media_id") in media_ids)
-    tot["comments_by_people"] = max(0, tot["comments"] - own_first)
+    # the comment desk's own replies (pass 4) are comments too; they are not people
+    desk_replies = sum(1 for v in load("state/comments.json", {}).get("replied", {}).values() if v.get("by") == "auto")
+    tot["comments_by_people"] = max(0, tot["comments"] - own_first - desk_replies)
 
     # run rate from the cumulative views series (newest reading per post, per snapshot day)
     def rate(days):
@@ -122,8 +124,15 @@ def main(today=None):
         recent.append({"id": pid, "shape": e.get("shape"), "reach": r, "auto_verdict": verdict})
     recent = sorted(recent, key=lambda x: x["id"])[-14:]
     test_rows = {k: {"n": len(v), "median_reach": med(v), "max": max(v)} for k, v in sorted(tests.items())}
+    _ld = sorted((pid, (newest.get(p.get("media_id")) or {}).get("reach")) for pid, p in published.items()
+                 if by_id.get(pid, {}).get("shape") == "lane-dog-story")
+    _ld = [r for _, r in _ld if r is not None]
+    _last10 = _ld[-10:]
+    base_rate_line = (f"lane-dog story {sum(r >= 900 for r in _ld)} of {len(_ld)} past 900 overall, "
+                      f"{sum(r >= 900 for r in _last10)} of {len(_last10)} in the last 10; every other reel shape "
+                      f"{sum(v['reach_900_plus'] for k, v in shape_rows.items() if k not in ('lane-dog-story',))} past 900")
     learning = {"predictions": calib, "tests": test_rows, "recent_auto_verdicts": recent,
-                          "base_rates": "lane-dog story: 40% past 900 (8 of 20, 9 Nov-5 Dec); every other reel shape 0 of 27"}
+                          "base_rates": base_rate_line}
     lane_rows = {k: {"posts": len(v), "measured": sum(x is not None for x in v), "median_reach": med(v),
                      "max_reach": max([x for x in v if x is not None], default=None),
                      "shares": sends[k][0],
@@ -144,16 +153,16 @@ def main(today=None):
     sched = [e for e in queue if e.get("status") == "scheduled"]
     def run_days(pred):
         days, d = 0, today + dt.timedelta(days=1)
-        have = {e["slot"][:10] for e in sched if pred(e)}
+        have = {(e.get("slot") or "")[:10] for e in sched if pred(e)}
         while d.isoformat() in have:
             days, d = days + 1, d + dt.timedelta(days=1)
         return days
     reel_days = run_days(lambda e: e.get("kind") == "reel")
     any_days = run_days(lambda e: True)
-    last_reel = max((e["slot"][:10] for e in sched if e.get("kind") == "reel"), default=None)
+    last_reel = max(((e.get("slot") or "")[:10] for e in sched if e.get("kind") == "reel"), default=None)
     per_day = collections.defaultdict(collections.Counter)
     for e in sched:
-        per_day[e["slot"][:10]][e.get("kind")] += 1
+        per_day[(e.get("slot") or "")[:10]][e.get("kind")] += 1
 
     # measurement health
     have_days = {os.path.basename(f)[:10] for f in snaps}
@@ -200,7 +209,7 @@ def main(today=None):
     beyond = {"waitlist_loads": links.get("waitlist_ok"), "join_pawveda_in_live": (links.get("join") or {}).get("points_at_github_pages"),
               "pawveda_in_parked": (links.get("apex") or {}).get("parked"), "links_what_to_do": links.get("what_to_do", "link check has not run yet"),
               "collab_posts_published": sum(1 for e in q_all if e.get("collaborators") and e.get("status") == "published"),
-              "collab_posts_queued": sum(1 for e in q_all if e.get("collaborators") and e.get("status") == "queued"),
+              "collab_posts_queued": sum(1 for e in q_all if e.get("collaborators") and e.get("status") == "scheduled"),
               "unlocks": [{"what": "Trial Reels (reported threshold for professional accounts; check in the app)", "need_followers": 200,
                            "have": followers, "left": max(0, 200 - (followers or 0))}],
               "youtube_kit": "youtube/KIT.md" if os.path.exists(os.path.join(ROOT, "youtube", "KIT.md")) else "not built (Actions -> shorts-kit)"}
@@ -236,7 +245,7 @@ def main(today=None):
          "| Bar by 31 Dec | Have | Need | % | Needed per day from today |", "|---|---|---|---|---|"]
     for k, b in bar.items():
         L.append(f"| {k.replace('_', ' ')} | {b['have']:,} | {b['need']:,} | {b['pct']}% | {b['per_day_needed']:,} |")
-    L += ["", f"Views per day, last 7 days: **{r7:,}** (14 days: {r14:,}). At that rate the account ends 31 Dec near "
+    L += ["", f"Views per day, last 7 days: **{(r7 or 0):,}** (14 days: {(r14 or 0):,}). At that rate the account ends 31 Dec near "
               f"**{proj:,} views**, {round(100 * proj / BAR['views'], 1)}% of the bar. Followers: {followers}.", "",
           "| Checkpoint | By | State |", "|---|---|---|"]
     L += [f"| {c['what']} | {c['by']} | {c['state']} |" for c in cps]
