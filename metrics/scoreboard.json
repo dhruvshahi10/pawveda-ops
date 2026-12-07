@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-07T00:38:39.069700+00:00",
+ "built_at": "2026-12-07T01:12:30.063362+00:00",
  "today_ist": "2026-12-07",
  "followers": 9,
  "totals": {
@@ -232,6 +232,129 @@
   "publisher_first_comments_counted_out": 68,
   "reels_with_skip_rate": 69,
   "follows_per_1000_views_14d": 0.08,
+  "learning": {
+   "predictions": {
+    "inside": 16,
+    "below": 13,
+    "above": 2,
+    "share_predicted": 5,
+    "share_happened": 0
+   },
+   "tests": {
+    "breaks F1": {
+     "n": 1,
+     "median_reach": 1108,
+     "max": 1108
+    },
+    "breaks F2": {
+     "n": 1,
+     "median_reach": 1034,
+     "max": 1034
+    },
+    "breaks F4": {
+     "n": 1,
+     "median_reach": 137,
+     "max": 137
+    },
+    "lofi": {
+     "n": 7,
+     "median_reach": 112,
+     "max": 118
+    },
+    "open-desk": {
+     "n": 9,
+     "median_reach": 105,
+     "max": 153
+    }
+   },
+   "recent_auto_verdicts": [
+    {
+     "id": "2026-12-01-open-chai",
+     "shape": "food-or-care-card",
+     "reach": 111,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-01-open-sweater",
+     "shape": "food-or-care-card",
+     "reach": 45,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-01-waiting-close",
+     "shape": "lane-dog-story",
+     "reach": 164,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-02-open-cat-dahi",
+     "shape": "food-or-care-card",
+     "reach": 121,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-02-shaadi-stage",
+     "shape": "lane-dog-story",
+     "reach": 112,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-03-open-litter-boxes",
+     "shape": "food-or-care-card",
+     "reach": 103,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-03-open-puppy-vaccines",
+     "shape": "food-or-care-card",
+     "reach": 56,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-03-wait-or-go-gate",
+     "shape": "symptom-question",
+     "reach": 137,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-03-waiting-small",
+     "shape": "lane-dog-story",
+     "reach": 1108,
+     "auto_verdict": "breakout (900+)"
+    },
+    {
+     "id": "2026-12-04-chai-stall-bench",
+     "shape": "lane-dog-story",
+     "reach": 379,
+     "auto_verdict": "middle (200-899)"
+    },
+    {
+     "id": "2026-12-04-his-scooter-street",
+     "shape": "lane-dog-story",
+     "reach": 273,
+     "auto_verdict": "middle (200-899)"
+    },
+    {
+     "id": "2026-12-05-baraat-leading",
+     "shape": "lane-dog-story",
+     "reach": 221,
+     "auto_verdict": "middle (200-899)"
+    },
+    {
+     "id": "2026-12-05-his-scooter-indoor",
+     "shape": "lane-dog-story",
+     "reach": 1034,
+     "auto_verdict": "breakout (900+)"
+    },
+    {
+     "id": "2026-12-06-ours-calls-her",
+     "shape": "lane-dog-story",
+     "reach": 125,
+     "auto_verdict": "first pool only (<200)"
+    }
+   ],
+   "base_rates": "lane-dog story: 40% past 900 (8 of 20, 9 Nov-5 Dec); every other reel shape 0 of 27"
+  },
   "profile": {
    "name": "PawVeda • Dog & Cat Health",
    "bio_set": true,
@@ -242,7 +365,7 @@
    "auto_replied": 0,
    "held_waiting": 0,
    "dm": {
-    "read_at": "2026-12-06T23:36:23.835309+00:00",
+    "read_at": "2026-12-07T00:42:26.391988+00:00",
     "ok": true,
     "conversations_read": 0,
     "new_conversations_with_a_reply": 0,

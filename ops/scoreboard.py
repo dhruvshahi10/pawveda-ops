@@ -97,6 +97,33 @@ def main(today=None):
     shape_rows = {k: {"posts": len(v), "median_reach": med(v), "max_reach": max([x for x in v if x is not None], default=None),
                       "reach_900_plus": sum(1 for x in v if x and x >= 900)}
                   for k, v in sorted(shapes.items(), key=lambda kv: -len(kv[1]))}
+    # the learning loop (overnight pass 9): predictions scored, test arms counted, a verdict anyone can recompute
+    import re as _re
+    calib = {"inside": 0, "below": 0, "above": 0, "share_predicted": 0, "share_happened": 0}
+    tests = collections.defaultdict(list)
+    recent = []
+    for pid, p in published.items():
+        e = by_id.get(pid, {})
+        m = newest.get(p.get("media_id"))
+        if not m or p.get("kind") != "reel":
+            continue
+        r = m.get("reach") or 0
+        pr = e.get("predicted") if isinstance(e.get("predicted"), str) else ""
+        mm = _re.search(r"reach\s*([\d,]+)\s*[-\u2013]\s*([\d,]+)", pr)
+        if mm:
+            a_, b_ = (int(x.replace(",", "")) for x in mm.groups())
+            calib["inside" if a_ <= r <= b_ else "below" if r < a_ else "above"] += 1
+        if "share" in pr:
+            calib["share_predicted"] += 1
+            calib["share_happened"] += 1 if (m.get("shares") or 0) > 0 else 0
+        if e.get("test"):
+            tests[e["test"]].append(r)
+        verdict = "breakout (900+)" if r >= 900 else "middle (200-899)" if r >= 200 else "first pool only (<200)"
+        recent.append({"id": pid, "shape": e.get("shape"), "reach": r, "auto_verdict": verdict})
+    recent = sorted(recent, key=lambda x: x["id"])[-14:]
+    test_rows = {k: {"n": len(v), "median_reach": med(v), "max": max(v)} for k, v in sorted(tests.items())}
+    learning = {"predictions": calib, "tests": test_rows, "recent_auto_verdicts": recent,
+                          "base_rates": "lane-dog story: 40% past 900 (8 of 20, 9 Nov-5 Dec); every other reel shape 0 of 27"}
     lane_rows = {k: {"posts": len(v), "measured": sum(x is not None for x in v), "median_reach": med(v),
                      "max_reach": max([x for x in v if x is not None], default=None),
                      "shares": sends[k][0],
@@ -156,6 +183,7 @@ def main(today=None):
     f14 = next((c for c in cum if c[0] >= (today - dt.timedelta(days=14)).isoformat()), None)
     if f14 and cum and cum[-1][1] > f14[1] and f14[2] is not None and cum[-1][2] is not None:
         health["follows_per_1000_views_14d"] = round(1000 * (cum[-1][2] - f14[2]) / (cum[-1][1] - f14[1]), 2)
+    health["learning"] = learning
     health["profile"] = {"name": acct.get("name"), "bio_set": bool(acct.get("biography")), "link": acct.get("website")} \
         if "biography" in acct or "website" in acct else "not read yet (insights reads it from 8 Dec)"
 
@@ -219,6 +247,14 @@ def main(today=None):
           f"{v['sends_per_1000_reach']} |" for k, v in lane_rows.items()]
     L += ["", "| Shape (pass 8) | Posts | Median reach | Max | Reach 900+ |", "|---|---|---|---|---|"]
     L += [f"| {k} | {v['posts']} | {v['median_reach']} | {v['max_reach']} | {v['reach_900_plus']} |" for k, v in shape_rows.items()]
+    lr = learning
+    c = lr["predictions"]
+    L += ["", f"**Predictions (pass 9):** reach inside the written range {c['inside']}, below {c['below']}, above {c['above']}; "
+              f"a share predicted {c['share_predicted']} times, happened {c['share_happened']}. Write the next range from the base rate: "
+              f"{lr['base_rates']}.", "", "| Test tag | Reels | Median reach | Max |", "|---|---|---|---|"]
+    L += [f"| {k} | {v['n']} | {v['median_reach']} | {v['max']} |" for k, v in lr["tests"].items()]
+    L += ["", "Last 14 reels, verdict by band (copy these into the learning log; do not re-judge): " +
+          "; ".join(f"{x['id']} {x['reach']} {x['auto_verdict']}" for x in lr["recent_auto_verdicts"])]
     tot_reach = sum(x[1] for x in sends.values())
     L += ["", f"**Sends per 1,000 reach, all posts:** {round(1000 * tot['shares'] / tot_reach, 2) if tot_reach else None} "
               "(Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral)."]

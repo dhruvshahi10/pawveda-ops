@@ -44,6 +44,18 @@ Views per day, last 7 days: **901** (14 days: 870). At that rate the account end
 | feed-image | 7 | 1 | 2 | 0 |
 | lofi | 7 | 112 | 118 | 0 |
 
+**Predictions (pass 9):** reach inside the written range 16, below 13, above 2; a share predicted 5 times, happened 0. Write the next range from the base rate: lane-dog story: 40% past 900 (8 of 20, 9 Nov-5 Dec); every other reel shape 0 of 27.
+
+| Test tag | Reels | Median reach | Max |
+|---|---|---|---|
+| breaks F1 | 1 | 1108 | 1108 |
+| breaks F2 | 1 | 1034 | 1034 |
+| breaks F4 | 1 | 137 | 137 |
+| lofi | 7 | 112 | 118 |
+| open-desk | 9 | 105 | 153 |
+
+Last 14 reels, verdict by band (copy these into the learning log; do not re-judge): 2026-12-01-open-chai 111 first pool only (<200); 2026-12-01-open-sweater 45 first pool only (<200); 2026-12-01-waiting-close 164 first pool only (<200); 2026-12-02-open-cat-dahi 121 first pool only (<200); 2026-12-02-shaadi-stage 112 first pool only (<200); 2026-12-03-open-litter-boxes 103 first pool only (<200); 2026-12-03-open-puppy-vaccines 56 first pool only (<200); 2026-12-03-wait-or-go-gate 137 first pool only (<200); 2026-12-03-waiting-small 1108 breakout (900+); 2026-12-04-chai-stall-bench 379 middle (200-899); 2026-12-04-his-scooter-street 273 middle (200-899); 2026-12-05-baraat-leading 221 middle (200-899); 2026-12-05-his-scooter-indoor 1034 breakout (900+); 2026-12-06-ours-calls-her 125 first pool only (<200)
+
 **Sends per 1,000 reach, all posts:** 0.18 (Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral).
 
 **Measurement health:** 91 of 97 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 29 of 29; stories with any number 0 of 18 logged (read from the API since 7 Dec: 0, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.08. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
