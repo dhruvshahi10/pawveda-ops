@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-08-open-baraat-laddoo",
+  "series": "E-lane-food",
+  "plate": "brand/photo/2026-10-19-campaign-bank/covers-L10/baraat-gate-dog.jpg",
+  "focus": [
+    43,
+    47
+  ],
+  "push": [
+    2.5,
+    2.65
+  ],
+  "drift": -1,
+  "panel": 760,
+  "duration": 12.5,
+  "beats": [
+    {
+      "t": 0,
+      "ground": "cream",
+      "headline": "Can Bhuri eat a shaadi laddoo?",
+      "size": "hero"
+    },
+    {
+      "t": 2.5,
+      "ground": "cocoa",
+      "badge": {
+        "band": "neutral",
+        "label": "The answer"
+      },
+      "headline": "Better to skip it.",
+      "size": "hero"
+    },
+    {
+      "t": 5.4,
+      "ground": "cocoa",
+      "body": "Laddoo is usually made with ghee and sugar. Added fat can lead to pancreatitis, a painful condition.",
+      "foot": "Source: VCA Animal Hospitals."
+    },
+    {
+      "t": 9.4,
+      "ground": "cream",
+      "headline": "A community dog can be added to My Pack and given a health record.",
+      "body": "For whoever feeds the dogs on your lane."
+    }
+  ],
+  "test": "breaks F1 (face small, ~13% of frame height brow to jaw); E-lane-food arm 1",
+  "banked": {
+    "date": "2026-12-07 (09:41 IST run)",
+    "why": "Failed pass 2 twice, both times on wording and line breaks, never on the plate, the facts or the shape. First (independent) FAIL, one blocking item: B1 read 'A community dog can have a health record in PawVeda', a rewrite of the 52/06 sentence ('can be added to My Pack and given a health record'), not a cut, with a ragged 'can have / a health record / in PawVeda.' break. Rewrite: B1 verbatim, 'Laddoo is usually made with ghee and sugar', caption 'baraat season on Bhuri's lane' (not 'her gate', which reads owned), alt fixed to the crop, #CanDogsEat. Fresh pass 2 FAIL: (1) line breaks at 5.4 s ('ghee and / sugar', 'lead to / pancreatitis') and 9.4 s ('can be / added to My Pack and / given'); (2) 'Source: VCA Animal Hospitals.' sat under both sentences, so VCA appeared to say the laddoo-ingredients line, which no source says; (3) the caption's product line added 'PawVeda's' to the verbatim sentence. Every other check passed on both reads: F1 test arm readable (face ~x410-610, y930-1180), F4, F5, F6, S1, S3, legibility, safe zones, words-match, plate clean, voice, hard fails none.",
+    "rebuild": "Same plate, focus [43,47], push [2.5,2.65], panel 760 work. Put the source directly after its own sentence or as 'Source on added fat: VCA Animal Hospitals.'; set every body/headline break by hand with non-breaking spaces ('Laddoo is usually made / with ghee and sugar. / Added fat can lead to / pancreatitis, a painful condition.'; 'A community dog / can be added to My Pack / and given a health record.'); caption product line word for word; consider 13.5 s so the end card (21 words) reads, and a short on-screen vet line. Critic notes: no on-screen AI tag while 0 s names Bhuri; the padlock can read as caged.",
+    "caption_draft": "CAPTION:\nCan dogs eat laddoo? It's baraat season on Bhuri's lane.\n\nBetter to skip it. Laddoo is usually made with ghee and sugar. VCA Animal Hospitals says added fat is unnecessary for pets and \"can lead to a painful condition called pancreatitis\", and that sugar \"just adds unnecessary calories\". If there's kishmish in it, it's a firm no: VCA says \"Even one grape or raisin can cause kidney failure in dogs.\"\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If a dog on your lane is unwell after eating something, a vet is the right call.\n\nA community dog can be added to PawVeda's My Pack and given a health record.\n\nFor whoever feeds the dogs on your lane.\n\nSource: VCA Animal Hospitals, \"How To Choose Safe Holiday Foods for Pets\".\n\nThe dog and the people in this video are AI-generated; it isn't a real case.\n\n#IndieDogs #StreetDogsOfIndia #CommunityDogs #CanDogsEat\n\nALT TEXT:\nA 12.5-second reel. Top panel on cream: \"Can Bhuri eat a shaadi laddoo?\" Below, at night, a tan street dog with a dark collar stands at a tall iron gate, looking at the camera, while a wedding band in white uniforms with gold belts, and strings of lights, pass in the lane behind her. The camera pushes in slowly. Cocoa panel: \"The answer. Better to skip it.\" Then: \"Laddoo is usually made with ghee and sugar. Added fat can lead to pancreatitis, a painful condition. Source: VCA Animal Hospitals.\" Last, on cream: \"A community dog can be added to My Pack and given a health record. For whoever feeds the dogs on your lane.\" The dog and the people are AI-generated.\n\nFIRST COMMENT:\nWhat does the dog on your lane get handed in shaadi season?\n"
+  }
+}
