@@ -17,6 +17,7 @@
  * Picture source, in order: spec.footage (a real clip, e.g. from Dhruv's inbox) or spec.plate
  * (a path inside the factory repo; set FACTORY=/path/to/pawveda-content-factory, default ../../pawveda-content-factory).
  */
+console.error('BANNED by Dhruv, 7 Dec 2026 23:39 IST (project doc 24, top section): no card or still-picture reel with a camera push, a tone and no voice or synced captions. The Open Desk render kit is switched off and must not be re-enabled or worked around.'); process.exit(3);
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync, rmSync, statSync } from 'node:fs';
 import { dirname, join, resolve, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
