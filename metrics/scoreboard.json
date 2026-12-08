@@ -1,22 +1,22 @@
 {
- "built_at": "2026-12-08T03:04:42.720061+00:00",
+ "built_at": "2026-12-08T06:15:23.745065+00:00",
  "today_ist": "2026-12-08",
- "followers": 9,
+ "followers": 10,
  "totals": {
-  "views": 21396,
-  "reach": 17212,
-  "likes": 470,
-  "comments": 73,
+  "views": 21939,
+  "reach": 17614,
+  "likes": 499,
+  "comments": 75,
   "shares": 3,
-  "saved": 17,
+  "saved": 18,
   "comments_by_people": 5
  },
  "bar": {
   "views": {
-   "have": 21396,
+   "have": 21939,
    "need": 1000000,
-   "pct": 2.14,
-   "per_day_needed": 40775
+   "pct": 2.19,
+   "per_day_needed": 40753
   },
   "comments_by_people": {
    "have": 5,
@@ -25,10 +25,10 @@
    "per_day_needed": 416
   },
   "likes": {
-   "have": 470,
+   "have": 499,
    "need": 100000,
-   "pct": 0.47,
-   "per_day_needed": 4147
+   "pct": 0.5,
+   "per_day_needed": 4146
   },
   "shares": {
    "have": 3,
@@ -38,11 +38,11 @@
   }
  },
  "days_left": 24,
- "views_per_day_7d": 901,
- "views_per_day_14d": 870,
- "projected_views_31_dec": 43020,
- "best_reel_views": 1584,
- "best_reach": 1181,
+ "views_per_day_7d": 855,
+ "views_per_day_14d": 899,
+ "projected_views_31_dec": 42459,
+ "best_reel_views": 1585,
+ "best_reach": 1182,
  "checkpoints": [
   {
    "by": "2026-11-22",
@@ -92,7 +92,7 @@
    "posts": 3,
    "measured": 3,
    "median_reach": 2,
-   "max_reach": 2,
+   "max_reach": 4,
    "shares": 0,
    "sends_per_1000_reach": 0.0
   },
@@ -106,9 +106,9 @@
   },
   "image/fun": {
    "posts": 4,
-   "measured": 3,
-   "median_reach": 1,
-   "max_reach": 1,
+   "measured": 4,
+   "median_reach": 2.0,
+   "max_reach": 3,
    "shares": 0,
    "sends_per_1000_reach": 0.0
   },
@@ -122,25 +122,25 @@
   },
   "reel/house": {
    "posts": 46,
-   "measured": 44,
-   "median_reach": 134.0,
-   "max_reach": 1181,
+   "measured": 45,
+   "median_reach": 139,
+   "max_reach": 1182,
    "shares": 3,
-   "sends_per_1000_reach": 0.21
+   "sends_per_1000_reach": 0.2
   },
   "reel/lofi": {
    "posts": 7,
    "measured": 7,
-   "median_reach": 112,
-   "max_reach": 118,
+   "median_reach": 113,
+   "max_reach": 119,
    "shares": 0,
    "sends_per_1000_reach": 0.0
   },
   "reel/open-desk": {
    "posts": 9,
    "measured": 9,
-   "median_reach": 105,
-   "max_reach": 153,
+   "median_reach": 106,
+   "max_reach": 154,
    "shares": 0,
    "sends_per_1000_reach": 0.0
   },
@@ -164,8 +164,8 @@
  "shapes": {
   "lane-dog-story": {
    "posts": 23,
-   "median_reach": 312.5,
-   "max_reach": 1181,
+   "median_reach": 291,
+   "max_reach": 1182,
    "reach_900_plus": 8
   },
   "story": {
@@ -188,33 +188,33 @@
   },
   "food-or-care-card": {
    "posts": 9,
-   "median_reach": 105,
-   "max_reach": 153,
+   "median_reach": 106,
+   "max_reach": 154,
    "reach_900_plus": 0
   },
   "feed-carousel": {
    "posts": 8,
-   "median_reach": 1.0,
-   "max_reach": 2,
+   "median_reach": 1.5,
+   "max_reach": 4,
    "reach_900_plus": 0
   },
   "feed-image": {
    "posts": 8,
-   "median_reach": 1,
-   "max_reach": 2,
+   "median_reach": 1.5,
+   "max_reach": 3,
    "reach_900_plus": 0
   },
   "lofi": {
    "posts": 7,
-   "median_reach": 112,
-   "max_reach": 118,
+   "median_reach": 113,
+   "max_reach": 119,
    "reach_900_plus": 0
   }
  },
  "fun_lane_retire_flags": [],
  "measurement": {
-  "posts_on_account": 97,
-  "posts_with_numbers": 91,
+  "posts_on_account": 100,
+  "posts_with_numbers": 93,
   "missing_snapshot_days": [
    "2026-12-03"
   ],
@@ -225,9 +225,9 @@
   "stories_read_from_api": 0,
   "story_replies": 0,
   "story_follows": 0,
-  "publisher_first_comments_counted_out": 68,
-  "reels_with_skip_rate": 69,
-  "follows_per_1000_views_14d": 0.08,
+  "publisher_first_comments_counted_out": 70,
+  "reels_with_skip_rate": 70,
+  "follows_per_1000_views_14d": 0.16,
   "learning": {
    "predictions": {
     "inside": 16,
@@ -239,117 +239,117 @@
    "tests": {
     "breaks F1": {
      "n": 1,
-     "median_reach": 1108,
-     "max": 1108
+     "median_reach": 1111,
+     "max": 1111
     },
     "breaks F2": {
      "n": 1,
-     "median_reach": 1034,
-     "max": 1034
+     "median_reach": 1038,
+     "max": 1038
     },
     "breaks F4": {
      "n": 1,
-     "median_reach": 137,
-     "max": 137
+     "median_reach": 139,
+     "max": 139
     },
     "lofi": {
      "n": 7,
-     "median_reach": 112,
-     "max": 118
+     "median_reach": 113,
+     "max": 119
     },
     "open-desk": {
      "n": 9,
-     "median_reach": 105,
-     "max": 153
+     "median_reach": 106,
+     "max": 154
     }
    },
    "recent_auto_verdicts": [
     {
-     "id": "2026-12-01-open-chai",
-     "shape": "food-or-care-card",
-     "reach": 111,
-     "auto_verdict": "first pool only (<200)"
-    },
-    {
      "id": "2026-12-01-open-sweater",
      "shape": "food-or-care-card",
-     "reach": 45,
+     "reach": 46,
      "auto_verdict": "first pool only (<200)"
     },
     {
      "id": "2026-12-01-waiting-close",
      "shape": "lane-dog-story",
-     "reach": 164,
+     "reach": 165,
      "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-02-aunty-late-night",
+     "shape": "lane-dog-story",
+     "reach": 223,
+     "auto_verdict": "middle (200-899)"
     },
     {
      "id": "2026-12-02-open-cat-dahi",
      "shape": "food-or-care-card",
-     "reach": 121,
+     "reach": 122,
      "auto_verdict": "first pool only (<200)"
     },
     {
      "id": "2026-12-02-shaadi-stage",
      "shape": "lane-dog-story",
-     "reach": 112,
+     "reach": 114,
      "auto_verdict": "first pool only (<200)"
     },
     {
      "id": "2026-12-03-open-litter-boxes",
      "shape": "food-or-care-card",
-     "reach": 103,
+     "reach": 105,
      "auto_verdict": "first pool only (<200)"
     },
     {
      "id": "2026-12-03-open-puppy-vaccines",
      "shape": "food-or-care-card",
-     "reach": 56,
+     "reach": 58,
      "auto_verdict": "first pool only (<200)"
     },
     {
      "id": "2026-12-03-wait-or-go-gate",
      "shape": "symptom-question",
-     "reach": 137,
+     "reach": 139,
      "auto_verdict": "first pool only (<200)"
     },
     {
      "id": "2026-12-03-waiting-small",
      "shape": "lane-dog-story",
-     "reach": 1108,
+     "reach": 1111,
      "auto_verdict": "breakout (900+)"
     },
     {
      "id": "2026-12-04-chai-stall-bench",
      "shape": "lane-dog-story",
-     "reach": 379,
+     "reach": 380,
      "auto_verdict": "middle (200-899)"
     },
     {
      "id": "2026-12-04-his-scooter-street",
      "shape": "lane-dog-story",
-     "reach": 273,
+     "reach": 276,
      "auto_verdict": "middle (200-899)"
     },
     {
      "id": "2026-12-05-baraat-leading",
      "shape": "lane-dog-story",
-     "reach": 221,
+     "reach": 223,
      "auto_verdict": "middle (200-899)"
     },
     {
      "id": "2026-12-05-his-scooter-indoor",
      "shape": "lane-dog-story",
-     "reach": 1034,
+     "reach": 1038,
      "auto_verdict": "breakout (900+)"
     },
     {
      "id": "2026-12-06-ours-calls-her",
      "shape": "lane-dog-story",
-     "reach": 125,
+     "reach": 127,
      "auto_verdict": "first pool only (<200)"
     }
    ],
-   "base_rates": "lane-dog story 8 of 22 past 900 overall, 2 of 10 in the last 10; every other reel shape 0 past 900"
+   "base_rates": "lane-dog story 8 of 23 past 900 overall, 2 of 10 in the last 10; every other reel shape 0 past 900"
   },
   "profile": {
    "name": "PawVeda • Dog & Cat Health",
@@ -372,7 +372,7 @@
   "beyond_feed": {
    "waitlist_loads": true,
    "join_pawveda_in_live": false,
-   "pawveda_in_parked": true,
+   "pawveda_in_parked": null,
    "links_what_to_do": "join.pawveda.in has no DNS record pointing at GitHub Pages. At the pawveda.in registrar add CNAME join -> dhruvshahi10.github.io. The house restores docs/CNAME the next day by itself.",
    "collab_posts_published": 0,
    "collab_posts_queued": 0,
@@ -380,8 +380,8 @@
     {
      "what": "Trial Reels (reported threshold for professional accounts; check in the app)",
      "need_followers": 200,
-     "have": 9,
-     "left": 191
+     "have": 10,
+     "left": 190
     }
    ],
    "youtube_kit": "youtube/KIT.md"
