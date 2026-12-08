@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-07T01:58:56.800228+00:00",
- "today_ist": "2026-12-07",
+ "built_at": "2026-12-08T03:04:42.720061+00:00",
+ "today_ist": "2026-12-08",
  "followers": 9,
  "totals": {
   "views": 21396,
@@ -16,31 +16,31 @@
    "have": 21396,
    "need": 1000000,
    "pct": 2.14,
-   "per_day_needed": 39144
+   "per_day_needed": 40775
   },
   "comments_by_people": {
    "have": 5,
    "need": 10000,
    "pct": 0.05,
-   "per_day_needed": 400
+   "per_day_needed": 416
   },
   "likes": {
    "have": 470,
    "need": 100000,
    "pct": 0.47,
-   "per_day_needed": 3981
+   "per_day_needed": 4147
   },
   "shares": {
    "have": 3,
    "need": 100000,
    "pct": 0.0,
-   "per_day_needed": 4000
+   "per_day_needed": 4167
   }
  },
- "days_left": 25,
+ "days_left": 24,
  "views_per_day_7d": 901,
  "views_per_day_14d": 870,
- "projected_views_31_dec": 43921,
+ "projected_views_31_dec": 43020,
  "best_reel_views": 1584,
  "best_reach": 1181,
  "checkpoints": [
@@ -67,13 +67,9 @@
  ],
  "queue": {
   "reel_days_unbroken": 0,
-  "any_post_days_unbroken": 4,
-  "last_reel_queued": "2026-12-07",
+  "any_post_days_unbroken": 3,
+  "last_reel_queued": null,
   "per_day": {
-   "2026-12-07": {
-    "image": 1,
-    "reel": 1
-   },
    "2026-12-08": {
     "story_video": 1
    },
@@ -109,7 +105,7 @@
    "sends_per_1000_reach": 0.0
   },
   "image/fun": {
-   "posts": 3,
+   "posts": 4,
    "measured": 3,
    "median_reach": 1,
    "max_reach": 1,
@@ -125,7 +121,7 @@
    "sends_per_1000_reach": 0.0
   },
   "reel/house": {
-   "posts": 45,
+   "posts": 46,
    "measured": 44,
    "median_reach": 134.0,
    "max_reach": 1181,
@@ -167,7 +163,7 @@
  },
  "shapes": {
   "lane-dog-story": {
-   "posts": 22,
+   "posts": 23,
    "median_reach": 312.5,
    "max_reach": 1181,
    "reach_900_plus": 8
@@ -203,7 +199,7 @@
    "reach_900_plus": 0
   },
   "feed-image": {
-   "posts": 7,
+   "posts": 8,
    "median_reach": 1,
    "max_reach": 2,
    "reach_900_plus": 0
@@ -222,9 +218,9 @@
   "missing_snapshot_days": [
    "2026-12-03"
   ],
-  "reels_14d_logged": 29,
-  "reels_14d_with_prediction": 29,
-  "stories_logged": 18,
+  "reels_14d_logged": 32,
+  "reels_14d_with_prediction": 32,
+  "stories_logged": 19,
   "stories_with_any_number": 0,
   "stories_read_from_api": 0,
   "story_replies": 0,

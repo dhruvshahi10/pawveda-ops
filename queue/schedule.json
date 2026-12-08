@@ -2748,7 +2748,8 @@
   "shape": "code-explainer",
   "origin": "ad-hoc",
   "test": "code-explainer",
-  "maker": "house"
+  "maker": "house",
+  "cut_by": "house"
  },
  {
   "id": "2026-12-09-x-lilies-cats",
@@ -2775,7 +2776,8 @@
   "shape": "code-explainer",
   "origin": "ad-hoc",
   "test": "code-explainer",
-  "maker": "house"
+  "maker": "house",
+  "cut_by": "house"
  },
  {
   "id": "2026-12-08-x-onion-gravy-cats",
@@ -2802,6 +2804,7 @@
   "shape": "code-explainer",
   "origin": "ad-hoc",
   "test": "code-explainer",
-  "maker": "house"
+  "maker": "house",
+  "cut_by": "house"
  }
 ]
