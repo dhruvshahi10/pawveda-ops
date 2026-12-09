@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-08T06:15:23.745065+00:00",
- "today_ist": "2026-12-08",
+ "built_at": "2026-12-09T03:04:41.956233+00:00",
+ "today_ist": "2026-12-09",
  "followers": 10,
  "totals": {
   "views": 21939,
@@ -16,31 +16,31 @@
    "have": 21939,
    "need": 1000000,
    "pct": 2.19,
-   "per_day_needed": 40753
+   "per_day_needed": 42524
   },
   "comments_by_people": {
    "have": 5,
    "need": 10000,
    "pct": 0.05,
-   "per_day_needed": 416
+   "per_day_needed": 435
   },
   "likes": {
    "have": 499,
    "need": 100000,
    "pct": 0.5,
-   "per_day_needed": 4146
+   "per_day_needed": 4326
   },
   "shares": {
    "have": 3,
    "need": 100000,
    "pct": 0.0,
-   "per_day_needed": 4167
+   "per_day_needed": 4348
   }
  },
- "days_left": 24,
+ "days_left": 23,
  "views_per_day_7d": 855,
  "views_per_day_14d": 899,
- "projected_views_31_dec": 42459,
+ "projected_views_31_dec": 41604,
  "best_reel_views": 1585,
  "best_reach": 1182,
  "checkpoints": [
@@ -67,12 +67,9 @@
  ],
  "queue": {
   "reel_days_unbroken": 0,
-  "any_post_days_unbroken": 3,
+  "any_post_days_unbroken": 2,
   "last_reel_queued": null,
   "per_day": {
-   "2026-12-08": {
-    "story_video": 1
-   },
    "2026-12-09": {
     "story_video": 2
    },
@@ -153,7 +150,7 @@
    "sends_per_1000_reach": null
   },
   "story_video/stories": {
-   "posts": 18,
+   "posts": 19,
    "measured": 0,
    "median_reach": null,
    "max_reach": null,
@@ -169,7 +166,7 @@
    "reach_900_plus": 8
   },
   "story": {
-   "posts": 19,
+   "posts": 20,
    "median_reach": null,
    "max_reach": null,
    "reach_900_plus": 0
@@ -227,7 +224,7 @@
   "story_follows": 0,
   "publisher_first_comments_counted_out": 70,
   "reels_with_skip_rate": 70,
-  "follows_per_1000_views_14d": 0.16,
+  "follows_per_1000_views_14d": 0.09,
   "learning": {
    "predictions": {
     "inside": 16,
