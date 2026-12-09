@@ -5,12 +5,12 @@ comments are **by people** (the publisher's own first comments are taken out).
 
 | Bar by 31 Dec | Have | Need | % | Needed per day from today |
 |---|---|---|---|---|
-| views | 21,939 | 1,000,000 | 2.19% | 42,524 |
+| views | 22,003 | 1,000,000 | 2.2% | 42,522 |
 | comments by people | 5 | 10,000 | 0.05% | 435 |
-| likes | 499 | 100,000 | 0.5% | 4,326 |
+| likes | 501 | 100,000 | 0.5% | 4,326 |
 | shares | 3 | 100,000 | 0.0% | 4,348 |
 
-Views per day, last 7 days: **855** (14 days: 899). At that rate the account ends 31 Dec near **41,604 views**, 4.2% of the bar. Followers: 10.
+Views per day, last 7 days: **799** (14 days: 818). At that rate the account ends 31 Dec near **40,380 views**, 4.0% of the bar. Followers: 10.
 
 | Checkpoint | By | State |
 |---|---|---|
@@ -25,7 +25,7 @@ Views per day, last 7 days: **855** (14 days: 899). At that rate the account end
 |---|---|---|---|---|---|---|
 | carousel/fun | 3 | 3 | 2 | 4 | 0 | 0.0 |
 | carousel/house | 5 | 5 | 1 | 2 | 0 | 0.0 |
-| image/fun | 4 | 4 | 2.0 | 3 | 0 | 0.0 |
+| image/fun | 4 | 4 | 2.5 | 3 | 0 | 0.0 |
 | image/house | 4 | 4 | 1.0 | 2 | 0 | 0.0 |
 | reel/house | 46 | 45 | 139 | 1182 | 3 | 0.2 |
 | reel/lofi | 7 | 7 | 113 | 119 | 0 | 0.0 |
@@ -54,14 +54,14 @@ Views per day, last 7 days: **855** (14 days: 899). At that rate the account end
 | lofi | 7 | 113 | 119 |
 | open-desk | 9 | 106 | 154 |
 
-Last 14 reels, verdict by band (copy these into the learning log; do not re-judge): 2026-12-01-open-sweater 46 first pool only (<200); 2026-12-01-waiting-close 165 first pool only (<200); 2026-12-02-aunty-late-night 223 middle (200-899); 2026-12-02-open-cat-dahi 122 first pool only (<200); 2026-12-02-shaadi-stage 114 first pool only (<200); 2026-12-03-open-litter-boxes 105 first pool only (<200); 2026-12-03-open-puppy-vaccines 58 first pool only (<200); 2026-12-03-wait-or-go-gate 139 first pool only (<200); 2026-12-03-waiting-small 1111 breakout (900+); 2026-12-04-chai-stall-bench 380 middle (200-899); 2026-12-04-his-scooter-street 276 middle (200-899); 2026-12-05-baraat-leading 223 middle (200-899); 2026-12-05-his-scooter-indoor 1038 breakout (900+); 2026-12-06-ours-calls-her 127 first pool only (<200)
+Last 14 reels, verdict by band (copy these into the learning log; do not re-judge): 2026-12-01-open-sweater 46 first pool only (<200); 2026-12-01-waiting-close 165 first pool only (<200); 2026-12-02-aunty-late-night 287 middle (200-899); 2026-12-02-open-cat-dahi 122 first pool only (<200); 2026-12-02-shaadi-stage 114 first pool only (<200); 2026-12-03-open-litter-boxes 105 first pool only (<200); 2026-12-03-open-puppy-vaccines 58 first pool only (<200); 2026-12-03-wait-or-go-gate 139 first pool only (<200); 2026-12-03-waiting-small 1111 breakout (900+); 2026-12-04-chai-stall-bench 380 middle (200-899); 2026-12-04-his-scooter-street 276 middle (200-899); 2026-12-05-baraat-leading 223 middle (200-899); 2026-12-05-his-scooter-indoor 1038 breakout (900+); 2026-12-06-ours-calls-her 127 first pool only (<200)
 
 **Sends per 1,000 reach, all posts:** 0.18 (Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral).
 
-**Measurement health:** 93 of 100 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 32 of 32; stories with any number 0 of 19 logged (read from the API since 7 Dec: 0, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.09. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
+**Measurement health:** 93 of 100 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 32 of 32; stories with any number 0 of 19 logged (read from the API since 7 Dec: 1, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.09. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
 
 ## Beyond our own feed
 
-Waitlist loads: True. join.pawveda.in live: False. pawveda.in parked: None. join.pawveda.in has no DNS record pointing at GitHub Pages. At the pawveda.in registrar add CNAME join -> dhruvshahi10.github.io. The house restores docs/CNAME the next day by itself.
+Waitlist loads: True. join.pawveda.in live: False. pawveda.in parked: True. join.pawveda.in has no DNS record pointing at GitHub Pages. At the pawveda.in registrar add CNAME join -> dhruvshahi10.github.io. The house restores docs/CNAME the next day by itself.
 
 Collab posts published 0, queued 0. Trial Reels: 190 followers to go. YouTube kit: youtube/KIT.md.
