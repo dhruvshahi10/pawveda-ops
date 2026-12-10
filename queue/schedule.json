@@ -2670,7 +2670,7 @@
   ],
   "caption": "",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS (independent critic re-check after one rewrite), 7 Dec ~02:30 IST",
   "lane": "stories",
