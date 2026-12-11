@@ -1,10 +1,10 @@
 {
- "built_at": "2026-12-11T03:04:29.149942+00:00",
+ "built_at": "2026-12-11T09:25:36.464261+00:00",
  "today_ist": "2026-12-11",
  "followers": 10,
  "totals": {
-  "views": 22004,
-  "reach": 17680,
+  "views": 22015,
+  "reach": 17683,
   "likes": 500,
   "comments": 75,
   "shares": 3,
@@ -13,7 +13,7 @@
  },
  "bar": {
   "views": {
-   "have": 22004,
+   "have": 22015,
    "need": 1000000,
    "pct": 2.2,
    "per_day_needed": 46571
@@ -38,9 +38,9 @@
   }
  },
  "days_left": 21,
- "views_per_day_7d": 804,
- "views_per_day_14d": 693,
- "projected_views_31_dec": 38888,
+ "views_per_day_7d": 691,
+ "views_per_day_14d": 682,
+ "projected_views_31_dec": 36526,
  "best_reel_views": 1585,
  "best_reach": 1182,
  "checkpoints": [
@@ -213,7 +213,7 @@
   "reels_14d_with_prediction": 28,
   "stories_logged": 22,
   "stories_with_any_number": 0,
-  "stories_read_from_api": 2,
+  "stories_read_from_api": 3,
   "story_replies": 0,
   "story_follows": 0,
   "publisher_first_comments_counted_out": 70,
