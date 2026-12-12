@@ -1,16 +1,16 @@
-# PawVeda scoreboard, 2026-12-11
+# PawVeda scoreboard, 2026-12-12
 
 Built by `ops/scoreboard.py` from the repo's own files. Every post's newest reading from any snapshot;
 comments are **by people** (the publisher's own first comments are taken out).
 
 | Bar by 31 Dec | Have | Need | % | Needed per day from today |
 |---|---|---|---|---|
-| views | 22,015 | 1,000,000 | 2.2% | 46,571 |
-| comments by people | 5 | 10,000 | 0.05% | 476 |
-| likes | 500 | 100,000 | 0.5% | 4,738 |
-| shares | 3 | 100,000 | 0.0% | 4,762 |
+| views | 22,015 | 1,000,000 | 2.2% | 48,899 |
+| comments by people | 5 | 10,000 | 0.05% | 500 |
+| likes | 500 | 100,000 | 0.5% | 4,975 |
+| shares | 3 | 100,000 | 0.0% | 5,000 |
 
-Views per day, last 7 days: **691** (14 days: 682). At that rate the account ends 31 Dec near **36,526 views**, 3.7% of the bar. Followers: 10.
+Views per day, last 7 days: **691** (14 days: 682). At that rate the account ends 31 Dec near **35,835 views**, 3.6% of the bar. Followers: 10.
 
 | Checkpoint | By | State |
 |---|---|---|
@@ -19,7 +19,7 @@ Views per day, last 7 days: **691** (14 days: 682). At that rate the account end
 | one reel past 100,000 views; 1,000 shares | 2026-12-15 | open |
 | the bar | 2026-12-31 | open |
 
-**Queue:** 0 unbroken day(s) with a reel queued from tomorrow (any post: 0); last reel queued None. A day with only a story is not a reach day.
+**Queue:** 0 unbroken day(s) with a reel queued from tomorrow (any post: 1); last reel queued None. A day with only a story is not a reach day.
 
 | Lane | Posts | Measured | Median reach | Max | Shares | Sends per 1,000 reach |
 |---|---|---|---|---|---|---|
@@ -31,11 +31,11 @@ Views per day, last 7 days: **691** (14 days: 682). At that rate the account end
 | reel/lofi | 7 | 7 | 113 | 119 | 0 | 0.0 |
 | reel/open-desk | 9 | 9 | 106 | 154 | 0 | 0.0 |
 | story_video/house | 1 | 0 | None | None | 0 | None |
-| story_video/stories | 22 | 0 | None | None | 0 | None |
+| story_video/stories | 23 | 0 | None | None | 0 | None |
 
 | Shape (pass 8) | Posts | Median reach | Max | Reach 900+ |
 |---|---|---|---|---|
-| story | 23 | None | None | 0 |
+| story | 24 | None | None | 0 |
 | lane-dog-story | 23 | 291 | 1182 | 8 |
 | early-mixed | 12 | 109 | 191 | 0 |
 | symptom-question | 11 | 121 | 604 | 0 |
@@ -58,7 +58,7 @@ Last 14 reels, verdict by band (copy these into the learning log; do not re-judg
 
 **Sends per 1,000 reach, all posts:** 0.18 (Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral).
 
-**Measurement health:** 93 of 100 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 28 of 28; stories with any number 0 of 22 logged (read from the API since 7 Dec: 3, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.1. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
+**Measurement health:** 93 of 100 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 26 of 26; stories with any number 0 of 23 logged (read from the API since 7 Dec: 3, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.12. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
 
 ## Beyond our own feed
 
