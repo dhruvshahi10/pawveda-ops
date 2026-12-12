@@ -5,12 +5,12 @@ comments are **by people** (the publisher's own first comments are taken out).
 
 | Bar by 31 Dec | Have | Need | % | Needed per day from today |
 |---|---|---|---|---|
-| views | 22,015 | 1,000,000 | 2.2% | 48,899 |
+| views | 22,016 | 1,000,000 | 2.2% | 48,899 |
 | comments by people | 5 | 10,000 | 0.05% | 500 |
 | likes | 500 | 100,000 | 0.5% | 4,975 |
 | shares | 3 | 100,000 | 0.0% | 5,000 |
 
-Views per day, last 7 days: **691** (14 days: 682). At that rate the account ends 31 Dec near **35,835 views**, 3.6% of the bar. Followers: 10.
+Views per day, last 7 days: **423** (14 days: 577). At that rate the account ends 31 Dec near **30,476 views**, 3.0% of the bar. Followers: 10.
 
 | Checkpoint | By | State |
 |---|---|---|
@@ -58,7 +58,7 @@ Last 14 reels, verdict by band (copy these into the learning log; do not re-judg
 
 **Sends per 1,000 reach, all posts:** 0.18 (Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral).
 
-**Measurement health:** 93 of 100 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 26 of 26; stories with any number 0 of 23 logged (read from the API since 7 Dec: 3, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.12. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
+**Measurement health:** 93 of 100 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 26 of 26; stories with any number 0 of 23 logged (read from the API since 7 Dec: 4, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.12. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
 
 ## Beyond our own feed
 
