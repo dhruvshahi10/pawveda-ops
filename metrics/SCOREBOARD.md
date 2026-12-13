@@ -10,7 +10,7 @@ comments are **by people** (the publisher's own first comments are taken out).
 | likes | 500 | 100,000 | 0.5% | 5,237 |
 | shares | 3 | 100,000 | 0.0% | 5,263 |
 
-Views per day, last 7 days: **423** (14 days: 577). At that rate the account ends 31 Dec near **30,053 views**, 3.0% of the bar. Followers: 10.
+Views per day, last 7 days: **176** (14 days: 556). At that rate the account ends 31 Dec near **25,360 views**, 2.5% of the bar. Followers: 10.
 
 | Checkpoint | By | State |
 |---|---|---|
