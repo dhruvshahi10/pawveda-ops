@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-13T07:43:49.622412+00:00",
- "today_ist": "2026-12-13",
+ "built_at": "2026-12-14T03:04:12.303558+00:00",
+ "today_ist": "2026-12-14",
  "followers": 10,
  "totals": {
   "views": 22016,
@@ -16,31 +16,31 @@
    "have": 22016,
    "need": 1000000,
    "pct": 2.2,
-   "per_day_needed": 51473
+   "per_day_needed": 54332
   },
   "comments_by_people": {
    "have": 5,
    "need": 10000,
    "pct": 0.05,
-   "per_day_needed": 526
+   "per_day_needed": 555
   },
   "likes": {
    "have": 500,
    "need": 100000,
    "pct": 0.5,
-   "per_day_needed": 5237
+   "per_day_needed": 5528
   },
   "shares": {
    "have": 3,
    "need": 100000,
    "pct": 0.0,
-   "per_day_needed": 5263
+   "per_day_needed": 5555
   }
  },
- "days_left": 19,
+ "days_left": 18,
  "views_per_day_7d": 176,
  "views_per_day_14d": 556,
- "projected_views_31_dec": 25360,
+ "projected_views_31_dec": 25184,
  "best_reel_views": 1585,
  "best_reach": 1182,
  "checkpoints": [
@@ -69,11 +69,7 @@
   "reel_days_unbroken": 0,
   "any_post_days_unbroken": 0,
   "last_reel_queued": null,
-  "per_day": {
-   "2026-12-13": {
-    "story_video": 1
-   }
-  }
+  "per_day": {}
  },
  "lanes": {
   "carousel/fun": {
@@ -141,7 +137,7 @@
    "sends_per_1000_reach": null
   },
   "story_video/stories": {
-   "posts": 23,
+   "posts": 24,
    "measured": 0,
    "median_reach": null,
    "max_reach": null,
@@ -151,7 +147,7 @@
  },
  "shapes": {
   "story": {
-   "posts": 24,
+   "posts": 25,
    "median_reach": null,
    "max_reach": null,
    "reach_900_plus": 0
@@ -206,8 +202,8 @@
   "missing_snapshot_days": [
    "2026-12-03"
   ],
-  "reels_14d_logged": 24,
-  "reels_14d_with_prediction": 24,
+  "reels_14d_logged": 20,
+  "reels_14d_with_prediction": 20,
   "stories_logged": 24,
   "stories_with_any_number": 0,
   "stories_read_from_api": 4,
@@ -215,7 +211,7 @@
   "story_follows": 0,
   "publisher_first_comments_counted_out": 70,
   "reels_with_skip_rate": 70,
-  "follows_per_1000_views_14d": 0.13,
+  "follows_per_1000_views_14d": 0.14,
   "learning": {
    "predictions": {
     "inside": 16,
