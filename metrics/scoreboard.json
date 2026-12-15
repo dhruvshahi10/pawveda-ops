@@ -1,11 +1,11 @@
 {
- "built_at": "2026-12-15T03:04:34.546268+00:00",
+ "built_at": "2026-12-15T14:23:41.616567+00:00",
  "today_ist": "2026-12-15",
  "followers": 10,
  "totals": {
-  "views": 22030,
-  "reach": 17686,
-  "likes": 500,
+  "views": 22038,
+  "reach": 17692,
+  "likes": 498,
   "comments": 75,
   "shares": 3,
   "saved": 19,
@@ -13,10 +13,10 @@
  },
  "bar": {
   "views": {
-   "have": 22030,
+   "have": 22038,
    "need": 1000000,
    "pct": 2.2,
-   "per_day_needed": 57528
+   "per_day_needed": 57527
   },
   "comments_by_people": {
    "have": 5,
@@ -25,7 +25,7 @@
    "per_day_needed": 588
   },
   "likes": {
-   "have": 500,
+   "have": 498,
    "need": 100000,
    "pct": 0.5,
    "per_day_needed": 5853
@@ -38,9 +38,9 @@
   }
  },
  "days_left": 17,
- "views_per_day_7d": 91,
- "views_per_day_14d": 496,
- "projected_views_31_dec": 23577,
+ "views_per_day_7d": 14,
+ "views_per_day_14d": 435,
+ "projected_views_31_dec": 22276,
  "best_reel_views": 1585,
  "best_reach": 1182,
  "checkpoints": [
@@ -92,7 +92,7 @@
    "posts": 4,
    "measured": 4,
    "median_reach": 2.5,
-   "max_reach": 3,
+   "max_reach": 4,
    "shares": 0,
    "sends_per_1000_reach": 0.0
   },
@@ -185,7 +185,7 @@
   "feed-image": {
    "posts": 8,
    "median_reach": 1.5,
-   "max_reach": 3,
+   "max_reach": 4,
    "reach_900_plus": 0
   },
   "lofi": {
@@ -263,7 +263,7 @@
     {
      "id": "2026-12-02-aunty-late-night",
      "shape": "lane-dog-story",
-     "reach": 287,
+     "reach": 288,
      "auto_verdict": "middle (200-899)"
     },
     {

@@ -5,12 +5,12 @@ comments are **by people** (the publisher's own first comments are taken out).
 
 | Bar by 31 Dec | Have | Need | % | Needed per day from today |
 |---|---|---|---|---|
-| views | 22,030 | 1,000,000 | 2.2% | 57,528 |
+| views | 22,038 | 1,000,000 | 2.2% | 57,527 |
 | comments by people | 5 | 10,000 | 0.05% | 588 |
-| likes | 500 | 100,000 | 0.5% | 5,853 |
+| likes | 498 | 100,000 | 0.5% | 5,853 |
 | shares | 3 | 100,000 | 0.0% | 5,882 |
 
-Views per day, last 7 days: **91** (14 days: 496). At that rate the account ends 31 Dec near **23,577 views**, 2.4% of the bar. Followers: 10.
+Views per day, last 7 days: **14** (14 days: 435). At that rate the account ends 31 Dec near **22,276 views**, 2.2% of the bar. Followers: 10.
 
 | Checkpoint | By | State |
 |---|---|---|
@@ -25,7 +25,7 @@ Views per day, last 7 days: **91** (14 days: 496). At that rate the account ends
 |---|---|---|---|---|---|---|
 | carousel/fun | 3 | 3 | 2 | 4 | 0 | 0.0 |
 | carousel/house | 5 | 5 | 1 | 2 | 0 | 0.0 |
-| image/fun | 4 | 4 | 2.5 | 3 | 0 | 0.0 |
+| image/fun | 4 | 4 | 2.5 | 4 | 0 | 0.0 |
 | image/house | 4 | 4 | 1.0 | 2 | 0 | 0.0 |
 | reel/house | 46 | 45 | 139 | 1182 | 3 | 0.2 |
 | reel/lofi | 7 | 7 | 113 | 119 | 0 | 0.0 |
@@ -41,7 +41,7 @@ Views per day, last 7 days: **91** (14 days: 496). At that rate the account ends
 | symptom-question | 11 | 121 | 604 | 0 |
 | food-or-care-card | 9 | 106 | 154 | 0 |
 | feed-carousel | 8 | 1.5 | 4 | 0 |
-| feed-image | 8 | 1.5 | 3 | 0 |
+| feed-image | 8 | 1.5 | 4 | 0 |
 | lofi | 7 | 113 | 119 | 0 |
 
 **Predictions (pass 9):** reach inside the written range 16, below 13, above 2; a share predicted 5 times, happened 0. Write the next range from the base rate: lane-dog story 8 of 23 past 900 overall, 2 of 10 in the last 10; every other reel shape 0 past 900.
@@ -54,7 +54,7 @@ Views per day, last 7 days: **91** (14 days: 496). At that rate the account ends
 | lofi | 7 | 113 | 119 |
 | open-desk | 9 | 106 | 154 |
 
-Last 14 reels, verdict by band (copy these into the learning log; do not re-judge): 2026-12-01-open-sweater 46 first pool only (<200); 2026-12-01-waiting-close 165 first pool only (<200); 2026-12-02-aunty-late-night 287 middle (200-899); 2026-12-02-open-cat-dahi 122 first pool only (<200); 2026-12-02-shaadi-stage 114 first pool only (<200); 2026-12-03-open-litter-boxes 105 first pool only (<200); 2026-12-03-open-puppy-vaccines 58 first pool only (<200); 2026-12-03-wait-or-go-gate 139 first pool only (<200); 2026-12-03-waiting-small 1111 breakout (900+); 2026-12-04-chai-stall-bench 380 middle (200-899); 2026-12-04-his-scooter-street 276 middle (200-899); 2026-12-05-baraat-leading 223 middle (200-899); 2026-12-05-his-scooter-indoor 1038 breakout (900+); 2026-12-06-ours-calls-her 127 first pool only (<200)
+Last 14 reels, verdict by band (copy these into the learning log; do not re-judge): 2026-12-01-open-sweater 46 first pool only (<200); 2026-12-01-waiting-close 165 first pool only (<200); 2026-12-02-aunty-late-night 288 middle (200-899); 2026-12-02-open-cat-dahi 122 first pool only (<200); 2026-12-02-shaadi-stage 114 first pool only (<200); 2026-12-03-open-litter-boxes 105 first pool only (<200); 2026-12-03-open-puppy-vaccines 58 first pool only (<200); 2026-12-03-wait-or-go-gate 139 first pool only (<200); 2026-12-03-waiting-small 1111 breakout (900+); 2026-12-04-chai-stall-bench 380 middle (200-899); 2026-12-04-his-scooter-street 276 middle (200-899); 2026-12-05-baraat-leading 223 middle (200-899); 2026-12-05-his-scooter-indoor 1038 breakout (900+); 2026-12-06-ours-calls-her 127 first pool only (<200)
 
 **Sends per 1,000 reach, all posts:** 0.18 (Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral).
 
