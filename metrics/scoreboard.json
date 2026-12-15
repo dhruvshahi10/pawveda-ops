@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-14T08:14:40.286246+00:00",
- "today_ist": "2026-12-14",
+ "built_at": "2026-12-15T03:04:34.546268+00:00",
+ "today_ist": "2026-12-15",
  "followers": 10,
  "totals": {
   "views": 22030,
@@ -16,31 +16,31 @@
    "have": 22030,
    "need": 1000000,
    "pct": 2.2,
-   "per_day_needed": 54332
+   "per_day_needed": 57528
   },
   "comments_by_people": {
    "have": 5,
    "need": 10000,
    "pct": 0.05,
-   "per_day_needed": 555
+   "per_day_needed": 588
   },
   "likes": {
    "have": 500,
    "need": 100000,
    "pct": 0.5,
-   "per_day_needed": 5528
+   "per_day_needed": 5853
   },
   "shares": {
    "have": 3,
    "need": 100000,
    "pct": 0.0,
-   "per_day_needed": 5555
+   "per_day_needed": 5882
   }
  },
- "days_left": 18,
+ "days_left": 17,
  "views_per_day_7d": 91,
  "views_per_day_14d": 496,
- "projected_views_31_dec": 23668,
+ "projected_views_31_dec": 23577,
  "best_reel_views": 1585,
  "best_reach": 1182,
  "checkpoints": [
@@ -202,16 +202,16 @@
   "missing_snapshot_days": [
    "2026-12-03"
   ],
-  "reels_14d_logged": 20,
-  "reels_14d_with_prediction": 20,
-  "stories_logged": 24,
+  "reels_14d_logged": 16,
+  "reels_14d_with_prediction": 16,
+  "stories_logged": 25,
   "stories_with_any_number": 0,
   "stories_read_from_api": 5,
   "story_replies": 0,
   "story_follows": 0,
   "publisher_first_comments_counted_out": 70,
   "reels_with_skip_rate": 70,
-  "follows_per_1000_views_14d": 0.14,
+  "follows_per_1000_views_14d": 0.16,
   "learning": {
    "predictions": {
     "inside": 16,

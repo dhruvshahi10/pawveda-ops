@@ -1,16 +1,16 @@
-# PawVeda scoreboard, 2026-12-14
+# PawVeda scoreboard, 2026-12-15
 
 Built by `ops/scoreboard.py` from the repo's own files. Every post's newest reading from any snapshot;
 comments are **by people** (the publisher's own first comments are taken out).
 
 | Bar by 31 Dec | Have | Need | % | Needed per day from today |
 |---|---|---|---|---|
-| views | 22,030 | 1,000,000 | 2.2% | 54,332 |
-| comments by people | 5 | 10,000 | 0.05% | 555 |
-| likes | 500 | 100,000 | 0.5% | 5,528 |
-| shares | 3 | 100,000 | 0.0% | 5,555 |
+| views | 22,030 | 1,000,000 | 2.2% | 57,528 |
+| comments by people | 5 | 10,000 | 0.05% | 588 |
+| likes | 500 | 100,000 | 0.5% | 5,853 |
+| shares | 3 | 100,000 | 0.0% | 5,882 |
 
-Views per day, last 7 days: **91** (14 days: 496). At that rate the account ends 31 Dec near **23,668 views**, 2.4% of the bar. Followers: 10.
+Views per day, last 7 days: **91** (14 days: 496). At that rate the account ends 31 Dec near **23,577 views**, 2.4% of the bar. Followers: 10.
 
 | Checkpoint | By | State |
 |---|---|---|
@@ -58,7 +58,7 @@ Last 14 reels, verdict by band (copy these into the learning log; do not re-judg
 
 **Sends per 1,000 reach, all posts:** 0.18 (Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral).
 
-**Measurement health:** 93 of 100 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 20 of 20; stories with any number 0 of 24 logged (read from the API since 7 Dec: 5, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.14. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
+**Measurement health:** 93 of 100 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 16 of 16; stories with any number 0 of 25 logged (read from the API since 7 Dec: 5, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.16. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
 
 ## Beyond our own feed
 
