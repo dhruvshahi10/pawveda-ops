@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-15T14:23:41.616567+00:00",
- "today_ist": "2026-12-15",
+ "built_at": "2026-12-16T08:48:11.012470+00:00",
+ "today_ist": "2026-12-16",
  "followers": 10,
  "totals": {
   "views": 22038,
@@ -16,31 +16,31 @@
    "have": 22038,
    "need": 1000000,
    "pct": 2.2,
-   "per_day_needed": 57527
+   "per_day_needed": 61123
   },
   "comments_by_people": {
    "have": 5,
    "need": 10000,
    "pct": 0.05,
-   "per_day_needed": 588
+   "per_day_needed": 625
   },
   "likes": {
    "have": 498,
    "need": 100000,
    "pct": 0.5,
-   "per_day_needed": 5853
+   "per_day_needed": 6219
   },
   "shares": {
    "have": 3,
    "need": 100000,
    "pct": 0.0,
-   "per_day_needed": 5882
+   "per_day_needed": 6250
   }
  },
- "days_left": 17,
- "views_per_day_7d": 14,
- "views_per_day_14d": 435,
- "projected_views_31_dec": 22276,
+ "days_left": 16,
+ "views_per_day_7d": 5,
+ "views_per_day_14d": 402,
+ "projected_views_31_dec": 22118,
  "best_reel_views": 1585,
  "best_reach": 1182,
  "checkpoints": [
@@ -57,7 +57,7 @@
   {
    "by": "2026-12-15",
    "what": "one reel past 100,000 views; 1,000 shares",
-   "state": "open"
+   "state": "missed"
   },
   {
    "by": "2026-12-31",
@@ -202,8 +202,8 @@
   "missing_snapshot_days": [
    "2026-12-03"
   ],
-  "reels_14d_logged": 16,
-  "reels_14d_with_prediction": 16,
+  "reels_14d_logged": 13,
+  "reels_14d_with_prediction": 13,
   "stories_logged": 25,
   "stories_with_any_number": 0,
   "stories_read_from_api": 5,
@@ -211,7 +211,7 @@
   "story_follows": 0,
   "publisher_first_comments_counted_out": 70,
   "reels_with_skip_rate": 70,
-  "follows_per_1000_views_14d": 0.16,
+  "follows_per_1000_views_14d": 0.18,
   "learning": {
    "predictions": {
     "inside": 16,
@@ -356,7 +356,7 @@
   "beyond_feed": {
    "waitlist_loads": true,
    "join_pawveda_in_live": false,
-   "pawveda_in_parked": true,
+   "pawveda_in_parked": null,
    "links_what_to_do": "join.pawveda.in has no DNS record pointing at GitHub Pages. At the pawveda.in registrar add CNAME join -> dhruvshahi10.github.io. The house restores docs/CNAME the next day by itself.",
    "collab_posts_published": 0,
    "collab_posts_queued": 0,

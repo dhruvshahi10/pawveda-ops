@@ -1,22 +1,22 @@
-# PawVeda scoreboard, 2026-12-15
+# PawVeda scoreboard, 2026-12-16
 
 Built by `ops/scoreboard.py` from the repo's own files. Every post's newest reading from any snapshot;
 comments are **by people** (the publisher's own first comments are taken out).
 
 | Bar by 31 Dec | Have | Need | % | Needed per day from today |
 |---|---|---|---|---|
-| views | 22,038 | 1,000,000 | 2.2% | 57,527 |
-| comments by people | 5 | 10,000 | 0.05% | 588 |
-| likes | 498 | 100,000 | 0.5% | 5,853 |
-| shares | 3 | 100,000 | 0.0% | 5,882 |
+| views | 22,038 | 1,000,000 | 2.2% | 61,123 |
+| comments by people | 5 | 10,000 | 0.05% | 625 |
+| likes | 498 | 100,000 | 0.5% | 6,219 |
+| shares | 3 | 100,000 | 0.0% | 6,250 |
 
-Views per day, last 7 days: **14** (14 days: 435). At that rate the account ends 31 Dec near **22,276 views**, 2.2% of the bar. Followers: 10.
+Views per day, last 7 days: **5** (14 days: 402). At that rate the account ends 31 Dec near **22,118 views**, 2.2% of the bar. Followers: 10.
 
 | Checkpoint | By | State |
 |---|---|---|
 | first share; one reel past 1,000 reach | 2026-11-22 | met |
 | one reel past 10,000 views; 100 comments by people | 2026-11-30 | missed |
-| one reel past 100,000 views; 1,000 shares | 2026-12-15 | open |
+| one reel past 100,000 views; 1,000 shares | 2026-12-15 | missed |
 | the bar | 2026-12-31 | open |
 
 **Queue:** 0 unbroken day(s) with a reel queued from tomorrow (any post: 0); last reel queued None. A day with only a story is not a reach day.
@@ -58,10 +58,10 @@ Last 14 reels, verdict by band (copy these into the learning log; do not re-judg
 
 **Sends per 1,000 reach, all posts:** 0.18 (Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral).
 
-**Measurement health:** 93 of 100 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 16 of 16; stories with any number 0 of 25 logged (read from the API since 7 Dec: 5, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.16. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
+**Measurement health:** 93 of 100 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 13 of 13; stories with any number 0 of 25 logged (read from the API since 7 Dec: 5, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.18. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
 
 ## Beyond our own feed
 
-Waitlist loads: True. join.pawveda.in live: False. pawveda.in parked: True. join.pawveda.in has no DNS record pointing at GitHub Pages. At the pawveda.in registrar add CNAME join -> dhruvshahi10.github.io. The house restores docs/CNAME the next day by itself.
+Waitlist loads: True. join.pawveda.in live: False. pawveda.in parked: None. join.pawveda.in has no DNS record pointing at GitHub Pages. At the pawveda.in registrar add CNAME join -> dhruvshahi10.github.io. The house restores docs/CNAME the next day by itself.
 
 Collab posts published 0, queued 0. Trial Reels: 190 followers to go. YouTube kit: youtube/KIT.md.
