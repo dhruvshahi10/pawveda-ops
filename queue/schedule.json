@@ -2806,5 +2806,32 @@
   "test": "code-explainer",
   "maker": "house",
   "cut_by": "house"
+ },
+ {
+  "id": "2026-12-17-angithi-closed-room",
+  "day": 56,
+  "slot": "2026-12-17T19:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-17-angithi-closed-room/reel.mp4"
+  ],
+  "caption": "An angithi in a shut room can poison your dog with a gas you can't see or smell: carbon monoxide.\n\nBurning coal or wood makes it. In a shut room it builds up and pushes oxygen out of your dog's blood.\n\nFirst signs are weakness, sleepiness and fast breathing. Cherry-red gums are another sign. Worse signs are seizures and collapse. If you see any of it, get everyone into fresh air, then call your vet.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your pet right now, a vet is the right call.\n\nSource: VCA Animal Hospitals, Carbon Monoxide Poisoning in Dogs.\nFootage and voice are AI-generated.\n\n#indiandogs #indiedogs #dogsofindia #dogparents #petsafety",
+  "alt": [],
+  "first_comment": "What keeps your home warm on the coldest nights?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "Pass 1 FAIL (fixed), pass 2 FAIL on background diyas in one clip only (fixed by crop, checked on contact sheet); script, caption, facts and 7 Dec standard passed. Dhruv approved 17 Dec 01:17 IST.",
+  "hook": "Is a coal heater safe in a closed room?",
+  "top5": false,
+  "source_folder": "pawveda-content-factory/out/2026-12-17-v-angithi-closed-room",
+  "made": "2026-12-16",
+  "format_note": "7 Dec reel standard: voice from 0 s, word-synced captions, AI footage (Veo) and Kokoro voice, 27 s",
+  "predicted": "first reel after a 10-day gap: first pool (under 200) most likely; a save or send is the signal",
+  "thumb_offset_ms": 1000,
+  "shape": "viral-reel",
+  "origin": "monday-run",
+  "test": "reel-standard",
+  "maker": "thread"
  }
 ]
