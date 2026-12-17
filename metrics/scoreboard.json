@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-16T08:48:11.012470+00:00",
- "today_ist": "2026-12-16",
+ "built_at": "2026-12-17T00:35:45.254102+00:00",
+ "today_ist": "2026-12-17",
  "followers": 10,
  "totals": {
   "views": 22038,
@@ -16,31 +16,31 @@
    "have": 22038,
    "need": 1000000,
    "pct": 2.2,
-   "per_day_needed": 61123
+   "per_day_needed": 65197
   },
   "comments_by_people": {
    "have": 5,
    "need": 10000,
    "pct": 0.05,
-   "per_day_needed": 625
+   "per_day_needed": 666
   },
   "likes": {
    "have": 498,
    "need": 100000,
    "pct": 0.5,
-   "per_day_needed": 6219
+   "per_day_needed": 6633
   },
   "shares": {
    "have": 3,
    "need": 100000,
    "pct": 0.0,
-   "per_day_needed": 6250
+   "per_day_needed": 6666
   }
  },
- "days_left": 16,
+ "days_left": 15,
  "views_per_day_7d": 5,
- "views_per_day_14d": 402,
- "projected_views_31_dec": 22118,
+ "views_per_day_14d": 374,
+ "projected_views_31_dec": 22113,
  "best_reel_views": 1585,
  "best_reach": 1182,
  "checkpoints": [
@@ -68,8 +68,12 @@
  "queue": {
   "reel_days_unbroken": 0,
   "any_post_days_unbroken": 0,
-  "last_reel_queued": null,
-  "per_day": {}
+  "last_reel_queued": "2026-12-17",
+  "per_day": {
+   "2026-12-17": {
+    "reel": 1
+   }
+  }
  },
  "lanes": {
   "carousel/fun": {
@@ -202,8 +206,8 @@
   "missing_snapshot_days": [
    "2026-12-03"
   ],
-  "reels_14d_logged": 13,
-  "reels_14d_with_prediction": 13,
+  "reels_14d_logged": 11,
+  "reels_14d_with_prediction": 11,
   "stories_logged": 25,
   "stories_with_any_number": 0,
   "stories_read_from_api": 5,
@@ -211,7 +215,7 @@
   "story_follows": 0,
   "publisher_first_comments_counted_out": 70,
   "reels_with_skip_rate": 70,
-  "follows_per_1000_views_14d": 0.18,
+  "follows_per_1000_views_14d": 0.21,
   "learning": {
    "predictions": {
     "inside": 16,
