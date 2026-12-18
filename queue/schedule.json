@@ -2846,7 +2846,7 @@
   "alt": [],
   "first_comment": "आपका कुत्ता मेज़ से सबसे पहले क्या उठाता है? एक शब्द में बताइए।",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "Hindi series batch 1: independent review round 1 FAIL, one rewrite, round 2 PASS (GATE.md). Dhruv approved queueing 18 Dec 18:17 IST.",
   "hook": "क्रिसमस का प्लम केक कुत्ते को देने से पहले रुकिए।",
