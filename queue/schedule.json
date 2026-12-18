@@ -2973,5 +2973,33 @@
   "test": "hindi-vs-english",
   "origin": "dhruv-request",
   "maker": "thread"
+ },
+ {
+  "id": "2026-12-24-hi-cat-panting",
+  "day": 63,
+  "slot": "2026-12-24T19:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-24-hi-cat-panting/reel.mp4"
+  ],
+  "caption": "बिल्ली मुँह खोलकर साँस ले रही है? इंतज़ार मत कीजिए।\nA cat breathing with her mouth open is struggling for air.\n\nDogs pant for lots of reasons. Cats shouldn't. AAHA says a panting cat should be considered a medical emergency: don't spend time calling for advice, take her straight to the nearest emergency clinic.\n\nNot sure she's breathing comfortably? A Cornell vet says that's reason enough to get her to a vet right away.\n\nIn PawVeda, an emergency verdict cannot be softened by the AI.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: AAHA, Respiratory Distress in Pets (Jan 2023); Cornell University College of Veterinary Medicine, Dyspnea (Difficulty Breathing).\nAnimation made in code. The Hindi voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #catcare",
+  "alt": [],
+  "first_comment": "आपकी बिल्ली की पसंदीदा जगह? एक शब्द में बताइए।\nYour cat's favourite spot, in one word?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "Hindi pilot: independent pass 2 FAIL x3 (v1 rewritten; v2 and v3 failed only on end-card text colour, fixed and checked by pixel). Facts checked against AAHA and Cornell by each critic. F2/S2 failed as a named format experiment. Dhruv approved queueing 18 Dec 18:18 IST ('Queue it').",
+  "hook": "क्या आपकी बिल्ली हाँफ रही है?",
+  "top5": false,
+  "source_folder": "/mnt/project-files/pawveda/reels/2026-12-18-hindi-panting-cat",
+  "made": "2026-12-17",
+  "format_note": "Hindi animated explainer (pilot of the series): code-drawn animation, Kokoro Hindi voice, synced captions, original music cut to 100 BPM, stereo AAC 48k",
+  "predicted": "first Hindi pilot; compare with the Hindi series batch 1 (19-23 Dec)",
+  "thumb_offset_ms": 1200,
+  "shape": "hindi-animated",
+  "series": "series-hindi-30",
+  "test": "breaks F2",
+  "origin": "dhruv-request",
+  "maker": "thread"
  }
 ]
