@@ -2986,7 +2986,7 @@
   "alt": [],
   "first_comment": "आपकी बिल्ली की पसंदीदा जगह? एक शब्द में बताइए।\nYour cat's favourite spot, in one word?",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "Hindi pilot: independent pass 2 FAIL x3 (v1 rewritten; v2 and v3 failed only on end-card text colour, fixed and checked by pixel). Facts checked against AAHA and Cornell by each critic. F2/S2 failed as a named format experiment. Dhruv approved queueing 18 Dec 18:18 IST ('Queue it').",
   "hook": "क्या आपकी बिल्ली हाँफ रही है?",
