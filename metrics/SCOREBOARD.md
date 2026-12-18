@@ -1,16 +1,16 @@
-# PawVeda scoreboard, 2026-12-18
+# PawVeda scoreboard, 2026-12-19
 
 Built by `ops/scoreboard.py` from the repo's own files. Every post's newest reading from any snapshot;
 comments are **by people** (the publisher's own first comments are taken out).
 
 | Bar by 31 Dec | Have | Need | % | Needed per day from today |
 |---|---|---|---|---|
-| views | 22,106 | 1,000,000 | 2.21% | 69,850 |
-| comments by people | 5 | 10,000 | 0.05% | 714 |
-| likes | 499 | 100,000 | 0.5% | 7,107 |
-| shares | 3 | 100,000 | 0.0% | 7,143 |
+| views | 22,273 | 1,000,000 | 2.23% | 75,210 |
+| comments by people | 5 | 10,000 | 0.05% | 769 |
+| likes | 499 | 100,000 | 0.5% | 7,654 |
+| shares | 3 | 100,000 | 0.0% | 7,692 |
 
-Views per day, last 7 days: **13** (14 days: 352). At that rate the account ends 31 Dec near **22,288 views**, 2.2% of the bar. Followers: 10.
+Views per day, last 7 days: **37** (14 days: 230). At that rate the account ends 31 Dec near **22,754 views**, 2.3% of the bar. Followers: 10.
 
 | Checkpoint | By | State |
 |---|---|---|
@@ -19,7 +19,7 @@ Views per day, last 7 days: **13** (14 days: 352). At that rate the account ends
 | one reel past 100,000 views; 1,000 shares | 2026-12-15 | missed |
 | the bar | 2026-12-31 | open |
 
-**Queue:** 0 unbroken day(s) with a reel queued from tomorrow (any post: 0); last reel queued None. A day with only a story is not a reach day.
+**Queue:** 8 unbroken day(s) with a reel queued from tomorrow (any post: 8); last reel queued 2026-12-27. A day with only a story is not a reach day.
 
 | Lane | Posts | Measured | Median reach | Max | Shares | Sends per 1,000 reach |
 |---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Views per day, last 7 days: **13** (14 days: 352). At that rate the account ends
 | reel/house | 46 | 45 | 139 | 1182 | 3 | 0.2 |
 | reel/lofi | 7 | 7 | 113 | 119 | 0 | 0.0 |
 | reel/open-desk | 9 | 9 | 106 | 154 | 0 | 0.0 |
-| reel/thread | 1 | 1 | 64 | 64 | 0 | 0.0 |
+| reel/thread | 3 | 3 | 81 | 90 | 0 | 0.0 |
 | story_video/house | 1 | 0 | None | None | 0 | None |
 | story_video/stories | 24 | 0 | None | None | 0 | None |
 
@@ -44,24 +44,26 @@ Views per day, last 7 days: **13** (14 days: 352). At that rate the account ends
 | feed-carousel | 8 | 1.5 | 4 | 0 |
 | feed-image | 8 | 1.5 | 4 | 0 |
 | lofi | 7 | 113 | 119 | 0 |
-| viral-reel | 1 | 64 | 64 | 0 |
+| hindi-animated | 2 | 70.5 | 90 | 0 |
+| viral-reel | 1 | 81 | 81 | 0 |
 
 **Predictions (pass 9):** reach inside the written range 16, below 13, above 2; a share predicted 5 times, happened 0. Write the next range from the base rate: lane-dog story 8 of 23 past 900 overall, 2 of 10 in the last 10; every other reel shape 0 past 900.
 
 | Test tag | Reels | Median reach | Max |
 |---|---|---|---|
 | breaks F1 | 1 | 1111 | 1111 |
-| breaks F2 | 1 | 1038 | 1038 |
+| breaks F2 | 2 | 544.5 | 1038 |
 | breaks F4 | 1 | 139 | 139 |
+| hindi-vs-english | 1 | 90 | 90 |
 | lofi | 7 | 113 | 119 |
 | open-desk | 9 | 106 | 154 |
-| reel-standard | 1 | 64 | 64 |
+| reel-standard | 1 | 81 | 81 |
 
-Last 14 reels, verdict by band (copy these into the learning log; do not re-judge): 2026-12-01-waiting-close 165 first pool only (<200); 2026-12-02-aunty-late-night 288 middle (200-899); 2026-12-02-open-cat-dahi 122 first pool only (<200); 2026-12-02-shaadi-stage 114 first pool only (<200); 2026-12-03-open-litter-boxes 105 first pool only (<200); 2026-12-03-open-puppy-vaccines 58 first pool only (<200); 2026-12-03-wait-or-go-gate 139 first pool only (<200); 2026-12-03-waiting-small 1111 breakout (900+); 2026-12-04-chai-stall-bench 380 middle (200-899); 2026-12-04-his-scooter-street 276 middle (200-899); 2026-12-05-baraat-leading 223 middle (200-899); 2026-12-05-his-scooter-indoor 1038 breakout (900+); 2026-12-06-ours-calls-her 127 first pool only (<200); 2026-12-17-angithi-closed-room 64 first pool only (<200)
+Last 14 reels, verdict by band (copy these into the learning log; do not re-judge): 2026-12-02-open-cat-dahi 122 first pool only (<200); 2026-12-02-shaadi-stage 114 first pool only (<200); 2026-12-03-open-litter-boxes 105 first pool only (<200); 2026-12-03-open-puppy-vaccines 58 first pool only (<200); 2026-12-03-wait-or-go-gate 139 first pool only (<200); 2026-12-03-waiting-small 1111 breakout (900+); 2026-12-04-chai-stall-bench 380 middle (200-899); 2026-12-04-his-scooter-street 276 middle (200-899); 2026-12-05-baraat-leading 223 middle (200-899); 2026-12-05-his-scooter-indoor 1038 breakout (900+); 2026-12-06-ours-calls-her 127 first pool only (<200); 2026-12-17-angithi-closed-room 81 first pool only (<200); 2026-12-19-hi-dog-plum-cake 90 first pool only (<200); 2026-12-24-hi-cat-panting 51 first pool only (<200)
 
 **Sends per 1,000 reach, all posts:** 0.18 (Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral).
 
-**Measurement health:** 94 of 101 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 7 of 7; stories with any number 0 of 25 logged (read from the API since 7 Dec: 5, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.2. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
+**Measurement health:** 96 of 103 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 5 of 5; stories with any number 0 of 25 logged (read from the API since 7 Dec: 5, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 0.31. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
 
 ## Beyond our own feed
 
