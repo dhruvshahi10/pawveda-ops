@@ -2837,7 +2837,7 @@
  {
   "id": "2026-12-19-hi-dog-plum-cake",
   "day": 58,
-  "slot": "2026-12-19T19:00:00+05:30",
+  "slot": "2026-12-18T21:00:00+05:30",
   "kind": "reel",
   "media": [
    "media/2026-12-19-hi-dog-plum-cake/reel.mp4"
@@ -2865,7 +2865,7 @@
  {
   "id": "2026-12-20-hi-cat-crocin",
   "day": 59,
-  "slot": "2026-12-20T19:00:00+05:30",
+  "slot": "2026-12-19T19:00:00+05:30",
   "kind": "reel",
   "media": [
    "media/2026-12-20-hi-cat-crocin/reel.mp4"
@@ -2893,7 +2893,7 @@
  {
   "id": "2026-12-21-hi-dog-chocolate",
   "day": 60,
-  "slot": "2026-12-21T19:00:00+05:30",
+  "slot": "2026-12-20T19:00:00+05:30",
   "kind": "reel",
   "media": [
    "media/2026-12-21-hi-dog-chocolate/reel.mp4"
@@ -2921,7 +2921,7 @@
  {
   "id": "2026-12-22-hi-cat-mothballs",
   "day": 61,
-  "slot": "2026-12-22T19:00:00+05:30",
+  "slot": "2026-12-21T19:00:00+05:30",
   "kind": "reel",
   "media": [
    "media/2026-12-22-hi-cat-mothballs/reel.mp4"
@@ -2949,7 +2949,7 @@
  {
   "id": "2026-12-23-hi-cat-lilies",
   "day": 62,
-  "slot": "2026-12-23T19:00:00+05:30",
+  "slot": "2026-12-22T19:00:00+05:30",
   "kind": "reel",
   "media": [
    "media/2026-12-23-hi-cat-lilies/reel.mp4"
@@ -2977,7 +2977,7 @@
  {
   "id": "2026-12-24-hi-cat-panting",
   "day": 63,
-  "slot": "2026-12-24T19:00:00+05:30",
+  "slot": "2026-12-18T19:00:00+05:30",
   "kind": "reel",
   "media": [
    "media/2026-12-24-hi-cat-panting/reel.mp4"
