@@ -1,0 +1,27 @@
+{
+ "note": "readings nearest 48 h after publishing; newest reading kept too",
+ "pairs_complete": 0,
+ "median_at_48h": {
+  "hi": {
+   "views": null,
+   "reach": null,
+   "ig_reels_avg_watch_time": null,
+   "reels_skip_rate": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "saved": null
+  },
+  "en": {
+   "views": null,
+   "reach": null,
+   "ig_reels_avg_watch_time": null,
+   "reels_skip_rate": null,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "saved": null
+  }
+ },
+ "topics": {}
+}
