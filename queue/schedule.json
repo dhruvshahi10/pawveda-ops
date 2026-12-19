@@ -2874,7 +2874,7 @@
   "alt": [],
   "first_comment": "आपकी बिल्ली दवाइयों के डिब्बे तक पहुँच सकती है? एक शब्द: हाँ या ना",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "Hindi series batch 1: independent review round 1 FAIL, one rewrite, round 2 PASS (GATE.md). Dhruv approved queueing 18 Dec 18:17 IST.",
   "hook": "बिल्ली को सर्दी-बुख़ार है? उसे क्रोसिन मत दीजिए।",
