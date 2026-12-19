@@ -51,7 +51,8 @@ def main(reviews_path, replies_path):
             continue
         if e["kind"] == "story_video":
             key = "stories"
-        elif is_companion(e):
+        elif is_companion(e) or e.get("day") is None:
+            # entries queued without a day number (e.g. the 19 Dec English batch) are reviewed as post-<id>
             key = f"post-{e['id']}"
         else:
             key = f"day-{int(e['day']):02d}"
