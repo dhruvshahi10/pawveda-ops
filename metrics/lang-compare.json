@@ -3,11 +3,11 @@
  "pairs_complete": 0,
  "median_at_48h": {
   "hi": {
-   "views": 79.5,
-   "reach": 70.5,
-   "ig_reels_avg_watch_time": 4.3,
-   "reels_skip_rate": 67.0,
-   "likes": 0.0,
+   "views": 117.0,
+   "reach": 109.5,
+   "ig_reels_avg_watch_time": 4.9,
+   "reels_skip_rate": 66.4,
+   "likes": 0.5,
    "comments": 1.0,
    "shares": 0.0,
    "saved": 0.0
@@ -29,23 +29,23 @@
     "id": "2026-12-24-hi-cat-panting",
     "published_at": "2026-12-18T13:30:24.184782+00:00",
     "permalink": "https://www.instagram.com/reel/DhF3aPEheJK/",
-    "hours_at_48h_read": 9,
+    "hours_at_48h_read": 32,
     "at_48h": {
-     "views": 58,
-     "reach": 51,
+     "views": 83,
+     "reach": 73,
      "ig_reels_avg_watch_time": 4.8,
-     "reels_skip_rate": 67.3,
-     "likes": 0,
+     "reels_skip_rate": 70.3,
+     "likes": 1,
      "comments": 1,
      "shares": 0,
      "saved": 0
     },
     "newest": {
-     "views": 58,
-     "reach": 51,
+     "views": 83,
+     "reach": 73,
      "ig_reels_avg_watch_time": 4.8,
-     "reels_skip_rate": 67.3,
-     "likes": 0,
+     "reels_skip_rate": 70.3,
+     "likes": 1,
      "comments": 1,
      "shares": 0,
      "saved": 0
@@ -57,25 +57,81 @@
     "id": "2026-12-19-hi-dog-plum-cake",
     "published_at": "2026-12-18T15:30:44.062157+00:00",
     "permalink": "https://www.instagram.com/reel/DhGFHJuFmxi/",
-    "hours_at_48h_read": 7,
+    "hours_at_48h_read": 30,
     "at_48h": {
-     "views": 101,
-     "reach": 90,
-     "ig_reels_avg_watch_time": 3.8,
-     "reels_skip_rate": 66.7,
+     "views": 111,
+     "reach": 101,
+     "ig_reels_avg_watch_time": 3.6,
+     "reels_skip_rate": 67,
      "likes": 0,
      "comments": 1,
      "shares": 0,
      "saved": 0
     },
     "newest": {
-     "views": 101,
-     "reach": 90,
-     "ig_reels_avg_watch_time": 3.8,
-     "reels_skip_rate": 66.7,
+     "views": 111,
+     "reach": 101,
+     "ig_reels_avg_watch_time": 3.6,
+     "reels_skip_rate": 67,
      "likes": 0,
      "comments": 1,
      "shares": 0,
+     "saved": 0
+    }
+   }
+  },
+  "cat-tinsel-v2": {
+   "hi": {
+    "id": "2026-12-19-hi-cat-tinsel-v2",
+    "published_at": "2026-12-19T09:38:58.749738+00:00",
+    "permalink": "https://www.instagram.com/reel/DhIBpj0xI7k/",
+    "hours_at_48h_read": 12,
+    "at_48h": {
+     "views": 173,
+     "reach": 164,
+     "ig_reels_avg_watch_time": 5.4,
+     "reels_skip_rate": 39.6,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0,
+     "saved": 2
+    },
+    "newest": {
+     "views": 173,
+     "reach": 164,
+     "ig_reels_avg_watch_time": 5.4,
+     "reels_skip_rate": 39.6,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0,
+     "saved": 2
+    }
+   }
+  },
+  "cat-crocin": {
+   "hi": {
+    "id": "2026-12-20-hi-cat-crocin",
+    "published_at": "2026-12-19T13:31:13.883970+00:00",
+    "permalink": "https://www.instagram.com/reel/DhIcVgqhfl6/",
+    "hours_at_48h_read": 8,
+    "at_48h": {
+     "views": 123,
+     "reach": 118,
+     "ig_reels_avg_watch_time": 5.1,
+     "reels_skip_rate": 65.8,
+     "likes": 2,
+     "comments": 1,
+     "shares": 1,
+     "saved": 0
+    },
+    "newest": {
+     "views": 123,
+     "reach": 118,
+     "ig_reels_avg_watch_time": 5.1,
+     "reels_skip_rate": 65.8,
+     "likes": 2,
+     "comments": 1,
+     "shares": 1,
      "saved": 0
     }
    }

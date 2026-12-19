@@ -1,46 +1,46 @@
 {
- "built_at": "2026-12-18T22:25:18.268135+00:00",
- "today_ist": "2026-12-19",
+ "built_at": "2026-12-19T21:39:46.184394+00:00",
+ "today_ist": "2026-12-20",
  "followers": 10,
  "totals": {
-  "views": 22273,
-  "reach": 17914,
-  "likes": 499,
-  "comments": 78,
-  "shares": 3,
-  "saved": 19,
+  "views": 22606,
+  "reach": 18233,
+  "likes": 502,
+  "comments": 80,
+  "shares": 4,
+  "saved": 21,
   "comments_by_people": 5
  },
  "bar": {
   "views": {
-   "have": 22273,
+   "have": 22606,
    "need": 1000000,
-   "pct": 2.23,
-   "per_day_needed": 75210
+   "pct": 2.26,
+   "per_day_needed": 81450
   },
   "comments_by_people": {
    "have": 5,
    "need": 10000,
    "pct": 0.05,
-   "per_day_needed": 769
+   "per_day_needed": 833
   },
   "likes": {
-   "have": 499,
+   "have": 502,
    "need": 100000,
    "pct": 0.5,
-   "per_day_needed": 7654
+   "per_day_needed": 8292
   },
   "shares": {
-   "have": 3,
+   "have": 4,
    "need": 100000,
    "pct": 0.0,
-   "per_day_needed": 7692
+   "per_day_needed": 8333
   }
  },
- "days_left": 13,
- "views_per_day_7d": 37,
- "views_per_day_14d": 230,
- "projected_views_31_dec": 22754,
+ "days_left": 12,
+ "views_per_day_7d": 84,
+ "views_per_day_14d": 130,
+ "projected_views_31_dec": 23614,
  "best_reel_views": 1585,
  "best_reach": 1182,
  "checkpoints": [
@@ -66,35 +66,44 @@
   }
  ],
  "queue": {
-  "reel_days_unbroken": 8,
-  "any_post_days_unbroken": 8,
-  "last_reel_queued": "2026-12-27",
+  "reel_days_unbroken": 7,
+  "any_post_days_unbroken": 7,
+  "last_reel_queued": "2027-01-01",
   "per_day": {
-   "2026-12-19": {
-    "reel": 1
-   },
    "2026-12-20": {
-    "reel": 1
+    "reel": 2,
+    "carousel": 1
    },
    "2026-12-21": {
-    "reel": 1
+    "reel": 2
    },
    "2026-12-22": {
-    "reel": 1
+    "reel": 2,
+    "carousel": 1
    },
    "2026-12-23": {
     "reel": 1
    },
    "2026-12-24": {
-    "reel": 1
+    "reel": 2
    },
    "2026-12-25": {
-    "reel": 1
+    "reel": 2,
+    "carousel": 1
    },
    "2026-12-26": {
     "reel": 1
    },
    "2026-12-27": {
+    "reel": 1
+   },
+   "2026-12-30": {
+    "reel": 1
+   },
+   "2026-12-31": {
+    "reel": 1
+   },
+   "2027-01-01": {
     "reel": 1
    }
   }
@@ -132,6 +141,14 @@
    "shares": 0,
    "sends_per_1000_reach": 0.0
   },
+  "reel/health": {
+   "posts": 1,
+   "measured": 1,
+   "median_reach": 164,
+   "max_reach": 164,
+   "shares": 0,
+   "sends_per_1000_reach": 0.0
+  },
   "reel/house": {
    "posts": 46,
    "measured": 45,
@@ -157,12 +174,12 @@
    "sends_per_1000_reach": 0.0
   },
   "reel/thread": {
-   "posts": 3,
-   "measured": 3,
-   "median_reach": 81,
-   "max_reach": 90,
-   "shares": 0,
-   "sends_per_1000_reach": 0.0
+   "posts": 4,
+   "measured": 4,
+   "median_reach": 92.0,
+   "max_reach": 118,
+   "shares": 1,
+   "sends_per_1000_reach": 2.67
   },
   "story_video/house": {
    "posts": 1,
@@ -231,35 +248,41 @@
    "reach_900_plus": 0
   },
   "hindi-animated": {
-   "posts": 2,
-   "median_reach": 70.5,
-   "max_reach": 90,
+   "posts": 3,
+   "median_reach": 101,
+   "max_reach": 118,
    "reach_900_plus": 0
   },
   "viral-reel": {
    "posts": 1,
-   "median_reach": 81,
-   "max_reach": 81,
+   "median_reach": 83,
+   "max_reach": 83,
+   "reach_900_plus": 0
+  },
+  "hindi-animated-v2": {
+   "posts": 1,
+   "median_reach": 164,
+   "max_reach": 164,
    "reach_900_plus": 0
   }
  },
  "fun_lane_retire_flags": [],
  "measurement": {
-  "posts_on_account": 103,
-  "posts_with_numbers": 96,
+  "posts_on_account": 105,
+  "posts_with_numbers": 98,
   "missing_snapshot_days": [
    "2026-12-03"
   ],
-  "reels_14d_logged": 5,
-  "reels_14d_with_prediction": 5,
+  "reels_14d_logged": 4,
+  "reels_14d_with_prediction": 4,
   "stories_logged": 25,
   "stories_with_any_number": 0,
   "stories_read_from_api": 5,
   "story_replies": 0,
   "story_follows": 0,
-  "publisher_first_comments_counted_out": 73,
-  "reels_with_skip_rate": 73,
-  "follows_per_1000_views_14d": 0.31,
+  "publisher_first_comments_counted_out": 75,
+  "reels_with_skip_rate": 75,
+  "follows_per_1000_views_14d": 0.55,
   "learning": {
    "predictions": {
     "inside": 16,
@@ -276,7 +299,7 @@
     },
     "breaks F2": {
      "n": 2,
-     "median_reach": 544.5,
+     "median_reach": 555.5,
      "max": 1038
     },
     "breaks F4": {
@@ -285,9 +308,9 @@
      "max": 139
     },
     "hindi-vs-english": {
-     "n": 1,
-     "median_reach": 90,
-     "max": 90
+     "n": 2,
+     "median_reach": 109.5,
+     "max": 118
     },
     "lofi": {
      "n": 7,
@@ -301,23 +324,16 @@
     },
     "reel-standard": {
      "n": 1,
-     "median_reach": 81,
-     "max": 81
+     "median_reach": 83,
+     "max": 83
+    },
+    "v2-opener vs old style": {
+     "n": 1,
+     "median_reach": 164,
+     "max": 164
     }
    },
    "recent_auto_verdicts": [
-    {
-     "id": "2026-12-02-open-cat-dahi",
-     "shape": "food-or-care-card",
-     "reach": 122,
-     "auto_verdict": "first pool only (<200)"
-    },
-    {
-     "id": "2026-12-02-shaadi-stage",
-     "shape": "lane-dog-story",
-     "reach": 114,
-     "auto_verdict": "first pool only (<200)"
-    },
     {
      "id": "2026-12-03-open-litter-boxes",
      "shape": "food-or-care-card",
@@ -375,19 +391,31 @@
     {
      "id": "2026-12-17-angithi-closed-room",
      "shape": "viral-reel",
-     "reach": 81,
+     "reach": 83,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-19-hi-cat-tinsel-v2",
+     "shape": "hindi-animated-v2",
+     "reach": 164,
      "auto_verdict": "first pool only (<200)"
     },
     {
      "id": "2026-12-19-hi-dog-plum-cake",
      "shape": "hindi-animated",
-     "reach": 90,
+     "reach": 101,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-20-hi-cat-crocin",
+     "shape": "hindi-animated",
+     "reach": 118,
      "auto_verdict": "first pool only (<200)"
     },
     {
      "id": "2026-12-24-hi-cat-panting",
      "shape": "hindi-animated",
-     "reach": 51,
+     "reach": 73,
      "auto_verdict": "first pool only (<200)"
     }
    ],
