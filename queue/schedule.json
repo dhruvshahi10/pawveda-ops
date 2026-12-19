@@ -3411,5 +3411,83 @@
   "test": "hindi-vs-english",
   "origin": "dhruv-request",
   "maker": "thread"
+ },
+ {
+  "id": "2026-12-20-c-comic-crocin",
+  "slot": "2026-12-20T11:00:00+05:30",
+  "kind": "carousel",
+  "media": [
+   "media/2026-12-20-c-comic-crocin/01.jpg",
+   "media/2026-12-20-c-comic-crocin/02.jpg",
+   "media/2026-12-20-c-comic-crocin/03.jpg",
+   "media/2026-12-20-c-comic-crocin/04.jpg",
+   "media/2026-12-20-c-comic-crocin/05.jpg",
+   "media/2026-12-20-c-comic-crocin/06.jpg",
+   "media/2026-12-20-c-comic-crocin/07.jpg",
+   "media/2026-12-20-c-comic-crocin/08.jpg"
+  ],
+  "caption": "मम्मी का नुस्खा: आधी क्रोसिन। बिल्ली के लिए, कभी नहीं।\n\nHalf a Crocin feels like nothing. For a cat, vets say never.\n\nParacetamol (Crocin, Dolo and others) should never be given to a cat under any circumstances (VCA). Cats have a limited capacity to break paracetamol down, so toxic by-products build up (Merck Veterinary Manual). Within a few hours the gums can turn brown or muddy (Merck). Vets also list swelling of the face or paws, fast or laboured breathing, weakness and vomiting (VCA, Merck).\n\nIf your cat was given any or swallowed any, call your vet as soon as you know. Don't try to make your cat vomit at home (VCA).\n\nPawVeda blocks Crocin by name, and Dolo, Combiflam, Saridon, Meftal and Disprin too. The check runs on each answer after it is written.\n\nSend this to a home with a medicine drawer.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, Acetaminophen Poisoning in Cats; Merck Veterinary Manual, Toxicoses from Human Analgesics.\nIllustrations drawn in code.\n\n#catsofindia #catparents #indiancats #petsafety #catcare",
+  "alt": [
+   "A drawn black cat dozes on a mat while a hand holds out a strip of tablets. Speech bubble: \"आधी क्रोसिन दे दो, ठीक हो जाएगी।\" Text: बिल्ली सुस्त है। मम्मी के पास एक नुस्खा है। The cat's dull today. Mum has a fix.",
+   "A drawn tablet strip crossed out. Text: रुकिए। बिल्ली को पैरासिटामोल कभी नहीं। Vets say never give a cat paracetamol (Crocin, Dolo). Not even half a tablet.",
+   "A drawn liver with tablets bouncing off it. Text: बिल्ली का शरीर इसे ठीक से तोड़ नहीं पाता। A cat's body can barely break paracetamol down, so toxic by-products build up.",
+   "The drawn cat, worried, mouth open showing brown gums. Text: कुछ घंटों में मसूड़े भूरे पड़ सकते हैं। Within a few hours, her gums can turn brown or muddy.",
+   "The drawn cat with a swollen face and paws, with icons for swelling and breathing. Text: चेहरा या पंजे सूज सकते हैं, साँस तेज़ हो सकती है। Vets also list a swollen face or paws, fast breathing, weakness and vomiting.",
+   "A drawn phone and a vet clinic. Text: दे दी या ग़लती से खा ली? अभी वेट को फ़ोन करें। Already given, or swallowed any? Call your vet as soon as you know. Don't try to make her vomit at home.",
+   "Dark brown card with six painkiller names struck through: Crocin, Dolo, Combiflam, Saridon, Meftal, Disprin. Text: PawVeda में Crocin का नाम ही ब्लॉक है। PawVeda checks each answer after it's written and blocks these painkillers by name.",
+   "Dark brown card. Text: उस घर में भेजिए जहाँ दवाइयाँ दराज़ में रहती हैं। Send this to a home with a medicine drawer. Vet line in Hindi and English."
+  ],
+  "first_comment": "आपके घर में दवाइयाँ कहाँ रहती हैं: दराज़, अलमारी या फ़्रिज के ऊपर?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS after one rewrite (independent critic, 19 Dec 2026); Dhruv approved 'Queue both' 19 Dec 14:29 IST",
+  "hook": "मम्मी का नुस्खा: आधी क्रोसिन। बिल्ली के लिए, कभी नहीं।",
+  "lane": "health",
+  "maker": "house",
+  "format": "hindi-comic-story",
+  "source_folder": "pawveda/posts/week1/2026-12-20-story-crocin",
+  "shape": "feed-carousel"
+ },
+ {
+  "id": "2026-12-22-c-comic-quiz-party-table",
+  "slot": "2026-12-22T11:00:00+05:30",
+  "kind": "carousel",
+  "media": [
+   "media/2026-12-22-c-comic-quiz-party-table/01.jpg",
+   "media/2026-12-22-c-comic-quiz-party-table/02.jpg",
+   "media/2026-12-22-c-comic-quiz-party-table/03.jpg",
+   "media/2026-12-22-c-comic-quiz-party-table/04.jpg",
+   "media/2026-12-22-c-comic-quiz-party-table/05.jpg",
+   "media/2026-12-22-c-comic-quiz-party-table/06.jpg",
+   "media/2026-12-22-c-comic-quiz-party-table/07.jpg",
+   "media/2026-12-22-c-comic-quiz-party-table/08.jpg",
+   "media/2026-12-22-c-comic-quiz-party-table/09.jpg",
+   "media/2026-12-22-c-comic-quiz-party-table/10.jpg"
+  ],
+  "caption": "फ़ैमिली ग्रुप के चार जवाब। वेट्स का एक: चारों।\n\nPlum cake, chocolate, a cooked bone and raw dough. The family group had four different answers about which one is risky for a dog. Vets have one: all four.\n\nRaisins (kishmish) can damage a dog's kidneys (ASPCA). With chocolate, the darker it is, the greater the risk, and cocoa powder and baking chocolate are the worst (ASPCA). Cooked bones can splinter and puncture the food pipe, stomach or intestines (VCA). Raw yeast dough keeps rising in a dog's stomach, and the yeast makes alcohol (VCA).\n\nIf your dog ate any of these, note how much was eaten and call your vet (ASPCA). Don't make your dog vomit or give anything by mouth unless your vet says so (VCA).\n\nIn PawVeda's triage, the more cautious answer always wins: an emergency answer can't be softened by the AI.\n\nSend this to whoever is hosting the party.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: ASPCA, People Foods to Avoid Feeding Your Pets; VCA Animal Hospitals, How To Choose Safe Holiday Foods for Pets; VCA Animal Hospitals, Bread Dough Poisoning in Dogs.\nIllustrations drawn in code.\n\n#dogsofindia #indiedogs #dogparents #petsafety #christmaswithdogs",
+  "alt": [
+   "Four drawn items numbered 1 to 4: a slice of plum cake, a chocolate bar, a cooked bone, a bowl of risen dough. Text: इनमें से कुत्ते के लिए ख़तरनाक कौन सा? Which one is risky for your dog? Swipe.",
+   "Four chat bubbles. Uncle: only chocolate. Sister: dogs eat bones anyway. Mum: a little cake is fine. Brother: raw bread dough? It's just dough. Text: फ़ैमिली ग्रुप में चार जवाब आए। The family group came back with four answers.",
+   "A drawn worried dog. Text: वेट्स के हिसाब से: चारों। What vets say: all four are risky. Here's why, one by one.",
+   "A drawn slice of plum cake and a pair of kidneys. Text: प्लम केक: किशमिश किडनी को नुकसान पहुँचा सकती है। Raisins (kishmish) in plum cake can damage a dog's kidneys.",
+   "A drawn chocolate bar. Text: चॉकलेट: जितनी डार्क, उतना ज़्यादा ख़तरा। The darker the chocolate, the greater the risk.",
+   "A drawn cooked bone splintering beside an intestine. Text: पकी हड्डी टूटकर नुकीली हो सकती है। Cooked bones can splinter and puncture the food pipe, stomach or intestines.",
+   "A bowl of rising dough and a dog with a swollen belly. Text: ख़मीर वाला कच्चा आटा पेट में फूलता रहता है। Raw yeast dough keeps rising in a dog's stomach, and the yeast makes alcohol.",
+   "A drawn balance with a question mark and a phone. Text: कुछ खा लिया? अभी वेट को फ़ोन करें। Note how much was eaten and call your vet. Don't make your dog vomit unless the vet says so.",
+   "Dark brown card. Text: ग्रुप में चार जवाब। PawVeda में ज़्यादा सावधान जवाब जीतता है। Four answers in the group. In PawVeda's triage, the more cautious answer always wins, and an emergency can't be argued down.",
+   "Dark brown card. Text: जिसके घर पार्टी है, उसे भेजिए। Send this to whoever is hosting the party. Vet line in Hindi and English."
+  ],
+  "first_comment": "स्वाइप करने से पहले आपका जवाब क्या था: 1, 2, 3 या 4?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS after one rewrite (independent critic, 19 Dec 2026); Dhruv approved 'Queue both' 19 Dec 14:29 IST",
+  "hook": "इनमें से कुत्ते के लिए ख़तरनाक कौन सा?",
+  "lane": "health",
+  "maker": "house",
+  "format": "hindi-comic-quiz",
+  "source_folder": "pawveda/posts/week1/2026-12-22-quiz-party-table",
+  "shape": "feed-carousel"
  }
 ]
