@@ -3433,7 +3433,7 @@
    "A drawn liver with tablets bouncing off it. Text: बिल्ली का शरीर इसे ठीक से तोड़ नहीं पाता। A cat's body can barely break paracetamol down, so toxic by-products build up.",
    "The drawn cat, worried, mouth open showing brown gums. Text: कुछ घंटों में मसूड़े भूरे पड़ सकते हैं। Within a few hours, her gums can turn brown or muddy.",
    "The drawn cat with a swollen face and paws, with icons for swelling and breathing. Text: चेहरा या पंजे सूज सकते हैं, साँस तेज़ हो सकती है। Vets also list a swollen face or paws, fast breathing, weakness and vomiting.",
-   "A drawn phone and a vet clinic. Text: दे दी या ग़लती से खा ली? अभी वेट को फ़ोन करें। Already given, or swallowed any? Call your vet as soon as you know. Don't try to make her vomit at home.",
+   "A drawn phone and a vet clinic. Text: दे दी या ग़लती से खा ली? अभी वेट को फ़ोन करें। Already given, or swallowed any? Call your vet as soon as you know. Don't try to make her vomit at home. Hindi line at the bottom: घर पर उल्टी कराने की कोशिश न करें।",
    "Dark brown card with six painkiller names struck through: Crocin, Dolo, Combiflam, Saridon, Meftal, Disprin. Text: PawVeda में Crocin का नाम ही ब्लॉक है। PawVeda checks each answer after it's written and blocks these painkillers by name.",
    "Dark brown card. Text: उस घर में भेजिए जहाँ दवाइयाँ दराज़ में रहती हैं। Send this to a home with a medicine drawer. Vet line in Hindi and English."
   ],
@@ -3441,7 +3441,7 @@
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
-  "critique": "PASS after one rewrite (independent critic, 19 Dec 2026); Dhruv approved 'Queue both' 19 Dec 14:29 IST",
+  "critique": "PASS after one rewrite (independent critic, 19 Dec 2026); Dhruv approved 'Queue both' 19 Dec 14:29 IST; slide 6 Hindi no-vomit line added per critic should-fix, Dhruv 'Do both' 19 Dec 20:27 IST",
   "hook": "मम्मी का नुस्खा: आधी क्रोसिन। बिल्ली के लिए, कभी नहीं।",
   "lane": "health",
   "maker": "house",
@@ -3759,5 +3759,34 @@
   "origin": "dhruv-request",
   "maker": "thread",
   "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 85 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST."
+ },
+ {
+  "id": "2026-12-25-c-spot-winter-cat",
+  "slot": "2026-12-25T11:00:00+05:30",
+  "kind": "carousel",
+  "media": [
+   "media/2026-12-25-c-spot-winter-cat/01.jpg",
+   "media/2026-12-25-c-spot-winter-cat/02.jpg",
+   "media/2026-12-25-c-spot-winter-cat/03.jpg",
+   "media/2026-12-25-c-spot-winter-cat/04.jpg"
+  ],
+  "caption": "सर्दी में बिल्ली के कमरे में 4 ख़तरे छिपे हैं। आपने कितने पकड़े?\n\nFour things in a winter room that are risky for a cat, and three that are fine:\n1. True lilies and daylilies: the entire plant is toxic, even the water in the vase (FDA), and small amounts can cause severe injury to the kidneys (ASPCA). Peace lilies and calla lilies aren't in these families and don't cause kidney failure in cats (FDA).\n2. Tinsel: when swallowed, it can tangle in the intestines and can even cut through the intestinal wall (VCA).\n3. Mothballs: cats are more sensitive to them than dogs, and long-term exposure to the fumes can harm pets too (VCA).\n4. Crocin: paracetamol should never be given to a cat under any circumstances (VCA).\nThe clock, the water bowl and the cat bed are fine.\n\nकुछ खाया, चाटा या चबाया? तुरंत वेट को फ़ोन करें। घर पर उल्टी न कराएँ।\nIf your cat ate, licked or chewed any of these, call your vet straight away (FDA, VCA). Don't make her vomit at home unless your vet tells you to (VCA).\n\nPawVeda, Crocin, Dolo और Combiflam को नाम से रोकता है।\nPawVeda blocks Crocin, Dolo and Combiflam by name.\n\nSend this to a home with a cat.\n\nPawVeda आपको तय करने में मदद करता है कि वेट के पास कब जाना है। वो वेट की जगह नहीं लेता।\nPawVeda helps you decide when to see a vet. It doesn't replace one.\n\nSources: FDA, Lovely Lilies and Curious Cats: A Dangerous Combination; ASPCA, Which Lilies Are Toxic to Pets?; VCA Animal Hospitals, Holiday Safety Tips for Cat Owners; VCA Animal Hospitals, Mothball Poisoning in Cats; VCA Animal Hospitals, Acetaminophen Toxicity in Cats.\nIllustrations drawn in code.\n\n#catsofindia #catparents #indiancats #petsafety #catcare",
+  "alt": [
+   "A drawn room: a vase of lilies on a side table, a wall clock, a strip of tablets on a low table, a strand of shiny tinsel draped along the wall, an open box of mothballs on the floor, a cat bed, a water bowl and a black cat. Text: सर्दी में बिल्ली के कमरे में 4 ख़तरे ढूँढिए। सब कुछ ख़तरा नहीं है। Find the 4 dangers for your cat in this winter room. Not everything here is one.",
+   "The same room with four numbered circles: 1 the lilies, 2 the tinsel, 3 the mothballs, 4 the tablet strip (Crocin). Text: जवाब: ये रहे चारों। घड़ी, कटोरा और बिस्तर ठीक हैं। Here are all four. The clock, the water bowl and the cat bed are fine.",
+   "A numbered list. 1 True lilies and daylilies: every part, even the vase water, can cause severe kidney injury. 2 Tinsel: if swallowed, it can tangle in the intestines and even cut through the wall. 3 Mothballs: more harmful to cats than to dogs, and long exposure to the fumes can harm too. 4 Crocin: paracetamol should never be given to a cat. Sources: FDA, ASPCA, VCA.",
+   "Dark brown card. Text: जिस घर में बिल्ली है, उसे भेजिए। Send this to a home with a cat. Ate, licked or chewed any of these? Call your vet now. Don't make her vomit at home. PawVeda blocks Crocin, Dolo and Combiflam by name. Vet line in Hindi and English."
+  ],
+  "first_comment": "आपने कितने पकड़े, और कौन सा छूट गया?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "critique": "PASS 3.75 on re-check after one rewrite (independent critic, 19 Dec 2026); Dhruv 'Do both' 19 Dec 20:27 IST",
+  "hook": "सर्दी में बिल्ली के कमरे में 4 ख़तरे ढूँढिए",
+  "lane": "health",
+  "maker": "house",
+  "format": "hindi-comic-spot-the-danger",
+  "source_folder": "pawveda/posts/batch2/2026-12-25-spot-winter-cat",
+  "shape": "feed-carousel"
  }
 ]
