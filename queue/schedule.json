@@ -3150,7 +3150,7 @@
   "first_comment": "आपकी बिल्ली क्रिसमस ट्री से खेलती है? एक शब्द: हाँ या ना",
   "trial": false,
   "status": "held",
-  "hold_reason": "Dhruv 19 Dec 11:56 IST: 'Hold and rework' after the first reels lost 2 in 3 viewers in 3 s. Rework in the new style (action opener, question, about 20 s) and a sample to him first.",
+  "hold_reason": "Replaced by 2026-12-19-hi-cat-tinsel-v2 (posted 19 Dec 15:05 IST). Do not post.",
   "critique": "Hindi series batch 2: two independent reviews, one rewrite, PASS (GATE.md). Dhruv approved queueing 19 Dec 10:24 IST, all before 25 Dec.",
   "hook": "क्रिसमस ट्री की चमकती टिनसेल बिल्ली की आँतें काट सकती है।",
   "top5": false,
@@ -3489,5 +3489,35 @@
   "format": "hindi-comic-quiz",
   "source_folder": "pawveda/posts/week1/2026-12-22-quiz-party-table",
   "shape": "feed-carousel"
+ },
+ {
+  "id": "2026-12-19-hi-cat-tinsel-v2",
+  "slot": "2026-12-19T15:06:43+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-19-hi-cat-tinsel-v2/reel.mp4"
+  ],
+  "caption": "क्रिसमस की चमकीली झालर (टिनसेल) बिल्ली के लिए जानलेवा हो सकती है।\nMost cats love ribbons, string and tinsel, especially shiny or moving ones (VCA). Swallowed, they can tangle in the intestines and even cut through the intestinal wall: a life-threatening emergency (VCA).\n\nSigns: vomiting, not eating, dehydration, low energy. If you see ribbon or tinsel coming out of your cat's back end, do not pull it; let your vet handle it. For play, use toys made for chase and pounce.\n\nSend this to whoever is decorating the tree this year.\n\nTaking your cat to the vet? The Vet Brief is one dated page: what happened, meds, symptoms and environmental exposure in the same timeline, and a PDF.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, Linear Foreign Body in Cats; VCA Animal Hospitals, Holiday Safety Tips.\nAnimation made in code. The Hindi voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #christmaswithcats",
+  "alt": [],
+  "first_comment": "आपकी बिल्ली क्रिसमस ट्री से खेलती है: हाँ या ना?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "hook": "ये चमकीली झालर बिल्ली के लिए जानलेवा हो सकती है",
+  "top5": false,
+  "thumb_offset_ms": 900,
+  "duration_s": 23.42,
+  "lane": "health",
+  "topic": "tinsel",
+  "collaborators": [],
+  "source_folder": "/mnt/project-files/pawveda/reels/series-hindi-30/reels-v2/07-cat-tinsel",
+  "made": "2026-12-19",
+  "format_note": "v2 reel: action opener (cat batting tinsel into its mouth), danger headline, ~23 s, short spoken vet line with the full line on screen and in the caption; Kokoro Hindi voice; original music",
+  "shape": "hindi-animated-v2",
+  "series": "series-hindi-30",
+  "test": "v2-opener vs old style",
+  "origin": "dhruv-request",
+  "maker": "thread",
+  "critique": "v2 rework: independent review round 1 FAIL (cover headline), one rewrite, round 2 PASS; kit score 90 READY (kit/score.json). Dhruv: 'Post now', 19 Dec 15:05 IST."
  }
 ]
