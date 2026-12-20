@@ -3439,7 +3439,7 @@
   ],
   "first_comment": "आपके घर में दवाइयाँ कहाँ रहती हैं: दराज़, अलमारी या फ़्रिज के ऊपर?",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS after one rewrite (independent critic, 19 Dec 2026); Dhruv approved 'Queue both' 19 Dec 14:29 IST; slide 6 Hindi no-vomit line added per critic should-fix, Dhruv 'Do both' 19 Dec 20:27 IST",
   "hook": "मम्मी का नुस्खा: आधी क्रोसिन। बिल्ली के लिए, कभी नहीं।",
