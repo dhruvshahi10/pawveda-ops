@@ -1,46 +1,46 @@
 {
- "built_at": "2026-12-19T21:39:46.184394+00:00",
- "today_ist": "2026-12-20",
+ "built_at": "2026-12-20T21:54:33.129872+00:00",
+ "today_ist": "2026-12-21",
  "followers": 10,
  "totals": {
-  "views": 22606,
-  "reach": 18233,
+  "views": 22775,
+  "reach": 18381,
   "likes": 502,
-  "comments": 80,
+  "comments": 83,
   "shares": 4,
   "saved": 21,
   "comments_by_people": 5
  },
  "bar": {
   "views": {
-   "have": 22606,
+   "have": 22775,
    "need": 1000000,
-   "pct": 2.26,
-   "per_day_needed": 81450
+   "pct": 2.28,
+   "per_day_needed": 88839
   },
   "comments_by_people": {
    "have": 5,
    "need": 10000,
    "pct": 0.05,
-   "per_day_needed": 833
+   "per_day_needed": 909
   },
   "likes": {
    "have": 502,
    "need": 100000,
    "pct": 0.5,
-   "per_day_needed": 8292
+   "per_day_needed": 9045
   },
   "shares": {
    "have": 4,
    "need": 100000,
    "pct": 0.0,
-   "per_day_needed": 8333
+   "per_day_needed": 9091
   }
  },
- "days_left": 12,
- "views_per_day_7d": 84,
- "views_per_day_14d": 130,
- "projected_views_31_dec": 23614,
+ "days_left": 11,
+ "views_per_day_7d": 106,
+ "views_per_day_14d": 98,
+ "projected_views_31_dec": 23941,
  "best_reel_views": 1585,
  "best_reach": 1182,
  "checkpoints": [
@@ -66,14 +66,10 @@
   }
  ],
  "queue": {
-  "reel_days_unbroken": 7,
-  "any_post_days_unbroken": 7,
+  "reel_days_unbroken": 6,
+  "any_post_days_unbroken": 6,
   "last_reel_queued": "2027-01-01",
   "per_day": {
-   "2026-12-20": {
-    "reel": 2,
-    "carousel": 1
-   },
    "2026-12-21": {
     "reel": 2
    },
@@ -117,6 +113,14 @@
    "shares": 0,
    "sends_per_1000_reach": 0.0
   },
+  "carousel/health": {
+   "posts": 1,
+   "measured": 1,
+   "median_reach": 2,
+   "max_reach": 2,
+   "shares": 0,
+   "sends_per_1000_reach": 0.0
+  },
   "carousel/house": {
    "posts": 5,
    "measured": 5,
@@ -142,10 +146,10 @@
    "sends_per_1000_reach": 0.0
   },
   "reel/health": {
-   "posts": 1,
-   "measured": 1,
-   "median_reach": 164,
-   "max_reach": 164,
+   "posts": 2,
+   "measured": 2,
+   "median_reach": 140.0,
+   "max_reach": 178,
    "shares": 0,
    "sends_per_1000_reach": 0.0
   },
@@ -174,12 +178,12 @@
    "sends_per_1000_reach": 0.0
   },
   "reel/thread": {
-   "posts": 4,
-   "measured": 4,
-   "median_reach": 92.0,
+   "posts": 5,
+   "measured": 5,
+   "median_reach": 83,
    "max_reach": 118,
    "shares": 1,
-   "sends_per_1000_reach": 2.67
+   "sends_per_1000_reach": 2.48
   },
   "story_video/house": {
    "posts": 1,
@@ -223,16 +227,16 @@
    "max_reach": 604,
    "reach_900_plus": 0
   },
+  "feed-carousel": {
+   "posts": 9,
+   "median_reach": 2,
+   "max_reach": 4,
+   "reach_900_plus": 0
+  },
   "food-or-care-card": {
    "posts": 9,
    "median_reach": 106,
    "max_reach": 154,
-   "reach_900_plus": 0
-  },
-  "feed-carousel": {
-   "posts": 8,
-   "median_reach": 1.5,
-   "max_reach": 4,
    "reach_900_plus": 0
   },
   "feed-image": {
@@ -248,9 +252,15 @@
    "reach_900_plus": 0
   },
   "hindi-animated": {
-   "posts": 3,
-   "median_reach": 101,
+   "posts": 4,
+   "median_reach": 87.0,
    "max_reach": 118,
+   "reach_900_plus": 0
+  },
+  "hindi-animated-v2": {
+   "posts": 2,
+   "median_reach": 140.0,
+   "max_reach": 178,
    "reach_900_plus": 0
   },
   "viral-reel": {
@@ -258,18 +268,12 @@
    "median_reach": 83,
    "max_reach": 83,
    "reach_900_plus": 0
-  },
-  "hindi-animated-v2": {
-   "posts": 1,
-   "median_reach": 164,
-   "max_reach": 164,
-   "reach_900_plus": 0
   }
  },
  "fun_lane_retire_flags": [],
  "measurement": {
-  "posts_on_account": 105,
-  "posts_with_numbers": 98,
+  "posts_on_account": 109,
+  "posts_with_numbers": 101,
   "missing_snapshot_days": [
    "2026-12-03"
   ],
@@ -280,9 +284,9 @@
   "stories_read_from_api": 5,
   "story_replies": 0,
   "story_follows": 0,
-  "publisher_first_comments_counted_out": 75,
-  "reels_with_skip_rate": 75,
-  "follows_per_1000_views_14d": 0.55,
+  "publisher_first_comments_counted_out": 78,
+  "reels_with_skip_rate": 77,
+  "follows_per_1000_views_14d": 0.73,
   "learning": {
    "predictions": {
     "inside": 16,
@@ -308,8 +312,8 @@
      "max": 139
     },
     "hindi-vs-english": {
-     "n": 2,
-     "median_reach": 109.5,
+     "n": 3,
+     "median_reach": 101,
      "max": 118
     },
     "lofi": {
@@ -327,25 +331,18 @@
      "median_reach": 83,
      "max": 83
     },
+    "v2 opener vs old style; hindi-vs-english": {
+     "n": 1,
+     "median_reach": 102,
+     "max": 102
+    },
     "v2-opener vs old style": {
      "n": 1,
-     "median_reach": 164,
-     "max": 164
+     "median_reach": 178,
+     "max": 178
     }
    },
    "recent_auto_verdicts": [
-    {
-     "id": "2026-12-03-open-litter-boxes",
-     "shape": "food-or-care-card",
-     "reach": 105,
-     "auto_verdict": "first pool only (<200)"
-    },
-    {
-     "id": "2026-12-03-open-puppy-vaccines",
-     "shape": "food-or-care-card",
-     "reach": 58,
-     "auto_verdict": "first pool only (<200)"
-    },
     {
      "id": "2026-12-03-wait-or-go-gate",
      "shape": "symptom-question",
@@ -397,7 +394,7 @@
     {
      "id": "2026-12-19-hi-cat-tinsel-v2",
      "shape": "hindi-animated-v2",
-     "reach": 164,
+     "reach": 178,
      "auto_verdict": "first pool only (<200)"
     },
     {
@@ -410,6 +407,18 @@
      "id": "2026-12-20-hi-cat-crocin",
      "shape": "hindi-animated",
      "reach": 118,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-20-hi-dog-poinsettia-v2",
+     "shape": "hindi-animated-v2",
+     "reach": 102,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-21-hi-dog-chocolate",
+     "shape": "hindi-animated",
+     "reach": 29,
      "auto_verdict": "first pool only (<200)"
     },
     {
@@ -442,7 +451,7 @@
   "beyond_feed": {
    "waitlist_loads": true,
    "join_pawveda_in_live": false,
-   "pawveda_in_parked": null,
+   "pawveda_in_parked": true,
    "links_what_to_do": "join.pawveda.in has no DNS record pointing at GitHub Pages. At the pawveda.in registrar add CNAME join -> dhruvshahi10.github.io. The house restores docs/CNAME the next day by itself.",
    "collab_posts_published": 0,
    "collab_posts_queued": 0,
