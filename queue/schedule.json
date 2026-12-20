@@ -3531,7 +3531,7 @@
   "alt": [],
   "first_comment": "आपका कुत्ता पौधे चबाता है: हाँ या ना?",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "hook": "क्रिसमस वाला पौधा कुत्ते ने चबा लिया? पहले ये पढ़िए।",
   "top5": false,
