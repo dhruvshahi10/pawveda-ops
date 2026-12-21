@@ -3820,5 +3820,36 @@
   "shape": "feed-carousel",
   "first_comment_was": "आपने कितने पकड़े, और कौन सा छूट गया?",
   "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
+ },
+ {
+  "id": "2026-12-23-hi-dog-puppy-setup-3d",
+  "slot": "2026-12-23T22:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-23-hi-dog-puppy-setup-3d/reel.mp4"
+  ],
+  "caption": "Indie puppy ghar laaye? Pehle din ki 6 galtiyan.\nA first-day setup for a new puppy, one mistake and one fix at a time.\n\n1. Not the cold floor: give a warm, comfy bed in a draught-free spot. Young pets are particularly at risk from the cold (PDSA).\n2. Fresh, clean water at all times (RSPCA).\n3. No milk, chocolate or bones: milk and dairy can cause diarrhoea or digestive upset (ASPCA), and bones can cause serious injuries (VCA). Feed a food labelled complete and balanced for puppies (VCA).\n4. A quiet, puppy-proof room to settle in, not the whole house and a crowd of visitors on day one (RSPCA, PDSA).\n5. Medicines and cables up high: many human medicines are toxic to dogs, and chewed cords can cause an electric shock (VCA).\n6. A vet visit for a check-up, deworming and the start of vaccines (VCA, WSAVA). Until the vaccines are done, keep your puppy off ground where unvaccinated dogs have been (PDSA, AVMA); carrying them outside is fine (RSPCA). Your vet sets the dates.\n\nSave this for the day you bring a puppy home.\n\nFor whoever just brought a new puppy home.\n\nPawVeda note: Meds, vaccines, vet visits, weight, lab reports, insurance, allergies and conditions live in one record.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If your puppy seems unwell, a vet is the right call.\n\nSources: PDSA, Hypothermia in Pets and Your First Day (and Night) with a New Puppy; ASPCA, People Foods to Avoid Feeding Your Pets; VCA Animal Hospitals, Puppy-proofing 101, Puppy Recommendations and Why Bones Are Not Safe for Dogs; WSAVA, 2024 Vaccination Guidelines; AVMA, Canine Parvovirus; RSPCA, Caring for a Puppy.\n3D animation made in code. The Hindi voice is AI-generated. Music is original.\n\n#indiedogs #dogsofindia #puppycare #newpuppy #dogparents",
+  "alt": [],
+  "first_comment": "Aapke puppy ka pehla din ghar mein kaisa guzra?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "hook": "Indie puppy ghar laaye? Pehle din ki 6 galtiyan.",
+  "top5": false,
+  "thumb_offset_ms": 12300,
+  "duration_s": 64.51,
+  "lane": "health",
+  "topic": "puppy",
+  "collaborators": [],
+  "source_folder": "reels-v3/puppy-setup-3d",
+  "made": "2026-12-20",
+  "format_note": "v3 setup guide in real 3D (Blender in code): 6 galti -> sahi steps in one room, human hands set the puppy down at 0 s, Roman Hinglish captions, Hindi Kokoro voice, 64.5 s, vet-sourced",
+  "shape": "hindi-animated-v3-3d",
+  "series": "series-hindi-30",
+  "test": "3D render vs flat; setup-guide format (breaks F2: indoor room by format, waived for this test)",
+  "origin": "dhruv-request",
+  "maker": "thread",
+  "critique": "v3 3D: round 1 FAIL, rewrite, independent re-check PASS (kit/critique.md); kit score 83. Dhruv: 'Queue it', 21 Dec 13:32 IST.",
+  "asks_fixed": "2026-12-21: 'For whoever' dedication and open first comment per 24 'Asks and sends'"
  }
 ]
