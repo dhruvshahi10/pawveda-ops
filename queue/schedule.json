@@ -2926,9 +2926,9 @@
   "media": [
    "media/2026-12-22-hi-cat-mothballs/reel.mp4"
   ],
-  "caption": "ऊनी कपड़े निकालते समय बिल्ली का ध्यान रखिए।\nNaphthalene mothballs in stored woollens are a danger to cats, and cats are more sensitive to them than dogs (VCA).\n\nOlder naphthalene balls are more poisonous than the newer kind, and the newer kind is less toxic, not safe. Breathing the fumes for a long time can also harm pets and people (VCA).\n\nSigns include vomiting, pale or brown gums and tremors, and they can show up several days later. Don't give anything by mouth or make her vomit. Call your vet now.\n\nSend this to whoever opens the winter trunk in your home.\n\nThe Vet Brief is one dated page: what happened, meds, symptoms and environmental exposure in the same timeline, and a PDF.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, Mothball Poisoning in Cats; Merck Veterinary Manual, Toxicosis From Mothballs in Animals.\nAnimation made in code. The Hindi voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #wintercare",
+  "caption": "ऊनी कपड़े निकालते समय बिल्ली का ध्यान रखिए।\nNaphthalene mothballs in stored woollens are a danger to cats, and cats are more sensitive to them than dogs (VCA).\n\nOlder naphthalene balls are more poisonous than the newer kind, and the newer kind is less toxic, not safe. Breathing the fumes for a long time can also harm pets and people (VCA).\n\nSigns include vomiting, pale or brown gums and tremors, and they can show up several days later. Don't give anything by mouth or make her vomit. Call your vet now.\n\nFor whoever opens the winter trunk in your home.\n\nThe Vet Brief is one dated page: what happened, meds, symptoms and environmental exposure in the same timeline, and a PDF.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, Mothball Poisoning in Cats; Merck Veterinary Manual, Toxicosis From Mothballs in Animals.\nAnimation made in code. The Hindi voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #wintercare",
   "alt": [],
-  "first_comment": "आपकी बिल्ली ऊनी कपड़ों के बक्से या अलमारी के पास जाती है? एक शब्द: हाँ या ना",
+  "first_comment": "सर्दियों में आपकी बिल्ली घर में कहाँ छिपकर सोती है?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -2944,7 +2944,9 @@
   "series": "series-hindi-30",
   "test": "hindi-vs-english",
   "origin": "dhruv-request",
-  "maker": "thread"
+  "maker": "thread",
+  "first_comment_was": "आपकी बिल्ली ऊनी कपड़ों के बक्से या अलमारी के पास जाती है? एक शब्द: हाँ या ना",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-23-hi-cat-lilies",
@@ -2954,9 +2956,9 @@
   "media": [
    "media/2026-12-23-hi-cat-lilies/reel.mp4"
   ],
-  "caption": "नए साल के फूलों में असली लिली? बिल्ली वाले घर में नहीं।\nTrue lilies and daylilies are very dangerous for cats (FDA). The whole plant is toxic: leaves, flowers, pollen, even the water in the vase.\n\nA small amount can cause severe kidney injury (ASPCA). Early signs are low energy, drooling, vomiting and not eating, and kidney failure can follow within 24 to 72 hours (FDA).\n\nIf she has chewed a lily or licked the pollen, take her and the plant to a vet now (Cornell). Peace lilies and calla lilies belong to other families and don't cause kidney failure, but they still irritate the mouth.\n\nSend this to whoever is bringing flowers home for the new year.\n\nPawVeda note: An emergency verdict cannot be softened by the AI.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: FDA, Lovely Lilies and Curious Cats; ASPCA, Which Lilies Are Toxic to Pets?; Cornell Feline Health Center, Look Out for Lilies.\nAnimation made in code. The Hindi voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #newyear",
+  "caption": "नए साल के फूलों में असली लिली? बिल्ली वाले घर में नहीं।\nTrue lilies and daylilies are very dangerous for cats (FDA). The whole plant is toxic: leaves, flowers, pollen, even the water in the vase.\n\nA small amount can cause severe kidney injury (ASPCA). Early signs are low energy, drooling, vomiting and not eating, and kidney failure can follow within 24 to 72 hours (FDA).\n\nIf she has chewed a lily or licked the pollen, take her and the plant to a vet now (Cornell). Peace lilies and calla lilies belong to other families and don't cause kidney failure, but they still irritate the mouth.\n\nFor whoever is bringing flowers home for the new year.\n\nPawVeda note: An emergency verdict cannot be softened by the AI.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: FDA, Lovely Lilies and Curious Cats; ASPCA, Which Lilies Are Toxic to Pets?; Cornell Feline Health Center, Look Out for Lilies.\nAnimation made in code. The Hindi voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #newyear",
   "alt": [],
-  "first_comment": "आपकी बिल्ली घर के फूल-पौधे चबाती है? एक शब्द: हाँ या ना",
+  "first_comment": "आपके घर में कौन-से फूल या पौधे आपकी बिल्ली की पहुँच में हैं?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -2972,7 +2974,9 @@
   "series": "series-hindi-30",
   "test": "hindi-vs-english",
   "origin": "dhruv-request",
-  "maker": "thread"
+  "maker": "thread",
+  "first_comment_was": "आपकी बिल्ली घर के फूल-पौधे चबाती है? एक शब्द: हाँ या ना",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-24-hi-cat-panting",
@@ -3009,9 +3013,9 @@
   "media": [
    "media/2026-12-23-en-dog-plum-cake/reel.mp4"
   ],
-  "caption": "Plum cake raisins can shut down a dog's kidneys.\nPlum cake usually has raisins, and grapes and raisins can cause sudden kidney failure in dogs (Cornell).\n\nNo one can say how many raisins will harm a dog. Cornell's advice is to treat any amount as potentially toxic.\n\nVomiting or diarrhoea often shows within a day, then growing tiredness (VCA). Don't wait for signs. If your dog has eaten plum cake, call your vet now.\n\nSend this to whoever is baking or buying the cake this year.\n\nDescribe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: Cornell University College of Veterinary Medicine, Grape and raisin toxicity; VCA Animal Hospitals, Grape, Raisin, and Currant Poisoning in Dogs.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#dogsofindia #indiedogs #dogparents #petsafety #christmaswithdogs",
+  "caption": "Plum cake raisins can shut down a dog's kidneys.\nPlum cake usually has raisins, and grapes and raisins can cause sudden kidney failure in dogs (Cornell).\n\nNo one can say how many raisins will harm a dog. Cornell's advice is to treat any amount as potentially toxic.\n\nVomiting or diarrhoea often shows within a day, then growing tiredness (VCA). Don't wait for signs. If your dog has eaten plum cake, call your vet now.\n\nFor whoever is baking or buying the cake this year.\n\nDescribe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: Cornell University College of Veterinary Medicine, Grape and raisin toxicity; VCA Animal Hospitals, Grape, Raisin, and Currant Poisoning in Dogs.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#dogsofindia #indiedogs #dogparents #petsafety #christmaswithdogs",
   "alt": [],
-  "first_comment": "What does your dog grab first from the table? Tell us in one word.",
+  "first_comment": "What does your dog go for first on the party table?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3027,7 +3031,9 @@
   "series": "series-hindi-30",
   "test": "hindi-vs-english",
   "origin": "dhruv-request",
-  "maker": "thread"
+  "maker": "thread",
+  "first_comment_was": "What does your dog grab first from the table? Tell us in one word.",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-24-en-cat-crocin",
@@ -3036,9 +3042,9 @@
   "media": [
    "media/2026-12-24-en-cat-crocin/reel.mp4"
   ],
-  "caption": "The fever pill in your medicine box can kill a cat.\nCrocin and Dolo contain paracetamol, and paracetamol can be fatal to cats.\n\nA cat's liver lacks the enzymes it needs to break paracetamol down safely (FDA). One regular-strength tablet may damage a cat's red blood cells, so they carry less oxygen (Pet Poison Helpline).\n\nWatch for brown or bluish gums, swelling of the face and paws, and trouble breathing (Merck Veterinary Manual, VCA). If they have swallowed a tablet, don't make them vomit at home. Call your vet now.\n\nSend this to the person in your home who keeps the medicine box.\n\nPawVeda note: The blocked-medicine list is Indian by name: Crocin, Dolo, Combiflam, Saridon, Meftal, Disprin.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: FDA, Get the Facts about Pain Relievers for Pets; Pet Poison Helpline, Human Medications Poisonous to Pets; Merck Veterinary Manual, Poisoning from Human Over-the-Counter Drugs; VCA Animal Hospitals, Acetaminophen Poisoning in Cats.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #catcare",
+  "caption": "The fever pill in your medicine box can kill a cat.\nCrocin and Dolo contain paracetamol, and paracetamol can be fatal to cats.\n\nA cat's liver lacks the enzymes it needs to break paracetamol down safely (FDA). One regular-strength tablet may damage a cat's red blood cells, so they carry less oxygen (Pet Poison Helpline).\n\nWatch for brown or bluish gums, swelling of the face and paws, and trouble breathing (Merck Veterinary Manual, VCA). If they have swallowed a tablet, don't make them vomit at home. Call your vet now.\n\nFor whoever keeps the medicine box in your home.\n\nPawVeda note: The blocked-medicine list is Indian by name: Crocin, Dolo, Combiflam, Saridon, Meftal, Disprin.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: FDA, Get the Facts about Pain Relievers for Pets; Pet Poison Helpline, Human Medications Poisonous to Pets; Merck Veterinary Manual, Poisoning from Human Over-the-Counter Drugs; VCA Animal Hospitals, Acetaminophen Poisoning in Cats.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #catcare",
   "alt": [],
-  "first_comment": "Can your cat reach the medicine box at home? One word: yes or no",
+  "first_comment": "Where does the medicine box live in your home?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3054,7 +3060,9 @@
   "series": "series-hindi-30",
   "test": "hindi-vs-english",
   "origin": "dhruv-request",
-  "maker": "thread"
+  "maker": "thread",
+  "first_comment_was": "Can your cat reach the medicine box at home? One word: yes or no",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-25-en-dog-chocolate",
@@ -3063,9 +3071,9 @@
   "media": [
    "media/2026-12-25-en-dog-chocolate/reel.mp4"
   ],
-  "caption": "That Christmas chocolate is poison for your dog.\nChocolate contains theobromine and caffeine, two compounds that are toxic to dogs (FDA). Dogs can't process them the way we do (Cornell).\n\nThe darker the chocolate, the bigger the risk, and cocoa powder is highest of all (VCA, Cornell). A small dog may get severe signs from the same amount (FDA).\n\nSigns can start 2 to 12 hours later: vomiting, diarrhoea, restlessness, tremors (Cornell). Note which chocolate and how much, and call your vet now.\n\nSend this to whoever has the chocolate box this Christmas.\n\nPawVeda note: A rules engine on the phone runs alongside the cloud, and the more cautious answer always wins.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: FDA, Leave Chocolate Out of Rover's Celebrations; Cornell University College of Veterinary Medicine, Chocolate toxicity; VCA Animal Hospitals, Dark chocolate toxicity.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#dogsofindia #indiedogs #dogparents #petsafety #christmaswithdogs",
+  "caption": "That Christmas chocolate is poison for your dog.\nChocolate contains theobromine and caffeine, two compounds that are toxic to dogs (FDA). Dogs can't process them the way we do (Cornell).\n\nThe darker the chocolate, the bigger the risk, and cocoa powder is highest of all (VCA, Cornell). A small dog may get severe signs from the same amount (FDA).\n\nSigns can start 2 to 12 hours later: vomiting, diarrhoea, restlessness, tremors (Cornell). Note which chocolate and how much, and call your vet now.\n\nFor whoever has the chocolate box this Christmas.\n\nPawVeda note: A rules engine on the phone runs alongside the cloud, and the more cautious answer always wins.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: FDA, Leave Chocolate Out of Rover's Celebrations; Cornell University College of Veterinary Medicine, Chocolate toxicity; VCA Animal Hospitals, Dark chocolate toxicity.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#dogsofindia #indiedogs #dogparents #petsafety #christmaswithdogs",
   "alt": [],
-  "first_comment": "Has your dog ever stolen chocolate? One word: yes or no",
+  "first_comment": "What's the sneakiest thing your dog has ever stolen?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3081,7 +3089,9 @@
   "series": "series-hindi-30",
   "test": "hindi-vs-english",
   "origin": "dhruv-request",
-  "maker": "thread"
+  "maker": "thread",
+  "first_comment_was": "Has your dog ever stolen chocolate? One word: yes or no",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-26-en-cat-mothballs",
@@ -3090,9 +3100,9 @@
   "media": [
    "media/2026-12-26-en-cat-mothballs/reel.mp4"
   ],
-  "caption": "Those naphthalene balls in your winter clothes are toxic to cats.\nNaphthalene mothballs in stored woollens are a danger to cats, and cats are more sensitive to them than dogs (VCA).\n\nOlder naphthalene balls are more poisonous than the newer kind, but the newer kind is still not safe (VCA). Breathing the fumes for a long time can also harm pets and people (VCA).\n\nSigns include vomiting, pale or brown gums and tremors, and they can show up several days later. Don't give anything by mouth or make them vomit. Call your vet now.\n\nSend this to whoever opens the winter trunk in your home.\n\nTaking your cat to the vet? The Vet Brief is one dated page: what happened, meds, symptoms and environmental exposure in the same timeline, and a PDF.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, Mothball Poisoning in Cats; Merck Veterinary Manual, Toxicosis From Mothballs in Animals.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #wintercare",
+  "caption": "Those naphthalene balls in your winter clothes are toxic to cats.\nNaphthalene mothballs in stored woollens are a danger to cats, and cats are more sensitive to them than dogs (VCA).\n\nOlder naphthalene balls are more poisonous than the newer kind, but the newer kind is still not safe (VCA). Breathing the fumes for a long time can also harm pets and people (VCA).\n\nSigns include vomiting, pale or brown gums and tremors, and they can show up several days later. Don't give anything by mouth or make them vomit. Call your vet now.\n\nFor whoever opens the winter trunk in your home.\n\nTaking your cat to the vet? The Vet Brief is one dated page: what happened, meds, symptoms and environmental exposure in the same timeline, and a PDF.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, Mothball Poisoning in Cats; Merck Veterinary Manual, Toxicosis From Mothballs in Animals.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #wintercare",
   "alt": [],
-  "first_comment": "Does your cat sit near the winter trunk or wardrobe? One word: yes or no",
+  "first_comment": "Where does your cat sleep when it turns cold?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3108,7 +3118,9 @@
   "series": "series-hindi-30",
   "test": "hindi-vs-english",
   "origin": "dhruv-request",
-  "maker": "thread"
+  "maker": "thread",
+  "first_comment_was": "Does your cat sit near the winter trunk or wardrobe? One word: yes or no",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-27-en-cat-lilies",
@@ -3117,9 +3129,9 @@
   "media": [
    "media/2026-12-27-en-cat-lilies/reel.mp4"
   ],
-  "caption": "One flower in a New Year bouquet can kill a cat.\nTrue lilies and daylilies are very dangerous for cats (FDA). The whole plant is toxic: leaves, flowers, pollen, even the water in the vase.\n\nA small amount can cause severe kidney injury (ASPCA). Early signs are low energy, drooling, vomiting and not eating, and kidney failure can follow within 24 to 72 hours (FDA).\n\nIf they have chewed a lily or licked the pollen, take them and the plant to a vet now (Cornell). Peace lilies and calla lilies belong to other families and don't cause kidney failure.\n\nSend this to whoever is bringing flowers home for the New Year.\n\nPawVeda note: An emergency verdict cannot be softened by the AI.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: FDA, Lovely Lilies and Curious Cats; ASPCA, Which Lilies Are Toxic to Pets?; Cornell Feline Health Center, Look Out for Lilies.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #newyear",
+  "caption": "One flower in a New Year bouquet can kill a cat.\nTrue lilies and daylilies are very dangerous for cats (FDA). The whole plant is toxic: leaves, flowers, pollen, even the water in the vase.\n\nA small amount can cause severe kidney injury (ASPCA). Early signs are low energy, drooling, vomiting and not eating, and kidney failure can follow within 24 to 72 hours (FDA).\n\nIf they have chewed a lily or licked the pollen, take them and the plant to a vet now (Cornell). Peace lilies and calla lilies belong to other families and don't cause kidney failure.\n\nFor whoever is bringing flowers home for the New Year.\n\nPawVeda note: An emergency verdict cannot be softened by the AI.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: FDA, Lovely Lilies and Curious Cats; ASPCA, Which Lilies Are Toxic to Pets?; Cornell Feline Health Center, Look Out for Lilies.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #newyear",
   "alt": [],
-  "first_comment": "Does your cat chew the plants or flowers at home? One word: yes or no",
+  "first_comment": "Which plants or flowers in your home can your cat reach?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3135,7 +3147,9 @@
   "series": "series-hindi-30",
   "test": "hindi-vs-english",
   "origin": "dhruv-request",
-  "maker": "thread"
+  "maker": "thread",
+  "first_comment_was": "Does your cat chew the plants or flowers at home? One word: yes or no",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-19-hi-cat-tinsel",
@@ -3465,7 +3479,7 @@
    "media/2026-12-22-c-comic-quiz-party-table/09.jpg",
    "media/2026-12-22-c-comic-quiz-party-table/10.jpg"
   ],
-  "caption": "फ़ैमिली ग्रुप के चार जवाब। वेट्स का एक: चारों।\n\nPlum cake, chocolate, a cooked bone and raw dough. The family group had four different answers about which one is risky for a dog. Vets have one: all four.\n\nRaisins (kishmish) can damage a dog's kidneys (ASPCA). With chocolate, the darker it is, the greater the risk, and cocoa powder and baking chocolate are the worst (ASPCA). Cooked bones can splinter and puncture the food pipe, stomach or intestines (VCA). Raw yeast dough keeps rising in a dog's stomach, and the yeast makes alcohol (VCA).\n\nIf your dog ate any of these, note how much was eaten and call your vet (ASPCA). Don't make your dog vomit or give anything by mouth unless your vet says so (VCA).\n\nIn PawVeda's triage, the more cautious answer always wins: an emergency answer can't be softened by the AI.\n\nSend this to whoever is hosting the party.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: ASPCA, People Foods to Avoid Feeding Your Pets; VCA Animal Hospitals, How To Choose Safe Holiday Foods for Pets; VCA Animal Hospitals, Bread Dough Poisoning in Dogs.\nIllustrations drawn in code.\n\n#dogsofindia #indiedogs #dogparents #petsafety #christmaswithdogs",
+  "caption": "फ़ैमिली ग्रुप के चार जवाब। वेट्स का एक: चारों।\n\nPlum cake, chocolate, a cooked bone and raw dough. The family group had four different answers about which one is risky for a dog. Vets have one: all four.\n\nRaisins (kishmish) can damage a dog's kidneys (ASPCA). With chocolate, the darker it is, the greater the risk, and cocoa powder and baking chocolate are the worst (ASPCA). Cooked bones can splinter and puncture the food pipe, stomach or intestines (VCA). Raw yeast dough keeps rising in a dog's stomach, and the yeast makes alcohol (VCA).\n\nIf your dog ate any of these, note how much was eaten and call your vet (ASPCA). Don't make your dog vomit or give anything by mouth unless your vet says so (VCA).\n\nIn PawVeda's triage, the more cautious answer always wins: an emergency answer can't be softened by the AI.\n\nFor whoever is hosting the party.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: ASPCA, People Foods to Avoid Feeding Your Pets; VCA Animal Hospitals, How To Choose Safe Holiday Foods for Pets; VCA Animal Hospitals, Bread Dough Poisoning in Dogs.\nIllustrations drawn in code.\n\n#dogsofindia #indiedogs #dogparents #petsafety #christmaswithdogs",
   "alt": [
    "Four drawn items numbered 1 to 4: a slice of plum cake, a chocolate bar, a cooked bone, a bowl of risen dough. Text: इनमें से कुत्ते के लिए ख़तरनाक कौन सा? Which one is risky for your dog? Swipe.",
    "Four chat bubbles. Uncle: only chocolate. Sister: dogs eat bones anyway. Mum: a little cake is fine. Brother: raw bread dough? It's just dough. Text: फ़ैमिली ग्रुप में चार जवाब आए। The family group came back with four answers.",
@@ -3478,7 +3492,7 @@
    "Dark brown card. Text: ग्रुप में चार जवाब। PawVeda में ज़्यादा सावधान जवाब जीतता है। Four answers in the group. In PawVeda's triage, the more cautious answer always wins, and an emergency can't be argued down.",
    "Dark brown card. Text: जिसके घर पार्टी है, उसे भेजिए। Send this to whoever is hosting the party. Vet line in Hindi and English."
   ],
-  "first_comment": "स्वाइप करने से पहले आपका जवाब क्या था: 1, 2, 3 या 4?",
+  "first_comment": "पार्टी की मेज़ पर आपके कुत्ते की नज़र सबसे पहले किस चीज़ पर जाती है?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3488,7 +3502,9 @@
   "maker": "house",
   "format": "hindi-comic-quiz",
   "source_folder": "pawveda/posts/week1/2026-12-22-quiz-party-table",
-  "shape": "feed-carousel"
+  "shape": "feed-carousel",
+  "first_comment_was": "स्वाइप करने से पहले आपका जवाब क्या था: 1, 2, 3 या 4?",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-19-hi-cat-tinsel-v2",
@@ -3557,9 +3573,9 @@
   "media": [
    "media/2026-12-21-hi-cat-milk-v2/reel.mp4"
   ],
-  "caption": "दूध की कटोरी बिल्ली का पेट ख़राब कर सकती है।\nMilk is not generally recommended as a treat for cats: many cats are lactose-intolerant and can get stomach problems from dairy (Cornell). Pets don't have much lactase, the enzyme that breaks down milk sugar, so milk can cause diarrhoea or digestive upset (ASPCA).\n\nMilk isn't poison, but water is what your cat needs: clean and fresh, at all times (Cornell).\n\nSend this to the friend who still gives the cat a saucer of milk.\n\nPawVeda note: Describe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: Cornell Feline Health Center, Feeding Your Cat; ASPCA, People Foods to Avoid Feeding Your Pets.\nAnimation made in code. The Hindi voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #catcare #petfood",
+  "caption": "दूध की कटोरी बिल्ली का पेट ख़राब कर सकती है।\nMilk is not generally recommended as a treat for cats: many cats are lactose-intolerant and can get stomach problems from dairy (Cornell). Pets don't have much lactase, the enzyme that breaks down milk sugar, so milk can cause diarrhoea or digestive upset (ASPCA).\n\nMilk isn't poison, but water is what your cat needs: clean and fresh, at all times (Cornell).\n\nFor whoever buys the milk packet in your home.\n\nPawVeda note: Describe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: Cornell Feline Health Center, Feeding Your Cat; ASPCA, People Foods to Avoid Feeding Your Pets.\nAnimation made in code. The Hindi voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #catcare #petfood",
   "alt": [],
-  "first_comment": "आपकी बिल्ली दूध माँगती है: हाँ या ना?",
+  "first_comment": "दूध का पैकेट खुलते ही आपकी बिल्ली क्या करती है?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3578,7 +3594,9 @@
   "test": "v2 opener vs old style; hindi-vs-english",
   "origin": "dhruv-request",
   "maker": "thread",
-  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 88 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST."
+  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 88 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST.",
+  "first_comment_was": "आपकी बिल्ली दूध माँगती है: हाँ या ना?",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-22-hi-dog-raw-dough-v2",
@@ -3587,9 +3605,9 @@
   "media": [
    "media/2026-12-22-hi-dog-raw-dough-v2/reel.mp4"
   ],
-  "caption": "नान या पिज़्ज़ा का ख़मीरी आटा कुत्ते से दूर रखिए।\nRaw yeast dough keeps rising in a dog's stomach (VCA). The gas can painfully bloat the stomach, and the yeast makes alcohol, which can cause alcohol poisoning (VCA). The stomach can even twist, a life-threatening emergency (ASPCA).\n\nSigns: a bloated or tight belly, vomiting or retching, stumbling, weakness, trouble breathing. Don't make your dog vomit or give anything by mouth unless your vet says so, and call your vet right away (VCA).\n\nSend this to whoever is making pizza at home this New Year.\n\nPawVeda note: Describe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor. An emergency verdict cannot be softened by the AI.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, Bread Dough Poisoning in Dogs; ASPCA, People Foods to Avoid Feeding Your Pets.\nAnimation made in code. The Hindi voice is AI-generated. Music is original.\n\n#dogsofindia #indiedogs #dogparents #petsafety #newyearwithdogs",
+  "caption": "नान या पिज़्ज़ा का ख़मीरी आटा कुत्ते से दूर रखिए।\nRaw yeast dough keeps rising in a dog's stomach (VCA). The gas can painfully bloat the stomach, and the yeast makes alcohol, which can cause alcohol poisoning (VCA). The stomach can even twist, a life-threatening emergency (ASPCA).\n\nSigns: a bloated or tight belly, vomiting or retching, stumbling, weakness, trouble breathing. Don't make your dog vomit or give anything by mouth unless your vet says so, and call your vet right away (VCA).\n\nFor whoever is making pizza at home this New Year.\n\nPawVeda note: Describe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor. An emergency verdict cannot be softened by the AI.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, Bread Dough Poisoning in Dogs; ASPCA, People Foods to Avoid Feeding Your Pets.\nAnimation made in code. The Hindi voice is AI-generated. Music is original.\n\n#dogsofindia #indiedogs #dogparents #petsafety #newyearwithdogs",
   "alt": [],
-  "first_comment": "आपका कुत्ता रसोई में आटे तक पहुँच जाता है: हाँ या ना?",
+  "first_comment": "आपके घर में गूँधा हुआ आटा फूलने के लिए कहाँ रखा जाता है?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3608,7 +3626,9 @@
   "test": "v2 opener vs old style; hindi-vs-english",
   "origin": "dhruv-request",
   "maker": "thread",
-  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 88 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST."
+  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 88 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST.",
+  "first_comment_was": "आपका कुत्ता रसोई में आटे तक पहुँच जाता है: हाँ या ना?",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-24-en-cat-tinsel-v2",
@@ -3617,9 +3637,9 @@
   "media": [
    "media/2026-12-24-en-cat-tinsel-v2/reel.mp4"
   ],
-  "caption": "This shiny tinsel can be deadly for a cat.\nMost cats love ribbons, string and tinsel, especially shiny or moving ones (VCA). Swallowed, they can tangle in the intestines and even cut through the intestinal wall: a life-threatening emergency (VCA).\n\nSigns: vomiting, not eating, dehydration, low energy. If you see ribbon or tinsel coming out of your cat's back end, do not pull it; let your vet handle it. For play, use toys made for chase and pounce.\n\nSend this to whoever has a tree up at home.\n\nTaking your cat to the vet? The Vet Brief is one dated page: what happened, meds, symptoms and environmental exposure in the same timeline, and a PDF.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, Linear Foreign Body in Cats; VCA Animal Hospitals, Holiday Safety Tips.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #christmaswithcats",
+  "caption": "This shiny tinsel can be deadly for a cat.\nMost cats love ribbons, string and tinsel, especially shiny or moving ones (VCA). Swallowed, they can tangle in the intestines and even cut through the intestinal wall: a life-threatening emergency (VCA).\n\nSigns: vomiting, not eating, dehydration, low energy. If you see ribbon or tinsel coming out of your cat's back end, do not pull it; let your vet handle it. For play, use toys made for chase and pounce.\n\nFor whoever put the tree up in your home.\n\nTaking your cat to the vet? The Vet Brief is one dated page: what happened, meds, symptoms and environmental exposure in the same timeline, and a PDF.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, Linear Foreign Body in Cats; VCA Animal Hospitals, Holiday Safety Tips.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #petsafety #christmaswithcats",
   "alt": [],
-  "first_comment": "Does your cat play with the Christmas tree: yes or no?",
+  "first_comment": "What's the one thing on your tree your cat won't leave alone?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3638,7 +3658,9 @@
   "test": "v2 opener vs old style; hindi-vs-english",
   "origin": "dhruv-request",
   "maker": "thread",
-  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 90 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST."
+  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 90 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST.",
+  "first_comment_was": "Does your cat play with the Christmas tree: yes or no?",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-25-en-dog-poinsettia-v2",
@@ -3647,9 +3669,9 @@
   "media": [
    "media/2026-12-25-en-dog-poinsettia-v2/reel.mp4"
   ],
-  "caption": "That red Christmas plant is less toxic than you've heard.\nPoinsettia is only mildly toxic to dogs, and the poisoning is greatly exaggerated (Pet Poison Helpline). It isn't harmless, though: the milky white sap contains chemicals that irritate.\n\nChewing it can cause vomiting, drooling or, rarely, diarrhoea. Sap on the skin can cause redness, swelling and itching. Signs usually settle on their own. If vomiting is severe or keeps going, call your vet.\n\nSend this to the friend who panicked about their Christmas plant.\n\nPawVeda note: Describe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: Pet Poison Helpline, Are Poinsettias Poisonous to Cats and Dogs.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#dogsofindia #indiedogs #dogparents #petsafety #christmaswithdogs",
+  "caption": "That red Christmas plant is less toxic than you've heard.\nPoinsettia is only mildly toxic to dogs, and the poisoning is greatly exaggerated (Pet Poison Helpline). It isn't harmless, though: the milky white sap contains chemicals that irritate.\n\nChewing it can cause vomiting, drooling or, rarely, diarrhoea. Sap on the skin can cause redness, swelling and itching. Signs usually settle on their own. If vomiting is severe or keeps going, call your vet.\n\nFor whoever brought a poinsettia home this Christmas.\n\nPawVeda note: Describe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: Pet Poison Helpline, Are Poinsettias Poisonous to Cats and Dogs.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#dogsofindia #indiedogs #dogparents #petsafety #christmaswithdogs",
   "alt": [],
-  "first_comment": "Does your dog chew plants: yes or no?",
+  "first_comment": "Which plant in your home does your dog always go for?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3668,7 +3690,9 @@
   "test": "v2 opener vs old style; hindi-vs-english",
   "origin": "dhruv-request",
   "maker": "thread",
-  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 88 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST."
+  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 88 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST.",
+  "first_comment_was": "Does your dog chew plants: yes or no?",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-30-en-dog-cooked-bones-v2",
@@ -3677,9 +3701,9 @@
   "media": [
    "media/2026-12-30-en-dog-cooked-bones-v2/reel.mp4"
   ],
-  "caption": "A cooked bone can puncture your dog's gut.\nCooked bones are more likely to shatter or splinter, and the shards can puncture the food pipe, stomach or intestines (VCA). Bones can also block the gut, and many blockages can be deadly without surgery (VCA).\n\nSigns can include drooling, choking, vomiting or straining to poop (FDA, VCA). Give a chew toy instead of a bone, and when in doubt, call your vet.\n\nSend this to whoever clears the plates after the party.\n\nPawVeda note: Describe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, How To Choose Safe Holiday Foods for Pets; VCA Animal Hospitals, Are Bones Your Dog's Most Dangerous Treat?; FDA, Keep Your Dogs and Cats Safe From Holiday Hazards.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#dogsofindia #indiedogs #dogparents #petsafety #newyearwithdogs",
+  "caption": "A cooked bone can puncture your dog's gut.\nCooked bones are more likely to shatter or splinter, and the shards can puncture the food pipe, stomach or intestines (VCA). Bones can also block the gut, and many blockages can be deadly without surgery (VCA).\n\nSigns can include drooling, choking, vomiting or straining to poop (FDA, VCA). Give a chew toy instead of a bone, and when in doubt, call your vet.\n\nFor whoever clears the plates after the party.\n\nPawVeda note: Describe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, How To Choose Safe Holiday Foods for Pets; VCA Animal Hospitals, Are Bones Your Dog's Most Dangerous Treat?; FDA, Keep Your Dogs and Cats Safe From Holiday Hazards.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#dogsofindia #indiedogs #dogparents #petsafety #newyearwithdogs",
   "alt": [],
-  "first_comment": "Does your dog hunt for leftover bones after a party: yes or no?",
+  "first_comment": "What does your dog do while the plates are being cleared?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3698,7 +3722,9 @@
   "test": "v2 opener vs old style; hindi-vs-english",
   "origin": "dhruv-request",
   "maker": "thread",
-  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 88 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST."
+  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 88 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST.",
+  "first_comment_was": "Does your dog hunt for leftover bones after a party: yes or no?",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-31-en-dog-raw-dough-v2",
@@ -3707,9 +3733,9 @@
   "media": [
    "media/2026-12-31-en-dog-raw-dough-v2/reel.mp4"
   ],
-  "caption": "Raw pizza dough keeps rising inside a dog's stomach.\nThe gas can painfully bloat the stomach, and the yeast makes alcohol, which can cause alcohol poisoning (VCA). The stomach can even twist, a life-threatening emergency (ASPCA).\n\nSigns: a bloated or tight belly, vomiting or retching, stumbling, weakness, trouble breathing. Don't make your dog vomit or give anything by mouth unless your vet says so, and call your vet right away (VCA).\n\nSend this to whoever is making pizza at home this New Year.\n\nPawVeda note: Describe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor. An emergency verdict cannot be softened by the AI.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, Bread Dough Poisoning in Dogs; ASPCA, People Foods to Avoid Feeding Your Pets.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#dogsofindia #indiedogs #dogparents #petsafety #newyearwithdogs",
+  "caption": "Raw pizza dough keeps rising inside a dog's stomach.\nThe gas can painfully bloat the stomach, and the yeast makes alcohol, which can cause alcohol poisoning (VCA). The stomach can even twist, a life-threatening emergency (ASPCA).\n\nSigns: a bloated or tight belly, vomiting or retching, stumbling, weakness, trouble breathing. Don't make your dog vomit or give anything by mouth unless your vet says so, and call your vet right away (VCA).\n\nFor whoever is making pizza at home this New Year.\n\nPawVeda note: Describe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor. An emergency verdict cannot be softened by the AI.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your dog right now, a vet is the right call.\n\nSources: VCA Animal Hospitals, Bread Dough Poisoning in Dogs; ASPCA, People Foods to Avoid Feeding Your Pets.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#dogsofindia #indiedogs #dogparents #petsafety #newyearwithdogs",
   "alt": [],
-  "first_comment": "Can your dog reach the dough in your kitchen: yes or no?",
+  "first_comment": "Where does the dough sit while it rises in your kitchen?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3728,7 +3754,9 @@
   "test": "v2 opener vs old style; hindi-vs-english",
   "origin": "dhruv-request",
   "maker": "thread",
-  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 91 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST."
+  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 91 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST.",
+  "first_comment_was": "Can your dog reach the dough in your kitchen: yes or no?",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2027-01-01-en-cat-milk-v2",
@@ -3737,9 +3765,9 @@
   "media": [
    "media/2027-01-01-en-cat-milk-v2/reel.mp4"
   ],
-  "caption": "That saucer of milk can upset your cat's stomach.\nMilk is not generally recommended as a treat for cats: many cats are lactose-intolerant and can get stomach problems from dairy (Cornell). Pets don't have much lactase, the enzyme that breaks down milk sugar, so milk can cause diarrhoea or digestive upset (ASPCA).\n\nMilk isn't poison, but water is what your cat needs: clean and fresh, at all times (Cornell).\n\nSend this to the friend who still gives the cat a saucer of milk.\n\nPawVeda note: Describe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: Cornell Feline Health Center, Feeding Your Cat; ASPCA, People Foods to Avoid Feeding Your Pets.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #catcare #petfood",
+  "caption": "That saucer of milk can upset your cat's stomach.\nMilk is not generally recommended as a treat for cats: many cats are lactose-intolerant and can get stomach problems from dairy (Cornell). Pets don't have much lactase, the enzyme that breaks down milk sugar, so milk can cause diarrhoea or digestive upset (ASPCA).\n\nMilk isn't poison, but water is what your cat needs: clean and fresh, at all times (Cornell).\n\nFor whoever buys the milk packet in your home.\n\nPawVeda note: Describe the symptom and PawVeda sorts it into one of three bands: Emergency, Visit soon or Monitor.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If this is happening to your cat right now, a vet is the right call.\n\nSources: Cornell Feline Health Center, Feeding Your Cat; ASPCA, People Foods to Avoid Feeding Your Pets.\nAnimation made in code. The voice is AI-generated. Music is original.\n\n#catsofindia #indiancats #catparents #catcare #petfood",
   "alt": [],
-  "first_comment": "Does your cat beg for milk: yes or no?",
+  "first_comment": "What does your cat do the moment the milk packet opens?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3758,7 +3786,9 @@
   "test": "v2 opener vs old style; hindi-vs-english",
   "origin": "dhruv-request",
   "maker": "thread",
-  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 85 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST."
+  "critique": "v2 rework: independent review PASS (kit/critique.md); kit score 85 READY. Dhruv: 'Queue all 8', 19 Dec 15:31 IST.",
+  "first_comment_was": "Does your cat beg for milk: yes or no?",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  },
  {
   "id": "2026-12-25-c-spot-winter-cat",
@@ -3770,14 +3800,14 @@
    "media/2026-12-25-c-spot-winter-cat/03.jpg",
    "media/2026-12-25-c-spot-winter-cat/04.jpg"
   ],
-  "caption": "सर्दी में बिल्ली के कमरे में 4 ख़तरे छिपे हैं। आपने कितने पकड़े?\n\nFour things in a winter room that are risky for a cat, and three that are fine:\n1. True lilies and daylilies: the entire plant is toxic, even the water in the vase (FDA), and small amounts can cause severe injury to the kidneys (ASPCA). Peace lilies and calla lilies aren't in these families and don't cause kidney failure in cats (FDA).\n2. Tinsel: when swallowed, it can tangle in the intestines and can even cut through the intestinal wall (VCA).\n3. Mothballs: cats are more sensitive to them than dogs, and long-term exposure to the fumes can harm pets too (VCA).\n4. Crocin: paracetamol should never be given to a cat under any circumstances (VCA).\nThe clock, the water bowl and the cat bed are fine.\n\nकुछ खाया, चाटा या चबाया? तुरंत वेट को फ़ोन करें। घर पर उल्टी न कराएँ।\nIf your cat ate, licked or chewed any of these, call your vet straight away (FDA, VCA). Don't make her vomit at home unless your vet tells you to (VCA).\n\nPawVeda, Crocin, Dolo और Combiflam को नाम से रोकता है।\nPawVeda blocks Crocin, Dolo and Combiflam by name.\n\nSend this to a home with a cat.\n\nPawVeda आपको तय करने में मदद करता है कि वेट के पास कब जाना है। वो वेट की जगह नहीं लेता।\nPawVeda helps you decide when to see a vet. It doesn't replace one.\n\nSources: FDA, Lovely Lilies and Curious Cats: A Dangerous Combination; ASPCA, Which Lilies Are Toxic to Pets?; VCA Animal Hospitals, Holiday Safety Tips for Cat Owners; VCA Animal Hospitals, Mothball Poisoning in Cats; VCA Animal Hospitals, Acetaminophen Toxicity in Cats.\nIllustrations drawn in code.\n\n#catsofindia #catparents #indiancats #petsafety #catcare",
+  "caption": "सर्दी में बिल्ली के कमरे में 4 ख़तरे छिपे हैं। आपने कितने पकड़े?\n\nFour things in a winter room that are risky for a cat, and three that are fine:\n1. True lilies and daylilies: the entire plant is toxic, even the water in the vase (FDA), and small amounts can cause severe injury to the kidneys (ASPCA). Peace lilies and calla lilies aren't in these families and don't cause kidney failure in cats (FDA).\n2. Tinsel: when swallowed, it can tangle in the intestines and can even cut through the intestinal wall (VCA).\n3. Mothballs: cats are more sensitive to them than dogs, and long-term exposure to the fumes can harm pets too (VCA).\n4. Crocin: paracetamol should never be given to a cat under any circumstances (VCA).\nThe clock, the water bowl and the cat bed are fine.\n\nकुछ खाया, चाटा या चबाया? तुरंत वेट को फ़ोन करें। घर पर उल्टी न कराएँ।\nIf your cat ate, licked or chewed any of these, call your vet straight away (FDA, VCA). Don't make her vomit at home unless your vet tells you to (VCA).\n\nPawVeda, Crocin, Dolo और Combiflam को नाम से रोकता है।\nPawVeda blocks Crocin, Dolo and Combiflam by name.\n\nFor whoever does the winter cleaning in your home.\n\nPawVeda आपको तय करने में मदद करता है कि वेट के पास कब जाना है। वो वेट की जगह नहीं लेता।\nPawVeda helps you decide when to see a vet. It doesn't replace one.\n\nSources: FDA, Lovely Lilies and Curious Cats: A Dangerous Combination; ASPCA, Which Lilies Are Toxic to Pets?; VCA Animal Hospitals, Holiday Safety Tips for Cat Owners; VCA Animal Hospitals, Mothball Poisoning in Cats; VCA Animal Hospitals, Acetaminophen Toxicity in Cats.\nIllustrations drawn in code.\n\n#catsofindia #catparents #indiancats #petsafety #catcare",
   "alt": [
    "A drawn room: a vase of lilies on a side table, a wall clock, a strip of tablets on a low table, a strand of shiny tinsel draped along the wall, an open box of mothballs on the floor, a cat bed, a water bowl and a black cat. Text: सर्दी में बिल्ली के कमरे में 4 ख़तरे ढूँढिए। सब कुछ ख़तरा नहीं है। Find the 4 dangers for your cat in this winter room. Not everything here is one.",
    "The same room with four numbered circles: 1 the lilies, 2 the tinsel, 3 the mothballs, 4 the tablet strip (Crocin). Text: जवाब: ये रहे चारों। घड़ी, कटोरा और बिस्तर ठीक हैं। Here are all four. The clock, the water bowl and the cat bed are fine.",
    "A numbered list. 1 True lilies and daylilies: every part, even the vase water, can cause severe kidney injury. 2 Tinsel: if swallowed, it can tangle in the intestines and even cut through the wall. 3 Mothballs: more harmful to cats than to dogs, and long exposure to the fumes can harm too. 4 Crocin: paracetamol should never be given to a cat. Sources: FDA, ASPCA, VCA.",
    "Dark brown card. Text: जिस घर में बिल्ली है, उसे भेजिए। Send this to a home with a cat. Ate, licked or chewed any of these? Call your vet now. Don't make her vomit at home. PawVeda blocks Crocin, Dolo and Combiflam by name. Vet line in Hindi and English."
   ],
-  "first_comment": "आपने कितने पकड़े, और कौन सा छूट गया?",
+  "first_comment": "सर्दियों में आपकी बिल्ली की सबसे पसंदीदा आदत क्या है?",
   "trial": false,
   "status": "scheduled",
   "hold_reason": null,
@@ -3787,6 +3817,8 @@
   "maker": "house",
   "format": "hindi-comic-spot-the-danger",
   "source_folder": "pawveda/posts/batch2/2026-12-25-spot-winter-cat",
-  "shape": "feed-carousel"
+  "shape": "feed-carousel",
+  "first_comment_was": "आपने कितने पकड़े, और कौन सा छूट गया?",
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
  }
 ]
