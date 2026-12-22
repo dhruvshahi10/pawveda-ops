@@ -3,8 +3,8 @@
  "pairs_complete": 0,
  "median_at_48h": {
   "hi": {
-   "views": 116.5,
-   "reach": 106.5,
+   "views": 114.0,
+   "reach": 105.5,
    "ig_reels_avg_watch_time": 4.7,
    "reels_skip_rate": 63.2,
    "likes": 0.5,
@@ -141,7 +141,7 @@
     "id": "2026-12-21-hi-dog-chocolate",
     "published_at": "2026-12-20T13:30:49.266759+00:00",
     "permalink": "https://www.instagram.com/reel/DhLA-tKCHDk/",
-    "hours_at_48h_read": 35,
+    "hours_at_48h_read": 58,
     "at_48h": {
      "views": 115,
      "reach": 108,
@@ -169,7 +169,7 @@
     "id": "2026-12-20-hi-dog-poinsettia-v2",
     "published_at": "2026-12-20T16:31:00.829104+00:00",
     "permalink": "https://www.instagram.com/reel/DhLVoAlBPMA/",
-    "hours_at_48h_read": 32,
+    "hours_at_48h_read": 55,
     "at_48h": {
      "views": 113,
      "reach": 105,
@@ -197,22 +197,22 @@
     "id": "2026-12-22-hi-cat-mothballs",
     "published_at": "2026-12-21T13:30:38.972704+00:00",
     "permalink": "https://www.instagram.com/reel/DhNlwJrBCiV/",
-    "hours_at_48h_read": 11,
+    "hours_at_48h_read": 34,
     "at_48h": {
-     "views": 118,
-     "reach": 105,
+     "views": 119,
+     "reach": 106,
      "ig_reels_avg_watch_time": 4.2,
-     "reels_skip_rate": 55.1,
+     "reels_skip_rate": 55.6,
      "likes": 2,
      "comments": 1,
      "shares": 0,
      "saved": 0
     },
     "newest": {
-     "views": 118,
-     "reach": 105,
+     "views": 119,
+     "reach": 106,
      "ig_reels_avg_watch_time": 4.2,
-     "reels_skip_rate": 55.1,
+     "reels_skip_rate": 55.6,
      "likes": 2,
      "comments": 1,
      "shares": 0,
@@ -225,23 +225,79 @@
     "id": "2026-12-21-hi-cat-milk-v2",
     "published_at": "2026-12-21T16:30:41.772095+00:00",
     "permalink": "https://www.instagram.com/reel/DhN6W2vOpvR/",
-    "hours_at_48h_read": 8,
+    "hours_at_48h_read": 31,
     "at_48h": {
-     "views": 232,
-     "reach": 205,
-     "ig_reels_avg_watch_time": 6.5,
-     "reels_skip_rate": 48.6,
+     "views": 289,
+     "reach": 259,
+     "ig_reels_avg_watch_time": 6.4,
+     "reels_skip_rate": 48.1,
      "likes": 2,
      "comments": 1,
      "shares": 0,
      "saved": 0
     },
     "newest": {
-     "views": 232,
-     "reach": 205,
-     "ig_reels_avg_watch_time": 6.5,
-     "reels_skip_rate": 48.6,
+     "views": 289,
+     "reach": 259,
+     "ig_reels_avg_watch_time": 6.4,
+     "reels_skip_rate": 48.1,
      "likes": 2,
+     "comments": 1,
+     "shares": 0,
+     "saved": 0
+    }
+   }
+  },
+  "cat-lilies": {
+   "hi": {
+    "id": "2026-12-23-hi-cat-lilies",
+    "published_at": "2026-12-22T13:34:10.994626+00:00",
+    "permalink": "https://www.instagram.com/reel/DhQK9IihbEO/",
+    "hours_at_48h_read": 10,
+    "at_48h": {
+     "views": 61,
+     "reach": 54,
+     "ig_reels_avg_watch_time": 6.0,
+     "reels_skip_rate": 66.7,
+     "likes": 3,
+     "comments": 1,
+     "shares": 1,
+     "saved": 0
+    },
+    "newest": {
+     "views": 61,
+     "reach": 54,
+     "ig_reels_avg_watch_time": 6.0,
+     "reels_skip_rate": 66.7,
+     "likes": 3,
+     "comments": 1,
+     "shares": 1,
+     "saved": 0
+    }
+   }
+  },
+  "dog-raw-dough-v2": {
+   "hi": {
+    "id": "2026-12-22-hi-dog-raw-dough-v2",
+    "published_at": "2026-12-22T16:30:59.838319+00:00",
+    "permalink": "https://www.instagram.com/reel/DhQfSVSpN6o/",
+    "hours_at_48h_read": 7,
+    "at_48h": {
+     "views": 109,
+     "reach": 103,
+     "ig_reels_avg_watch_time": 4.5,
+     "reels_skip_rate": 54.5,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0,
+     "saved": 0
+    },
+    "newest": {
+     "views": 109,
+     "reach": 103,
+     "ig_reels_avg_watch_time": 4.5,
+     "reels_skip_rate": 54.5,
+     "likes": 0,
      "comments": 1,
      "shares": 0,
      "saved": 0
