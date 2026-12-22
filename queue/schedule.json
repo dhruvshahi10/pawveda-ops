@@ -3494,7 +3494,7 @@
   ],
   "first_comment": "पार्टी की मेज़ पर आपके कुत्ते की नज़र सबसे पहले किस चीज़ पर जाती है?",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "PASS after one rewrite (independent critic, 19 Dec 2026); Dhruv approved 'Queue both' 19 Dec 14:29 IST",
   "hook": "इनमें से कुत्ते के लिए ख़तरनाक कौन सा?",
