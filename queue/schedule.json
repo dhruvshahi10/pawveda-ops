@@ -3832,7 +3832,7 @@
   "alt": [],
   "first_comment": "Aapke puppy ka pehla din ghar mein kaisa guzra?",
   "trial": false,
-  "status": "scheduled",
+  "status": "failed",
   "hold_reason": null,
   "hook": "Indie puppy ghar laaye? Pehle din ki 6 galtiyan.",
   "top5": false,
