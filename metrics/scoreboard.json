@@ -1,46 +1,46 @@
 {
- "built_at": "2026-12-23T23:29:39.157211+00:00",
- "today_ist": "2026-12-24",
+ "built_at": "2026-12-24T23:14:42.717816+00:00",
+ "today_ist": "2026-12-25",
  "followers": 10,
  "totals": {
-  "views": 23517,
-  "reach": 19062,
-  "likes": 509,
-  "comments": 89,
-  "shares": 5,
-  "saved": 21,
+  "views": 24996,
+  "reach": 20365,
+  "likes": 530,
+  "comments": 92,
+  "shares": 11,
+  "saved": 25,
   "comments_by_people": 5
  },
  "bar": {
   "views": {
-   "have": 23517,
+   "have": 24996,
    "need": 1000000,
-   "pct": 2.35,
-   "per_day_needed": 122060
+   "pct": 2.5,
+   "per_day_needed": 139286
   },
   "comments_by_people": {
    "have": 5,
    "need": 10000,
    "pct": 0.05,
-   "per_day_needed": 1249
+   "per_day_needed": 1428
   },
   "likes": {
-   "have": 509,
+   "have": 530,
    "need": 100000,
-   "pct": 0.51,
-   "per_day_needed": 12436
+   "pct": 0.53,
+   "per_day_needed": 14210
   },
   "shares": {
-   "have": 5,
+   "have": 11,
    "need": 100000,
    "pct": 0.01,
-   "per_day_needed": 12499
+   "per_day_needed": 14284
   }
  },
- "days_left": 8,
- "views_per_day_7d": 211,
- "views_per_day_14d": 108,
- "projected_views_31_dec": 25205,
+ "days_left": 7,
+ "views_per_day_7d": 413,
+ "views_per_day_14d": 213,
+ "projected_views_31_dec": 27887,
  "best_reel_views": 1585,
  "best_reach": 1182,
  "checkpoints": [
@@ -66,28 +66,31 @@
   }
  ],
  "queue": {
-  "reel_days_unbroken": 3,
-  "any_post_days_unbroken": 3,
+  "reel_days_unbroken": 7,
+  "any_post_days_unbroken": 7,
   "last_reel_queued": "2027-01-01",
   "per_day": {
-   "2026-12-24": {
-    "reel": 2
-   },
    "2026-12-25": {
     "reel": 2,
     "carousel": 1
    },
    "2026-12-26": {
-    "reel": 1
+    "reel": 3
    },
    "2026-12-27": {
-    "reel": 1
+    "reel": 3
+   },
+   "2026-12-28": {
+    "reel": 2
+   },
+   "2026-12-29": {
+    "reel": 2
    },
    "2026-12-30": {
-    "reel": 1
+    "reel": 2
    },
    "2026-12-31": {
-    "reel": 1
+    "reel": 2
    },
    "2027-01-01": {
     "reel": 1
@@ -136,12 +139,12 @@
    "sends_per_1000_reach": 0.0
   },
   "reel/health": {
-   "posts": 4,
-   "measured": 4,
+   "posts": 6,
+   "measured": 6,
    "median_reach": 142.0,
-   "max_reach": 259,
-   "shares": 0,
-   "sends_per_1000_reach": 0.0
+   "max_reach": 1095,
+   "shares": 6,
+   "sends_per_1000_reach": 3.26
   },
   "reel/house": {
    "posts": 46,
@@ -168,12 +171,12 @@
    "sends_per_1000_reach": 0.0
   },
   "reel/thread": {
-   "posts": 8,
-   "measured": 8,
-   "median_reach": 102.0,
+   "posts": 9,
+   "measured": 9,
+   "median_reach": 101,
    "max_reach": 118,
    "shares": 2,
-   "sends_per_1000_reach": 2.79
+   "sends_per_1000_reach": 2.42
   },
   "story_video/house": {
    "posts": 1,
@@ -253,35 +256,47 @@
    "max_reach": 259,
    "reach_900_plus": 0
   },
+  "english-animated": {
+   "posts": 2,
+   "median_reach": 66.5,
+   "max_reach": 97,
+   "reach_900_plus": 0
+  },
   "viral-reel": {
    "posts": 1,
    "median_reach": 83,
    "max_reach": 83,
    "reach_900_plus": 0
   },
-  "english-animated": {
+  "hindi-animated-v3-3d": {
    "posts": 1,
-   "median_reach": 25,
-   "max_reach": 25,
+   "median_reach": 1095,
+   "max_reach": 1095,
+   "reach_900_plus": 1
+  },
+  "english-animated-v2": {
+   "posts": 1,
+   "median_reach": 99,
+   "max_reach": 99,
    "reach_900_plus": 0
   }
  },
  "fun_lane_retire_flags": [],
  "measurement": {
-  "posts_on_account": 115,
-  "posts_with_numbers": 107,
+  "posts_on_account": 118,
+  "posts_with_numbers": 110,
   "missing_snapshot_days": [
    "2026-12-03"
   ],
-  "reels_14d_logged": 9,
-  "reels_14d_with_prediction": 6,
+  "reels_14d_logged": 11,
+  "reels_14d_with_prediction": 7,
   "stories_logged": 25,
   "stories_with_any_number": 0,
   "stories_read_from_api": 5,
   "story_replies": 0,
   "story_follows": 0,
-  "publisher_first_comments_counted_out": 84,
-  "reels_with_skip_rate": 82,
+  "publisher_first_comments_counted_out": 87,
+  "reels_with_skip_rate": 85,
   "follows_per_1000_views_14d": 0.0,
   "learning": {
    "predictions": {
@@ -292,6 +307,11 @@
     "share_happened": 0
    },
    "tests": {
+    "3D render vs flat; setup-guide format (breaks F2: indoor room by format, waived for this test)": {
+     "n": 1,
+     "median_reach": 1095,
+     "max": 1095
+    },
     "breaks F1": {
      "n": 1,
      "median_reach": 1111,
@@ -308,8 +328,8 @@
      "max": 139
     },
     "hindi-vs-english": {
-     "n": 6,
-     "median_reach": 104.5,
+     "n": 7,
+     "median_reach": 103,
      "max": 118
     },
     "lofi": {
@@ -328,8 +348,8 @@
      "max": 83
     },
     "v2 opener vs old style; hindi-vs-english": {
-     "n": 3,
-     "median_reach": 105,
+     "n": 4,
+     "median_reach": 105.0,
      "max": 259
     },
     "v2-opener vs old style": {
@@ -339,24 +359,6 @@
     }
    },
    "recent_auto_verdicts": [
-    {
-     "id": "2026-12-05-his-scooter-indoor",
-     "shape": "lane-dog-story",
-     "reach": 1038,
-     "auto_verdict": "breakout (900+)"
-    },
-    {
-     "id": "2026-12-06-ours-calls-her",
-     "shape": "lane-dog-story",
-     "reach": 127,
-     "auto_verdict": "first pool only (<200)"
-    },
-    {
-     "id": "2026-12-17-angithi-closed-room",
-     "shape": "viral-reel",
-     "reach": 83,
-     "auto_verdict": "first pool only (<200)"
-    },
     {
      "id": "2026-12-19-hi-cat-tinsel-v2",
      "shape": "hindi-animated-v2",
@@ -408,7 +410,7 @@
     {
      "id": "2026-12-23-en-dog-plum-cake",
      "shape": "english-animated",
-     "reach": 25,
+     "reach": 36,
      "auto_verdict": "first pool only (<200)"
     },
     {
@@ -418,13 +420,31 @@
      "auto_verdict": "first pool only (<200)"
     },
     {
+     "id": "2026-12-24-en-cat-crocin",
+     "shape": "english-animated",
+     "reach": 97,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-24-en-cat-tinsel-v2",
+     "shape": "english-animated-v2",
+     "reach": 99,
+     "auto_verdict": "first pool only (<200)"
+    },
+    {
      "id": "2026-12-24-hi-cat-panting",
      "shape": "hindi-animated",
      "reach": 73,
      "auto_verdict": "first pool only (<200)"
+    },
+    {
+     "id": "2026-12-24-hi-dog-puppy-setup-3d-v2",
+     "shape": "hindi-animated-v3-3d",
+     "reach": 1095,
+     "auto_verdict": "breakout (900+)"
     }
    ],
-   "base_rates": "lane-dog story 8 of 23 past 900 overall, 2 of 10 in the last 10; every other reel shape 0 past 900"
+   "base_rates": "lane-dog story 8 of 23 past 900 overall, 2 of 10 in the last 10; every other reel shape 1 past 900"
   },
   "profile": {
    "name": "PawVeda • Dog & Cat Health",

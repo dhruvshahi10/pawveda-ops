@@ -1,22 +1,22 @@
 {
  "note": "readings nearest 48 h after publishing; newest reading kept too",
- "pairs_complete": 1,
+ "pairs_complete": 3,
  "median_at_48h": {
   "hi": {
-   "views": 114.0,
-   "reach": 105.5,
-   "ig_reels_avg_watch_time": 4.7,
-   "reels_skip_rate": 60.8,
-   "likes": 0.5,
-   "comments": 1.0,
-   "shares": 0.0,
-   "saved": 0.0
+   "views": 115,
+   "reach": 106,
+   "ig_reels_avg_watch_time": 4.8,
+   "reels_skip_rate": 60.4,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0
   },
   "en": {
-   "views": 26,
-   "reach": 25,
-   "ig_reels_avg_watch_time": 5.4,
-   "reels_skip_rate": 60,
+   "views": 103,
+   "reach": 97,
+   "ig_reels_avg_watch_time": 4.7,
+   "reels_skip_rate": 65.3,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -83,22 +83,22 @@
     "id": "2026-12-23-en-dog-plum-cake",
     "published_at": "2026-12-23T13:30:35.277288+00:00",
     "permalink": "https://www.instagram.com/reel/DhSvcVFOuYM/",
-    "hours_at_48h_read": 10,
+    "hours_at_48h_read": 34,
     "at_48h": {
-     "views": 26,
-     "reach": 25,
-     "ig_reels_avg_watch_time": 5.4,
-     "reels_skip_rate": 60,
+     "views": 37,
+     "reach": 36,
+     "ig_reels_avg_watch_time": 4.5,
+     "reels_skip_rate": 66.7,
      "likes": 0,
      "comments": 1,
      "shares": 0,
      "saved": 0
     },
     "newest": {
-     "views": 26,
-     "reach": 25,
-     "ig_reels_avg_watch_time": 5.4,
-     "reels_skip_rate": 60,
+     "views": 37,
+     "reach": 36,
+     "ig_reels_avg_watch_time": 4.5,
+     "reels_skip_rate": 66.7,
      "likes": 0,
      "comments": 1,
      "shares": 0,
@@ -132,6 +132,32 @@
      "shares": 0,
      "saved": 2
     }
+   },
+   "en": {
+    "id": "2026-12-24-en-cat-tinsel-v2",
+    "published_at": "2026-12-24T16:30:51.933687+00:00",
+    "permalink": "https://www.instagram.com/reel/DhVow6GvnV4/",
+    "hours_at_48h_read": 7,
+    "at_48h": {
+     "views": 114,
+     "reach": 99,
+     "ig_reels_avg_watch_time": 4.7,
+     "reels_skip_rate": 44.7,
+     "likes": 1,
+     "comments": 1,
+     "shares": 0,
+     "saved": 0
+    },
+    "newest": {
+     "views": 114,
+     "reach": 99,
+     "ig_reels_avg_watch_time": 4.7,
+     "reels_skip_rate": 44.7,
+     "likes": 1,
+     "comments": 1,
+     "shares": 0,
+     "saved": 0
+    }
    }
   },
   "cat-crocin": {
@@ -158,6 +184,32 @@
      "likes": 2,
      "comments": 1,
      "shares": 1,
+     "saved": 0
+    }
+   },
+   "en": {
+    "id": "2026-12-24-en-cat-crocin",
+    "published_at": "2026-12-24T13:30:47.518928+00:00",
+    "permalink": "https://www.instagram.com/reel/DhVUQwHAYBX/",
+    "hours_at_48h_read": 10,
+    "at_48h": {
+     "views": 103,
+     "reach": 97,
+     "ig_reels_avg_watch_time": 4.9,
+     "reels_skip_rate": 65.3,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0,
+     "saved": 0
+    },
+    "newest": {
+     "views": 103,
+     "reach": 97,
+     "ig_reels_avg_watch_time": 4.9,
+     "reels_skip_rate": 65.3,
+     "likes": 0,
+     "comments": 1,
+     "shares": 0,
      "saved": 0
     }
    }
@@ -279,7 +331,7 @@
     "id": "2026-12-23-hi-cat-lilies",
     "published_at": "2026-12-22T13:34:10.994626+00:00",
     "permalink": "https://www.instagram.com/reel/DhQK9IihbEO/",
-    "hours_at_48h_read": 34,
+    "hours_at_48h_read": 58,
     "at_48h": {
      "views": 112,
      "reach": 103,
@@ -307,7 +359,7 @@
     "id": "2026-12-22-hi-dog-raw-dough-v2",
     "published_at": "2026-12-22T16:30:59.838319+00:00",
     "permalink": "https://www.instagram.com/reel/DhQfSVSpN6o/",
-    "hours_at_48h_read": 31,
+    "hours_at_48h_read": 55,
     "at_48h": {
      "views": 111,
      "reach": 105,
@@ -327,6 +379,34 @@
      "comments": 1,
      "shares": 0,
      "saved": 0
+    }
+   }
+  },
+  "dog-puppy-setup-3d-v2": {
+   "hi": {
+    "id": "2026-12-24-hi-dog-puppy-setup-3d-v2",
+    "published_at": "2026-12-24T10:41:22.906406+00:00",
+    "permalink": "https://www.instagram.com/reel/DhVAxactOgG/",
+    "hours_at_48h_read": 13,
+    "at_48h": {
+     "views": 1250,
+     "reach": 1095,
+     "ig_reels_avg_watch_time": 31.7,
+     "reels_skip_rate": 37.4,
+     "likes": 20,
+     "comments": 1,
+     "shares": 6,
+     "saved": 4
+    },
+    "newest": {
+     "views": 1250,
+     "reach": 1095,
+     "ig_reels_avg_watch_time": 31.7,
+     "reels_skip_rate": 37.4,
+     "likes": 20,
+     "comments": 1,
+     "shares": 6,
+     "saved": 4
     }
    }
   }
