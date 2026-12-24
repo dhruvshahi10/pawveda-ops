@@ -3046,7 +3046,7 @@
   "alt": [],
   "first_comment": "Where does the medicine box live in your home?",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "English version: independent review PASS, fixes applied (GATE.md). Dhruv approved queueing 19 Dec 01:51 IST.",
   "hook": "The fever pill in your medicine box can kill a cat.",
