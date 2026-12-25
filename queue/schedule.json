@@ -3673,7 +3673,7 @@
   "alt": [],
   "first_comment": "Which plant in your home does your dog always go for?",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "hook": "That red Christmas plant is less toxic than you've heard.",
   "top5": false,
