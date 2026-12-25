@@ -3916,7 +3916,7 @@
  },
  {
   "id": "2026-12-26-hi-dog-winter-dog-blender",
-  "slot": "2026-12-26T22:00:00+05:30",
+  "slot": "2026-12-27T22:00:00+05:30",
   "kind": "reel",
   "media": [
    "media/2026-12-26-hi-dog-winter-dog-blender/reel.mp4"
@@ -3925,8 +3925,8 @@
   "alt": [],
   "first_comment": "Sardi mein aapka indie ghar mein sone ke liye kaunsi jagah chunta hai?",
   "trial": false,
-  "status": "scheduled",
-  "hold_reason": null,
+  "status": "held",
+  "hold_reason": "independent re-check 25 Dec: dog tail still reads as a chain of balls (about 10-40 s); fix and re-check before it posts",
   "hook": "Sardi mein indie kutta? Ye 5 galtiyan mat kijiye.",
   "top5": false,
   "thumb_offset_ms": 52200,
@@ -3956,8 +3956,8 @@
   "alt": [],
   "first_comment": "Aapki billi ne naye ghar mein sabse pehle kahan chhupna chuna?",
   "trial": false,
-  "status": "scheduled",
-  "hold_reason": null,
+  "status": "held",
+  "hold_reason": "independent re-check 25 Dec: arm stub and arm through the cat at 22.2-22.5 s; fix and re-check before it posts",
   "hook": "Billi ghar laaye? Pehle hafte ki 6 galtiyan.",
   "top5": false,
   "thumb_offset_ms": 12300,
@@ -3978,7 +3978,7 @@
  },
  {
   "id": "2026-12-27-hi-dog-winter-dog-canva",
-  "slot": "2026-12-27T22:00:00+05:30",
+  "slot": "2026-12-26T22:00:00+05:30",
   "kind": "reel",
   "media": [
    "media/2026-12-27-hi-dog-winter-dog-canva/reel.mp4"
