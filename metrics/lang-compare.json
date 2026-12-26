@@ -1,26 +1,26 @@
 {
  "note": "readings nearest 48 h after publishing; newest reading kept too",
- "pairs_complete": 5,
+ "pairs_complete": 6,
  "median_at_48h": {
   "hi": {
-   "views": 115,
-   "reach": 106,
-   "ig_reels_avg_watch_time": 4.8,
-   "reels_skip_rate": 60.4,
-   "likes": 1,
-   "comments": 1,
-   "shares": 0,
-   "saved": 0
+   "views": 117.0,
+   "reach": 107.0,
+   "ig_reels_avg_watch_time": 4.9,
+   "reels_skip_rate": 58.0,
+   "likes": 1.5,
+   "comments": 1.0,
+   "shares": 0.0,
+   "saved": 0.0
   },
   "en": {
-   "views": 75,
-   "reach": 74,
-   "ig_reels_avg_watch_time": 4.3,
-   "reels_skip_rate": 65.3,
-   "likes": 0,
-   "comments": 1,
-   "shares": 0,
-   "saved": 0
+   "views": 108.5,
+   "reach": 102.5,
+   "ig_reels_avg_watch_time": 4.4,
+   "reels_skip_rate": 65.7,
+   "likes": 0.5,
+   "comments": 1.0,
+   "shares": 0.0,
+   "saved": 0.0
   }
  },
  "topics": {
@@ -97,7 +97,7 @@
     "newest": {
      "views": 37,
      "reach": 36,
-     "ig_reels_avg_watch_time": 4.3,
+     "ig_reels_avg_watch_time": 4.2,
      "reels_skip_rate": 66.7,
      "likes": 0,
      "comments": 1,
@@ -137,11 +137,11 @@
     "id": "2026-12-24-en-cat-tinsel-v2",
     "published_at": "2026-12-24T16:30:51.933687+00:00",
     "permalink": "https://www.instagram.com/reel/DhVow6GvnV4/",
-    "hours_at_48h_read": 31,
+    "hours_at_48h_read": 54,
     "at_48h": {
      "views": 135,
      "reach": 122,
-     "ig_reels_avg_watch_time": 4.8,
+     "ig_reels_avg_watch_time": 4.7,
      "reels_skip_rate": 47.6,
      "likes": 1,
      "comments": 1,
@@ -151,7 +151,7 @@
     "newest": {
      "views": 135,
      "reach": 122,
-     "ig_reels_avg_watch_time": 4.8,
+     "ig_reels_avg_watch_time": 4.7,
      "reels_skip_rate": 47.6,
      "likes": 1,
      "comments": 1,
@@ -191,11 +191,11 @@
     "id": "2026-12-24-en-cat-crocin",
     "published_at": "2026-12-24T13:30:47.518928+00:00",
     "permalink": "https://www.instagram.com/reel/DhVUQwHAYBX/",
-    "hours_at_48h_read": 34,
+    "hours_at_48h_read": 57,
     "at_48h": {
      "views": 108,
      "reach": 102,
-     "ig_reels_avg_watch_time": 4.8,
+     "ig_reels_avg_watch_time": 4.7,
      "reels_skip_rate": 65,
      "likes": 0,
      "comments": 1,
@@ -205,7 +205,7 @@
     "newest": {
      "views": 108,
      "reach": 102,
-     "ig_reels_avg_watch_time": 4.8,
+     "ig_reels_avg_watch_time": 4.7,
      "reels_skip_rate": 65,
      "likes": 0,
      "comments": 1,
@@ -245,23 +245,23 @@
     "id": "2026-12-25-en-dog-chocolate",
     "published_at": "2026-12-25T13:30:46.082499+00:00",
     "permalink": "https://www.instagram.com/reel/DhX5ARGzAEJ/",
-    "hours_at_48h_read": 10,
+    "hours_at_48h_read": 33,
     "at_48h": {
-     "views": 75,
-     "reach": 74,
+     "views": 105,
+     "reach": 103,
      "ig_reels_avg_watch_time": 3.4,
-     "reels_skip_rate": 65.3,
-     "likes": 2,
+     "reels_skip_rate": 66.3,
+     "likes": 3,
      "comments": 1,
      "shares": 0,
      "saved": 0
     },
     "newest": {
-     "views": 75,
-     "reach": 74,
+     "views": 105,
+     "reach": 103,
      "ig_reels_avg_watch_time": 3.4,
-     "reels_skip_rate": 65.3,
-     "likes": 2,
+     "reels_skip_rate": 66.3,
+     "likes": 3,
      "comments": 1,
      "shares": 0,
      "saved": 0
@@ -299,22 +299,22 @@
     "id": "2026-12-25-en-dog-poinsettia-v2",
     "published_at": "2026-12-25T16:31:00.020851+00:00",
     "permalink": "https://www.instagram.com/reel/DhYNk4Lth6Q/",
-    "hours_at_48h_read": 7,
+    "hours_at_48h_read": 30,
     "at_48h": {
-     "views": 59,
-     "reach": 52,
-     "ig_reels_avg_watch_time": 3.7,
-     "reels_skip_rate": 70.4,
+     "views": 110,
+     "reach": 100,
+     "ig_reels_avg_watch_time": 3.8,
+     "reels_skip_rate": 66.3,
      "likes": 0,
      "comments": 1,
      "shares": 0,
      "saved": 0
     },
     "newest": {
-     "views": 59,
-     "reach": 52,
-     "ig_reels_avg_watch_time": 3.7,
-     "reels_skip_rate": 70.4,
+     "views": 110,
+     "reach": 100,
+     "ig_reels_avg_watch_time": 3.8,
+     "reels_skip_rate": 66.3,
      "likes": 0,
      "comments": 1,
      "shares": 0,
@@ -348,6 +348,32 @@
      "shares": 0,
      "saved": 0
     }
+   },
+   "en": {
+    "id": "2026-12-26-en-cat-mothballs",
+    "published_at": "2026-12-26T13:30:48.050434+00:00",
+    "permalink": "https://www.instagram.com/reel/DhadvothfuC/",
+    "hours_at_48h_read": 9,
+    "at_48h": {
+     "views": 109,
+     "reach": 105,
+     "ig_reels_avg_watch_time": 4.6,
+     "reels_skip_rate": 60.2,
+     "likes": 1,
+     "comments": 1,
+     "shares": 1,
+     "saved": 0
+    },
+    "newest": {
+     "views": 109,
+     "reach": 105,
+     "ig_reels_avg_watch_time": 4.6,
+     "reels_skip_rate": 60.2,
+     "likes": 1,
+     "comments": 1,
+     "shares": 1,
+     "saved": 0
+    }
    }
   },
   "cat-milk-v2": {
@@ -369,7 +395,7 @@
     "newest": {
      "views": 289,
      "reach": 259,
-     "ig_reels_avg_watch_time": 6.4,
+     "ig_reels_avg_watch_time": 6.3,
      "reels_skip_rate": 48.1,
      "likes": 2,
      "comments": 1,
@@ -425,7 +451,7 @@
     "newest": {
      "views": 111,
      "reach": 105,
-     "ig_reels_avg_watch_time": 4.5,
+     "ig_reels_avg_watch_time": 4.4,
      "reels_skip_rate": 54.4,
      "likes": 0,
      "comments": 1,
@@ -451,14 +477,42 @@
      "saved": 4
     },
     "newest": {
-     "views": 1279,
-     "reach": 1124,
-     "ig_reels_avg_watch_time": 31.4,
+     "views": 1292,
+     "reach": 1131,
+     "ig_reels_avg_watch_time": 31.2,
      "reels_skip_rate": 37.3,
      "likes": 21,
      "comments": 1,
      "shares": 6,
      "saved": 4
+    }
+   }
+  },
+  "dog-winter-dog-canva": {
+   "hi": {
+    "id": "2026-12-27-hi-dog-winter-dog-canva",
+    "published_at": "2026-12-26T16:30:53.092328+00:00",
+    "permalink": "https://www.instagram.com/reel/DhayW0Lul5G/",
+    "hours_at_48h_read": 6,
+    "at_48h": {
+     "views": 1606,
+     "reach": 1460,
+     "ig_reels_avg_watch_time": 18.8,
+     "reels_skip_rate": 39.7,
+     "likes": 41,
+     "comments": 1,
+     "shares": 13,
+     "saved": 6
+    },
+    "newest": {
+     "views": 1606,
+     "reach": 1460,
+     "ig_reels_avg_watch_time": 18.8,
+     "reels_skip_rate": 39.7,
+     "likes": 41,
+     "comments": 1,
+     "shares": 13,
+     "saved": 6
     }
    }
   }
