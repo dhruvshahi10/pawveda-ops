@@ -3104,7 +3104,7 @@
   "alt": [],
   "first_comment": "Where does your cat sleep when it turns cold?",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "critique": "English version: independent review PASS, fixes applied (GATE.md). Dhruv approved queueing 19 Dec 01:51 IST.",
   "hook": "Those naphthalene balls in your winter clothes are toxic to cats.",
