@@ -3894,7 +3894,7 @@
   "alt": [],
   "first_comment": "Aapki billi ne naye ghar mein sabse pehle kahan chhupna chuna?",
   "trial": false,
-  "status": "scheduled",
+  "status": "failed",
   "hold_reason": null,
   "hook": "Billi ghar laaye? Pehle hafte ki 6 galtiyan.",
   "top5": false,
