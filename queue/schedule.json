@@ -4271,7 +4271,7 @@
   "alt": [],
   "first_comment": "Aapke ghar mein kutte ka roz ka khaana kya hota hai?",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "hook": "Kutte ko roz roti-doodh? Ye 5 galtiyan mat kijiye.",
   "top5": false,
