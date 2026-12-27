@@ -3124,7 +3124,7 @@
  },
  {
   "id": "2026-12-27-en-cat-lilies",
-  "slot": "2026-12-27T19:00:00+05:30",
+  "slot": "2026-12-30T22:00:00+05:30",
   "kind": "reel",
   "media": [
    "media/2026-12-27-en-cat-lilies/reel.mp4"
@@ -3149,7 +3149,8 @@
   "origin": "dhruv-request",
   "maker": "thread",
   "first_comment_was": "Does your cat chew the plants or flowers at home? One word: yes or no",
-  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass"
+  "asks_fixed": "2026-12-21 Monday run: 'Send this to' and form-instruction first comments removed per 24 'Asks and sends'; one independent critic pass",
+  "reslot_note": "Moved off 27 Dec: Dhruv 27 Dec 13:36 IST: 'post these instantly and test them instead of what we had in plan today'"
  },
  {
   "id": "2026-12-19-hi-cat-tinsel",
@@ -3885,7 +3886,7 @@
  },
  {
   "id": "2026-12-26-hi-cat-cat-setup-canva",
-  "slot": "2026-12-27T16:00:00+05:30",
+  "slot": "2027-01-02T16:00:00+05:30",
   "kind": "reel",
   "media": [
    "media/2026-12-26-hi-cat-cat-setup-canva/reel.mp4"
@@ -3913,11 +3914,11 @@
   "maker": "thread",
   "critique": "independent review in kit/critique.md (one rewrite allowed); kit score 87. Dhruv 24 Dec 10:54 IST: 'Add male audio ... please queue them before new year'.",
   "asks_fixed": "'For whoever' dedication and open first comment per 24 'Asks and sends'",
-  "reslot_note": "26 Dec 13:00 failed: caption over 2,200 characters. Source names shortened and moved to 27 Dec 16:00 on Dhruv's 'Fix all three', 27 Dec 11:13 IST."
+  "reslot_note": "26 Dec 13:00 failed: caption over 2,200 characters. Source names shortened and moved to 27 Dec 16:00 on Dhruv's 'Fix all three', 27 Dec 11:13 IST. Moved off 27 Dec: Dhruv 27 Dec 13:36 IST: 'post these instantly and test them instead of what we had in plan today'"
  },
  {
   "id": "2026-12-26-hi-dog-winter-dog-blender",
-  "slot": "2026-12-27T22:00:00+05:30",
+  "slot": "2027-01-03T22:00:00+05:30",
   "kind": "reel",
   "media": [
    "media/2026-12-26-hi-dog-winter-dog-blender/reel.mp4"
@@ -3944,7 +3945,8 @@
   "origin": "dhruv-request",
   "maker": "thread",
   "critique": "independent review in kit/critique.md (one rewrite allowed); kit score 85. Dhruv 24 Dec 10:54 IST: 'Add male audio ... please queue them before new year'. 25-26 Dec: tail rebuilt after an independent FAIL; independent re-check PASS. Dhruv 26 Dec 12:13 IST: 'Queue all 3'.",
-  "asks_fixed": "'For whoever' dedication and open first comment per 24 'Asks and sends'"
+  "asks_fixed": "'For whoever' dedication and open first comment per 24 'Asks and sends'",
+  "reslot_note": "Moved off 27 Dec: Dhruv 27 Dec 13:36 IST: 'post these instantly and test them instead of what we had in plan today'"
  },
  {
   "id": "2026-12-27-hi-cat-cat-setup-blender",
@@ -4257,5 +4259,95 @@
   "first_comment_was": "पटाखों पर आपका कुत्ता छिप जाता है: हाँ या ना?",
   "asks_fixed": "2026-12-21 Monday review: 'Send this to' line and yes/no first comment changed per 24 'Asks and sends'",
   "critique": " Re-voiced male 26 Dec. Dhruv 26 Dec 12:13 IST: 'Queue all 3'."
+ },
+ {
+  "id": "2026-12-27-hi-dog-dog-food-guide",
+  "slot": "2026-12-27T13:36:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-27-hi-dog-dog-food-guide/reel.mp4"
+  ],
+  "caption": "Kutte ko roz roti-doodh? Ye 5 galtiyan mat kijiye.\nFeeding an adult dog at home, one mistake and one fix at a time.\n\n1. A bowl filled by guess and left full all day. Measure each portion and serve set meals. You should feel the ribs with a light touch (PDSA).\n2. A new food switched in one day. Mix it in slowly over about a week, so the stomach can adjust (Blue Cross, PDSA).\n3. Biscuits and roti bites all day. Treats should stay under 10% of the day's calories (WSAVA), and the meals should shrink to match (PDSA).\n4. Leftovers from our plate. Rich, oily food can irritate a dog's pancreas (Cornell), and too much salt is a problem too (ASPCA). A small piece of plain cooked chicken or carrot is a better treat (PDSA).\n5. Only roti-doodh, or chicken and rice, every day. It fills the stomach but isn't a complete diet. A day or two of chicken and rice won't cause a deficiency; weeks of it can (Tufts). Give complete and balanced food, or ask your vet for a home recipe (Cornell, UC Davis). Add supplements only as that recipe says.\n\nHome food isn't the problem. An incomplete recipe is.\n\nSave this for the next grocery run.\n\nFor whoever fills the dog's bowl at home.\n\nPawVeda note: Photograph a food label and NutriLens shows red flags for your pet, not a generic pet.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. Puppies, pregnant dogs and dogs with a health condition need their own plan from a vet.\n\nSources: PDSA (dog's diet, obesity, pancreatitis); Blue Cross (feeding your dog); WSAVA (feeding treats); Cornell Riney Canine Health Center (re-evaluating your dog's diet); Tufts Petfoodology (bland diets); Merck Veterinary Manual (calcium disorders); UC Davis (homemade recipes); ASPCA (people foods).\nThe video is AI-generated (made with Canva AI). The Hindi voice is AI-generated. Music is original.\n\n#dogsofindia #indiedogs #dogfood #dognutrition #dogparents",
+  "alt": [],
+  "first_comment": "Aapke ghar mein kutte ka roz ka khaana kya hota hai?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "hook": "Kutte ko roz roti-doodh? Ye 5 galtiyan mat kijiye.",
+  "top5": false,
+  "thumb_offset_ms": 400,
+  "duration_s": 61.43,
+  "lane": "health",
+  "topic": "dog-food",
+  "collaborators": [],
+  "source_folder": "guides-jan/dog-food",
+  "made": "2026-12-27",
+  "format_note": "Canva AI video clips (h3max), Hindi male AI voice (AI4Bharat Indic-TTS), galti/sahi steps, vet-sourced",
+  "shape": "hindi-mistake-guide-canva",
+  "series": "series-hindi-30",
+  "origin": "dhruv-request",
+  "maker": "thread",
+  "critique": "independent review in kit/critique.md. Dhruv 27 Dec 13:36 IST: 'post these instantly and test them instead of what we had in plan today'",
+  "asks_fixed": "'For whoever' dedication and open first comment"
+ },
+ {
+  "id": "2026-12-27-hi-dog-dog-bath-guide",
+  "slot": "2026-12-27T16:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-27-hi-dog-dog-bath-guide/reel.mp4"
+  ],
+  "caption": "Sardi mein kutte ko nehlana? Ye 5 galtiyan mat kijiye.\nA winter bath for a healthy dog at home, one mistake and one fix at a time.\n\n1. Water before the brush. Tangles get worse once they're wet, so brush first (VCA, Blue Cross, ASPCA).\n2. Very hot or very cold water. Use lukewarm water and test it on your own hand (ASPCA, Blue Cross). Hot water can burn a dog (Texas A&M).\n3. A mug of water over the head. Water trapped in the ears can lead to an infection (VCA). Wipe the face with a wet cloth and keep the ears dry (ASPCA, Merck).\n4. Your own shampoo. It isn't toxic, but it can irritate your dog's skin (ASPCA). Use one made for dogs, and rinse until the water runs clear (VCA, Blue Cross).\n5. Antiseptic liquid in the bucket. Strong solutions can irritate the skin (Merck Veterinary Manual). Vets do use antiseptic washes, so use one only when your vet asks for it.\n\nA rubber mat or towel under the paws stops slipping (Blue Cross). Afterwards, towel your dog fully dry.\n\nSave this for the next bath day.\n\nFor whoever ends up wetter than the dog.\n\nPawVeda note: Meds, vaccines, vet visits, weight, lab reports, insurance, allergies and conditions live in one record.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one. If your dog has itching, sores or a prescribed shampoo, follow your vet's plan and not this reel.\n\nSources: ASPCA (dog grooming tips); Blue Cross (how to groom, how often to wash your dog); VCA Animal Hospitals (grooming and coat care, swimmer's ear, chloroxylenol); Merck Veterinary Manual (ear infections in dogs, phenols and related compounds); Texas A&M School of Veterinary Medicine (pet burns).\nThe video is AI-generated (made with Canva AI). The Hindi voice is AI-generated. Music is original.\n\n#dogsofindia #dogbath #doggrooming #wintercare #dogparents",
+  "alt": [],
+  "first_comment": "Nahaane ka naam sunte hi aapka kutta kya karta hai?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "hook": "Sardi mein kutte ko nehlana? Ye 5 galtiyan mat kijiye.",
+  "top5": false,
+  "thumb_offset_ms": 2900,
+  "duration_s": 59.27,
+  "lane": "health",
+  "topic": "dog-bath",
+  "collaborators": [],
+  "source_folder": "guides-jan/dog-bath",
+  "made": "2026-12-27",
+  "format_note": "Canva AI video clips (h3max), Hindi male AI voice (AI4Bharat Indic-TTS), galti/sahi steps, vet-sourced",
+  "shape": "hindi-mistake-guide-canva",
+  "series": "series-hindi-30",
+  "origin": "dhruv-request",
+  "maker": "thread",
+  "critique": "independent review in kit/critique.md. Dhruv 27 Dec 13:36 IST: 'post these instantly and test them instead of what we had in plan today'",
+  "asks_fixed": "'For whoever' dedication and open first comment"
+ },
+ {
+  "id": "2026-12-27-hi-cat-cat-winter-guide",
+  "slot": "2026-12-27T22:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-27-hi-cat-cat-winter-guide/reel.mp4"
+  ],
+  "caption": "Sardi mein ghar ki billi? Ye 5 galtiyan mat kijiye.\nWinter care for an indoor cat, one mistake and one fix at a time.\n\n1. A hot water bottle or heating pad right against a sleeping cat. It can burn before the cat wakes (VCA). Give a warm bed with blankets, away from draughts (Blue Cross).\n2. Forgetting the water bowl. Low water intake is linked to urinary trouble in cats (Cats Protection). Keep several wide, full bowls, away from the food (International Cat Care).\n3. Wool and thread left out. Swallowed string can bunch up the gut and usually needs surgery (International Cat Care). Keep it in a closed box, and never pull a swallowed string: go to the vet (VCA).\n4. Camphor balm on a cat. Camphor is absorbed through the skin and should never go on a cat (Pet Poison Helpline). Keep balms and essential oils away; if your cat touches one, call your vet (PDSA).\n5. Starting the washing machine without looking. Cats like warm, snug places and do climb in (PDSA, VCA). Keep the door shut and look inside before every wash (Cats Protection). A sticky note on the machine helps.\n\nA cat that strains and passes no urine is an emergency. Go to a vet at once (PDSA, Cornell).\n\nSave this, and check the machine before the next wash.\n\nFor whoever shares a home with a cat this winter.\n\nPawVeda note: Meds, vaccines, vet visits, weight, lab reports, insurance, allergies and conditions live in one record.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one.\n\nSources: VCA Animal Hospitals (heating pads, linear foreign body, kitten-proofing); Blue Cross (winter care); Cats Protection (drinking, home safety); International Cat Care (drinking, foreign bodies); Pet Poison Helpline (camphor); PDSA (essential oils, cystitis, washing machine case); Cornell Feline Health Center (urinary disease).\nThe video is AI-generated (made with Canva AI). The Hindi voice is AI-generated. Music is original.\n\n#catsofindia #catcare #wintercare #indoorcat #catparents",
+  "alt": [],
+  "first_comment": "Sardi mein aapki billi sone ke liye sabse ajeeb jagah kaunsi chunti hai?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "hook": "Sardi mein ghar ki billi? Ye 5 galtiyan mat kijiye.",
+  "top5": false,
+  "thumb_offset_ms": 1300,
+  "duration_s": 66.37,
+  "lane": "health",
+  "topic": "cat-winter",
+  "collaborators": [],
+  "source_folder": "guides-jan/cat-winter",
+  "made": "2026-12-27",
+  "format_note": "Canva AI video clips (h3max), Hindi male AI voice (AI4Bharat Indic-TTS), galti/sahi steps, vet-sourced",
+  "shape": "hindi-mistake-guide-canva",
+  "series": "series-hindi-30",
+  "origin": "dhruv-request",
+  "maker": "thread",
+  "critique": "independent review in kit/critique.md. Dhruv 27 Dec 13:36 IST: 'post these instantly and test them instead of what we had in plan today'",
+  "asks_fixed": "'For whoever' dedication and open first comment"
  }
 ]
