@@ -4413,7 +4413,7 @@
   "alt": [],
   "first_comment": "",
   "trial": false,
-  "status": "scheduled",
+  "status": "published",
   "hold_reason": null,
   "lane": "stories",
   "shape": "story",
