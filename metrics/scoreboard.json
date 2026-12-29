@@ -1,48 +1,48 @@
 {
- "built_at": "2026-12-29T02:05:01.259686+00:00",
- "today_ist": "2026-12-29",
- "followers": 111,
+ "built_at": "2026-12-29T23:56:24.107314+00:00",
+ "today_ist": "2026-12-30",
+ "followers": 122,
  "totals": {
-  "views": 75036,
-  "reach": 64367,
-  "likes": 2120,
-  "comments": 112,
-  "shares": 1041,
-  "saved": 402,
-  "comments_by_people": 14
+  "views": 86264,
+  "reach": 74390,
+  "likes": 2384,
+  "comments": 120,
+  "shares": 1285,
+  "saved": 461,
+  "comments_by_people": 19
  },
  "bar": {
   "views": {
-   "have": 75036,
+   "have": 86264,
    "need": 1000000,
-   "pct": 7.5,
-   "per_day_needed": 308321
+   "pct": 8.63,
+   "per_day_needed": 456868
   },
   "comments_by_people": {
-   "have": 14,
+   "have": 19,
    "need": 10000,
-   "pct": 0.14,
-   "per_day_needed": 3329
+   "pct": 0.19,
+   "per_day_needed": 4990
   },
   "likes": {
-   "have": 2120,
+   "have": 2384,
    "need": 100000,
-   "pct": 2.12,
-   "per_day_needed": 32627
+   "pct": 2.38,
+   "per_day_needed": 48808
   },
   "shares": {
-   "have": 1041,
+   "have": 1285,
    "need": 100000,
-   "pct": 1.04,
-   "per_day_needed": 32986
+   "pct": 1.28,
+   "per_day_needed": 49358
   }
  },
- "days_left": 3,
- "views_per_day_7d": 7404,
- "views_per_day_14d": 3786,
- "projected_views_31_dec": 97248,
- "best_reel_views": 31243,
- "best_reach": 27681,
+ "days_left": 2,
+ "views_per_day_7d": 8975,
+ "views_per_day_14d": 4588,
+ "projected_views_31_dec": 104214,
+ "best_reel_views": 35900,
+ "best_reach": 31847,
  "checkpoints": [
   {
    "by": "2026-11-22",
@@ -66,18 +66,16 @@
   }
  ],
  "queue": {
-  "reel_days_unbroken": 2,
-  "any_post_days_unbroken": 2,
+  "reel_days_unbroken": 1,
+  "any_post_days_unbroken": 1,
   "last_reel_queued": "2027-01-03",
   "per_day": {
-   "2026-12-29": {
-    "reel": 3
-   },
    "2026-12-30": {
     "reel": 1
    },
    "2026-12-31": {
-    "reel": 1
+    "reel": 1,
+    "story_video": 1
    },
    "2027-01-02": {
     "reel": 1
@@ -99,8 +97,8 @@
   "carousel/health": {
    "posts": 3,
    "measured": 3,
-   "median_reach": 6,
-   "max_reach": 6,
+   "median_reach": 9,
+   "max_reach": 9,
    "shares": 0,
    "sends_per_1000_reach": 0.0
   },
@@ -129,12 +127,12 @@
    "sends_per_1000_reach": 0.0
   },
   "reel/health": {
-   "posts": 14,
-   "measured": 14,
-   "median_reach": 761.0,
-   "max_reach": 27681,
-   "shares": 1035,
-   "sends_per_1000_reach": 22.73
+   "posts": 17,
+   "measured": 17,
+   "median_reach": 1147,
+   "max_reach": 31847,
+   "shares": 1279,
+   "sends_per_1000_reach": 23.03
   },
   "reel/house": {
    "posts": 46,
@@ -163,10 +161,10 @@
   "reel/thread": {
    "posts": 11,
    "measured": 11,
-   "median_reach": 108,
-   "max_reach": 121,
+   "median_reach": 109,
+   "max_reach": 124,
    "shares": 3,
-   "sends_per_1000_reach": 2.78
+   "sends_per_1000_reach": 2.74
   },
   "story_video/house": {
    "posts": 1,
@@ -177,7 +175,7 @@
    "sends_per_1000_reach": null
   },
   "story_video/stories": {
-   "posts": 24,
+   "posts": 34,
    "measured": 0,
    "median_reach": null,
    "max_reach": null,
@@ -187,7 +185,7 @@
  },
  "shapes": {
   "story": {
-   "posts": 25,
+   "posts": 35,
    "median_reach": null,
    "max_reach": null,
    "reach_900_plus": 0
@@ -207,7 +205,7 @@
   "feed-carousel": {
    "posts": 11,
    "median_reach": 2,
-   "max_reach": 6,
+   "max_reach": 9,
    "reach_900_plus": 0
   },
   "symptom-question": {
@@ -236,76 +234,82 @@
   },
   "hindi-animated": {
    "posts": 6,
-   "median_reach": 107.0,
-   "max_reach": 121,
+   "median_reach": 108.5,
+   "max_reach": 124,
    "reach_900_plus": 0
   },
   "hindi-animated-v2": {
    "posts": 5,
-   "median_reach": 183,
-   "max_reach": 381,
+   "median_reach": 188,
+   "max_reach": 415,
    "reach_900_plus": 0
   },
   "english-animated": {
    "posts": 4,
-   "median_reach": 109.0,
-   "max_reach": 117,
+   "median_reach": 110.0,
+   "max_reach": 118,
    "reach_900_plus": 0
+  },
+  "route-test-5v5-canva": {
+   "posts": 3,
+   "median_reach": 2251,
+   "max_reach": 2929,
+   "reach_900_plus": 3
   },
   "hindi-mistake-guide-canva": {
    "posts": 3,
-   "median_reach": 7476,
-   "max_reach": 27681,
+   "median_reach": 8123,
+   "max_reach": 31847,
    "reach_900_plus": 3
   },
   "english-animated-v2": {
    "posts": 2,
-   "median_reach": 121.5,
-   "max_reach": 130,
+   "median_reach": 122.5,
+   "max_reach": 131,
    "reach_900_plus": 0
   },
-  "route-test-5v5-canva": {
+  "route-test-5v5-blender": {
    "posts": 2,
-   "median_reach": 1726.5,
-   "max_reach": 2191,
+   "median_reach": 1631.5,
+   "max_reach": 1718,
    "reach_900_plus": 2
   },
   "viral-reel": {
    "posts": 1,
-   "median_reach": 85,
-   "max_reach": 85,
+   "median_reach": 86,
+   "max_reach": 86,
    "reach_900_plus": 0
   },
   "hindi-animated-v3-3d": {
    "posts": 1,
-   "median_reach": 1141,
-   "max_reach": 1141,
+   "median_reach": 1147,
+   "max_reach": 1147,
    "reach_900_plus": 1
   },
-  "route-test-5v5-blender": {
+  "real-footage-no-voice": {
    "posts": 1,
-   "median_reach": 1483,
-   "max_reach": 1483,
-   "reach_900_plus": 1
+   "median_reach": 107,
+   "max_reach": 107,
+   "reach_900_plus": 0
   }
  },
  "fun_lane_retire_flags": [],
  "measurement": {
-  "posts_on_account": 129,
-  "posts_with_numbers": 121,
+  "posts_on_account": 132,
+  "posts_with_numbers": 124,
   "missing_snapshot_days": [
    "2026-12-03"
   ],
-  "reels_14d_logged": 19,
+  "reels_14d_logged": 22,
   "reels_14d_with_prediction": 11,
   "stories_logged": 25,
   "stories_with_any_number": 0,
-  "stories_read_from_api": 10,
+  "stories_read_from_api": 24,
   "story_replies": 0,
   "story_follows": 0,
-  "publisher_first_comments_counted_out": 98,
-  "reels_with_skip_rate": 95,
-  "follows_per_1000_views_14d": 1.91,
+  "publisher_first_comments_counted_out": 101,
+  "reels_with_skip_rate": 98,
+  "follows_per_1000_views_14d": 1.74,
   "learning": {
    "predictions": {
     "inside": 16,
@@ -317,23 +321,33 @@
    "tests": {
     "3D render vs flat; setup-guide format (breaks F2: indoor room by format, waived for this test)": {
      "n": 1,
-     "median_reach": 1141,
-     "max": 1141
+     "median_reach": 1147,
+     "max": 1147
     },
     "5v5 route test: blender half of pair cat-myths": {
      "n": 1,
-     "median_reach": 1483,
-     "max": 1483
+     "median_reach": 1545,
+     "max": 1545
+    },
+    "5v5 route test: blender half of pair toxic-foods-dog": {
+     "n": 1,
+     "median_reach": 1718,
+     "max": 1718
+    },
+    "5v5 route test: canva half of pair cat-myths": {
+     "n": 1,
+     "median_reach": 2929,
+     "max": 2929
     },
     "5v5 route test: canva half of pair toxic-foods-dog": {
      "n": 1,
-     "median_reach": 1262,
-     "max": 1262
+     "median_reach": 1436,
+     "max": 1436
     },
     "5v5 route test: canva half of pair winter-dog": {
      "n": 1,
-     "median_reach": 2191,
-     "max": 2191
+     "median_reach": 2251,
+     "max": 2251
     },
     "breaks F1": {
      "n": 1,
@@ -342,7 +356,7 @@
     },
     "breaks F2": {
      "n": 2,
-     "median_reach": 556.5,
+     "median_reach": 557.0,
      "max": 1038
     },
     "breaks F4": {
@@ -352,8 +366,8 @@
     },
     "hindi-vs-english": {
      "n": 9,
-     "median_reach": 109,
-     "max": 121
+     "median_reach": 111,
+     "max": 124
     },
     "lofi": {
      "n": 7,
@@ -365,114 +379,119 @@
      "median_reach": 108,
      "max": 155
     },
+    "real animals, no voice vs Hindi mistake guides": {
+     "n": 1,
+     "median_reach": 107,
+     "max": 107
+    },
     "reel-standard": {
      "n": 1,
-     "median_reach": 85,
-     "max": 85
+     "median_reach": 86,
+     "max": 86
     },
     "seasonal v2 fill": {
      "n": 1,
-     "median_reach": 381,
-     "max": 381
+     "median_reach": 415,
+     "max": 415
     },
     "v2 opener vs old style; hindi-vs-english": {
      "n": 5,
-     "median_reach": 113,
-     "max": 261
+     "median_reach": 114,
+     "max": 263
     },
     "v2-opener vs old style": {
      "n": 1,
-     "median_reach": 183,
-     "max": 183
+     "median_reach": 188,
+     "max": 188
     }
    },
    "recent_auto_verdicts": [
     {
-     "id": "2026-12-24-en-cat-crocin",
-     "shape": "english-animated",
-     "reach": 108,
-     "auto_verdict": "first pool only (<200)"
-    },
-    {
-     "id": "2026-12-24-en-cat-tinsel-v2",
-     "shape": "english-animated-v2",
-     "reach": 130,
-     "auto_verdict": "first pool only (<200)"
-    },
-    {
-     "id": "2026-12-24-hi-cat-panting",
-     "shape": "hindi-animated",
-     "reach": 75,
-     "auto_verdict": "first pool only (<200)"
-    },
-    {
      "id": "2026-12-24-hi-dog-puppy-setup-3d-v2",
      "shape": "hindi-animated-v3-3d",
-     "reach": 1141,
+     "reach": 1147,
      "auto_verdict": "breakout (900+)"
     },
     {
      "id": "2026-12-25-en-dog-chocolate",
      "shape": "english-animated",
-     "reach": 110,
+     "reach": 111,
      "auto_verdict": "first pool only (<200)"
     },
     {
      "id": "2026-12-25-en-dog-poinsettia-v2",
      "shape": "english-animated-v2",
-     "reach": 113,
+     "reach": 114,
      "auto_verdict": "first pool only (<200)"
     },
     {
      "id": "2026-12-26-en-cat-mothballs",
      "shape": "english-animated",
-     "reach": 117,
+     "reach": 118,
      "auto_verdict": "first pool only (<200)"
     },
     {
      "id": "2026-12-27-hi-cat-cat-winter-guide",
      "shape": "hindi-mistake-guide-canva",
-     "reach": 27681,
+     "reach": 31847,
      "auto_verdict": "breakout (900+)"
     },
     {
      "id": "2026-12-27-hi-dog-dog-bath-guide",
      "shape": "hindi-mistake-guide-canva",
-     "reach": 7476,
+     "reach": 8123,
      "auto_verdict": "breakout (900+)"
     },
     {
      "id": "2026-12-27-hi-dog-dog-food-guide",
      "shape": "hindi-mistake-guide-canva",
-     "reach": 3014,
+     "reach": 3103,
      "auto_verdict": "breakout (900+)"
     },
     {
      "id": "2026-12-27-hi-dog-winter-dog-canva",
      "shape": "route-test-5v5-canva",
-     "reach": 2191,
+     "reach": 2251,
      "auto_verdict": "breakout (900+)"
     },
     {
      "id": "2026-12-28-hi-cat-cat-myths-blender",
      "shape": "route-test-5v5-blender",
-     "reach": 1483,
+     "reach": 1545,
      "auto_verdict": "breakout (900+)"
     },
     {
      "id": "2026-12-28-hi-dog-alcohol",
      "shape": "hindi-animated-v2",
-     "reach": 381,
+     "reach": 415,
      "auto_verdict": "middle (200-899)"
     },
     {
      "id": "2026-12-28-hi-dog-toxic-foods-dog-canva",
      "shape": "route-test-5v5-canva",
-     "reach": 1262,
+     "reach": 1436,
      "auto_verdict": "breakout (900+)"
+    },
+    {
+     "id": "2026-12-29-hi-cat-cat-myths-canva",
+     "shape": "route-test-5v5-canva",
+     "reach": 2929,
+     "auto_verdict": "breakout (900+)"
+    },
+    {
+     "id": "2026-12-29-hi-dog-toxic-foods-dog-blender",
+     "shape": "route-test-5v5-blender",
+     "reach": 1718,
+     "auto_verdict": "breakout (900+)"
+    },
+    {
+     "id": "2026-12-29-real-dog-fireworks",
+     "shape": "real-footage-no-voice",
+     "reach": 107,
+     "auto_verdict": "first pool only (<200)"
     }
    ],
-   "base_rates": "lane-dog story 8 of 23 past 900 overall, 2 of 10 in the last 10; every other reel shape 7 past 900"
+   "base_rates": "lane-dog story 8 of 23 past 900 overall, 2 of 10 in the last 10; every other reel shape 9 past 900"
   },
   "profile": {
    "name": "PawVeda • Dog & Cat Health",
@@ -503,8 +522,8 @@
     {
      "what": "Trial Reels (reported threshold for professional accounts; check in the app)",
      "need_followers": 200,
-     "have": 111,
-     "left": 89
+     "have": 122,
+     "left": 78
     }
    ],
    "youtube_kit": "youtube/KIT.md"
