@@ -4239,8 +4239,8 @@
   "alt": [],
   "first_comment": "पटाखों के समय आपका कुत्ता कहाँ छिपता है?",
   "trial": false,
-  "status": "scheduled",
-  "hold_reason": null,
+  "status": "held",
+  "hold_reason": "replaced by 2026-12-29-real-dog-fireworks (Dhruv, see Monday review thread)",
   "hook": "न्यू ईयर के पटाखों से पहले ये तैयारी कीजिए।",
   "top5": false,
   "thumb_offset_ms": 1360,
@@ -4349,5 +4349,35 @@
   "maker": "thread",
   "critique": "independent review in kit/critique.md. Dhruv 27 Dec 13:36 IST: 'post these instantly and test them instead of what we had in plan today'",
   "asks_fixed": "'For whoever' dedication and open first comment"
+ },
+ {
+  "id": "2026-12-29-real-dog-fireworks",
+  "slot": "2026-12-29T19:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2026-12-29-real-dog-fireworks/reel.mp4"
+  ],
+  "caption": "Aapki party. Uska dar.\n\nFive things that help a dog through New Year fireworks.\n\n1. Walk your dog in daylight, before the noise begins (RSPCA).\n2. Close the windows and curtains. It muffles the sound (RSPCA).\n3. If your dog hides, let them. They're looking for a safe place, so don't pull them out (RSPCA).\n4. Don't shout at a scared dog. Sit close and stay calm (RSPCA).\n5. Put a tag with a name and your phone number on the collar. Scared pets can bolt (ASPCA).\n\nIf your dog gets very scared every year, talk to your vet now and not on the 31st.\n\nSave this before the 31st.\n\nFor whoever's dog goes under the bed at the first patakha.\n\nPawVeda note: Meds, vaccines, vet visits, weight, lab reports, insurance, allergies and conditions live in one record.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one.\n\nSources: RSPCA (keeping pets safe during fireworks); ASPCA (fireworks safety and ID tags).\nReal animals, filmed for real: stock footage from Pexels. No AI images and no AI voice. Music is original.\n\n#dogsofindia #dogparents #newyear2027 #fireworks #dogcare",
+  "alt": [],
+  "first_comment": "Patakhe shuru hote hi aapka dog kahan chhupta hai?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "hook": "Aapki party. Uska dar.",
+  "top5": false,
+  "thumb_offset_ms": 2600,
+  "duration_s": 31.2,
+  "lane": "health",
+  "topic": "fireworks",
+  "collaborators": [],
+  "ai_generated": false,
+  "source_folder": "real-jan/fireworks",
+  "made": "2026-12-28",
+  "format_note": "Eight real clips, no voice, five tips in Hinglish; takes the slot of the flat-cartoon fireworks reel",
+  "shape": "real-footage-no-voice",
+  "test": "real animals, no voice vs Hindi mistake guides",
+  "origin": "monday-review",
+  "maker": "thread",
+  "critique": "independent review in kit/critique.md"
  }
 ]

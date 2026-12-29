@@ -49,7 +49,7 @@ def build(e):
             raise GraphError(f"media not reachable yet: {urls[f]}")
     media_url = urls.__getitem__
     if kind == "image":
-        body = {"image_url": media_url(files[0]), "caption": e["caption"], "is_ai_generated": True}
+        body = {"image_url": media_url(files[0]), "caption": e["caption"], "is_ai_generated": e.get("ai_generated", True)}
         if e.get("alt"):
             body["alt_text"] = e["alt"][0][:1000]
         cid = graph("POST", f"{IG_ID}/media", json_body=body)["id"]
@@ -75,12 +75,12 @@ def build(e):
             wait_ready(k, "carousel item")
         cid = graph("POST", f"{IG_ID}/media", json_body={
             "media_type": "CAROUSEL", "children": ",".join(kids),
-            "caption": e["caption"], "is_ai_generated": True})["id"]
+            "caption": e["caption"], "is_ai_generated": e.get("ai_generated", True)})["id"]
         wait_ready(cid, "carousel")
         return cid
     if kind in ("reel", "story_video"):
         body = {"media_type": "REELS" if kind == "reel" else "STORIES",
-                "video_url": media_url(files[0]), "is_ai_generated": True}
+                "video_url": media_url(files[0]), "is_ai_generated": e.get("ai_generated", True)}
         if kind == "reel":
             body["caption"] = e["caption"]
             if e.get("trial"):
