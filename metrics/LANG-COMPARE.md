@@ -4,14 +4,14 @@ Readings nearest 48 hours after each post. Complete pairs: 6.
 
 | Median at 48 h | Views | Reach | Avg watch (s) | Skip % | Likes | Comments | Shares | Saves |
 |---|---|---|---|---|---|---|---|---|
-| Hindi | 378.0 | 337.0 | 6.0 | 46.9 | 2.5 | 1.0 | 1.0 | 1.5 |
+| Hindi | 473 | 422 | 6.4 | 46.3 | 3 | 1 | 1 | 2 |
 | English | 112.5 | 104.5 | 4.4 | 65.8 | 0.5 | 1.0 | 0.0 | 0.0 |
 
 | Topic | Lang | Views | Reach | Avg watch (s) | Skip % | Likes | Comments | Shares | Saves |
 |---|---|---|---|---|---|---|---|---|---|
 | cat-cat-myths-blender | hi | 1777 | 1545 | 17.1 | 39.2 | 51 | 1 | 23 | 4 |
 | cat-cat-myths-blender | en | not posted |  |  |  |  |  |  |  |
-| cat-cat-myths-canva | hi | 3370 | 2929 | 16.8 | 42.2 | 86 | 1 | 65 | 18 |
+| cat-cat-myths-canva | hi | 3686 | 3201 | 16.9 | 41.9 | 100 | 1 | 70 | 20 |
 | cat-cat-myths-canva | en | not posted |  |  |  |  |  |  |  |
 | cat-cat-winter-guide | hi | 35900 | 31847 | 28.1 | 33.6 | 1288 | 11 | 872 | 286 |
 | cat-cat-winter-guide | en | not posted |  |  |  |  |  |  |  |
@@ -27,7 +27,7 @@ Readings nearest 48 hours after each post. Complete pairs: 6.
 | cat-panting | en | not posted |  |  |  |  |  |  |  |
 | cat-tinsel-v2 | hi | 189 | 178 | 5.3 | 40.6 | 0 | 1 | 0 | 2 |
 | cat-tinsel-v2 | en | 135 | 122 | 4.7 | 47.6 | 1 | 1 | 0 | 0 |
-| dog-alcohol | hi | 467 | 415 | 3.8 | 67.7 | 2 | 1 | 0 | 1 |
+| dog-alcohol | hi | 473 | 422 | 3.8 | 67.9 | 2 | 1 | 0 | 1 |
 | dog-alcohol | en | not posted |  |  |  |  |  |  |  |
 | dog-chocolate | hi | 115 | 108 | 2.5 | 68.8 | 0 | 1 | 0 | 0 |
 | dog-chocolate | en | 107 | 105 | 3.3 | 67 | 3 | 1 | 0 | 0 |
@@ -35,6 +35,8 @@ Readings nearest 48 hours after each post. Complete pairs: 6.
 | dog-dog-bath-guide | en | not posted |  |  |  |  |  |  |  |
 | dog-dog-food-guide | hi | 3379 | 3014 | 19.9 | 37.1 | 72 | 1 | 64 | 32 |
 | dog-dog-food-guide | en | not posted |  |  |  |  |  |  |  |
+| dog-dog-myths-blender | hi | 3233 | 2827 | 17.4 | 44 | 62 | 1 | 21 | 16 |
+| dog-dog-myths-blender | en | not posted |  |  |  |  |  |  |  |
 | dog-plum-cake | hi | 111 | 101 | 3.6 | 67 | 0 | 1 | 0 | 0 |
 | dog-plum-cake | en | 37 | 36 | 4.3 | 66.7 | 0 | 1 | 0 | 0 |
 | dog-poinsettia-v2 | hi | 113 | 105 | 4.6 | 60.4 | 0 | 1 | 0 | 0 |
@@ -43,9 +45,9 @@ Readings nearest 48 hours after each post. Complete pairs: 6.
 | dog-puppy-setup-3d-v2 | en | not posted |  |  |  |  |  |  |  |
 | dog-raw-dough-v2 | hi | 111 | 105 | 4.5 | 54.4 | 0 | 1 | 0 | 0 |
 | dog-raw-dough-v2 | en | not posted |  |  |  |  |  |  |  |
-| dog-toxic-foods-dog-blender | hi | 1925 | 1718 | 14.7 | 43.7 | 15 | 1 | 36 | 7 |
+| dog-toxic-foods-dog-blender | hi | 2437 | 2175 | 14.1 | 46.3 | 16 | 1 | 46 | 9 |
 | dog-toxic-foods-dog-blender | en | not posted |  |  |  |  |  |  |  |
-| dog-toxic-foods-dog-canva | hi | 1614 | 1436 | 19.3 | 45.6 | 25 | 1 | 20 | 15 |
+| dog-toxic-foods-dog-canva | hi | 1627 | 1446 | 19.3 | 45.5 | 25 | 1 | 20 | 14 |
 | dog-toxic-foods-dog-canva | en | not posted |  |  |  |  |  |  |  |
 | dog-winter-dog-canva | hi | 2417 | 2191 | 19.4 | 39.3 | 75 | 3 | 26 | 13 |
 | dog-winter-dog-canva | en | not posted |  |  |  |  |  |  |  |

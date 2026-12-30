@@ -3,14 +3,14 @@
  "pairs_complete": 6,
  "median_at_48h": {
   "hi": {
-   "views": 378.0,
-   "reach": 337.0,
-   "ig_reels_avg_watch_time": 6.0,
-   "reels_skip_rate": 46.9,
-   "likes": 2.5,
-   "comments": 1.0,
-   "shares": 1.0,
-   "saved": 1.5
+   "views": 473,
+   "reach": 422,
+   "ig_reels_avg_watch_time": 6.4,
+   "reels_skip_rate": 46.3,
+   "likes": 3,
+   "comments": 1,
+   "shares": 1,
+   "saved": 2
   },
   "en": {
    "views": 112.5,
@@ -41,10 +41,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 88,
-     "reach": 76,
-     "ig_reels_avg_watch_time": 4.6,
-     "reels_skip_rate": 71.8,
+     "views": 89,
+     "reach": 77,
+     "ig_reels_avg_watch_time": 4.5,
+     "reels_skip_rate": 72.2,
      "likes": 1,
      "comments": 1,
      "shares": 0,
@@ -69,10 +69,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 115,
-     "reach": 102,
+     "views": 116,
+     "reach": 103,
      "ig_reels_avg_watch_time": 3.6,
-     "reels_skip_rate": 67.6,
+     "reels_skip_rate": 67.9,
      "likes": 0,
      "comments": 1,
      "shares": 0,
@@ -95,10 +95,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 41,
-     "reach": 39,
-     "ig_reels_avg_watch_time": 3.9,
-     "reels_skip_rate": 70,
+     "views": 43,
+     "reach": 40,
+     "ig_reels_avg_watch_time": 3.8,
+     "reels_skip_rate": 71.4,
      "likes": 0,
      "comments": 1,
      "shares": 0,
@@ -123,10 +123,10 @@
      "saved": 2
     },
     "newest": {
-     "views": 204,
-     "reach": 188,
+     "views": 205,
+     "reach": 189,
      "ig_reels_avg_watch_time": 5.3,
-     "reels_skip_rate": 40.3,
+     "reels_skip_rate": 40.6,
      "likes": 0,
      "comments": 1,
      "shares": 0,
@@ -149,10 +149,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 145,
-     "reach": 131,
-     "ig_reels_avg_watch_time": 4.5,
-     "reels_skip_rate": 51.1,
+     "views": 147,
+     "reach": 133,
+     "ig_reels_avg_watch_time": 4.4,
+     "reels_skip_rate": 51.9,
      "likes": 1,
      "comments": 1,
      "shares": 0,
@@ -177,10 +177,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 132,
-     "reach": 124,
+     "views": 133,
+     "reach": 125,
      "ig_reels_avg_watch_time": 5.1,
-     "reels_skip_rate": 66.9,
+     "reels_skip_rate": 67.2,
      "likes": 2,
      "comments": 1,
      "shares": 1,
@@ -203,10 +203,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 115,
-     "reach": 109,
+     "views": 116,
+     "reach": 110,
      "ig_reels_avg_watch_time": 4.5,
-     "reels_skip_rate": 66.4,
+     "reels_skip_rate": 66.7,
      "likes": 0,
      "comments": 1,
      "shares": 0,
@@ -231,10 +231,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 119,
-     "reach": 111,
+     "views": 120,
+     "reach": 112,
      "ig_reels_avg_watch_time": 2.7,
-     "reels_skip_rate": 67.9,
+     "reels_skip_rate": 68.1,
      "likes": 0,
      "comments": 1,
      "shares": 0,
@@ -257,10 +257,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 116,
-     "reach": 111,
+     "views": 119,
+     "reach": 114,
      "ig_reels_avg_watch_time": 3.2,
-     "reels_skip_rate": 68.8,
+     "reels_skip_rate": 69.6,
      "likes": 3,
      "comments": 1,
      "shares": 0,
@@ -285,10 +285,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 121,
-     "reach": 110,
+     "views": 122,
+     "reach": 111,
      "ig_reels_avg_watch_time": 4.5,
-     "reels_skip_rate": 60.4,
+     "reels_skip_rate": 60.7,
      "likes": 0,
      "comments": 1,
      "shares": 0,
@@ -311,10 +311,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 129,
-     "reach": 114,
-     "ig_reels_avg_watch_time": 3.7,
-     "reels_skip_rate": 68.1,
+     "views": 133,
+     "reach": 117,
+     "ig_reels_avg_watch_time": 3.6,
+     "reels_skip_rate": 69.2,
      "likes": 0,
      "comments": 1,
      "shares": 0,
@@ -339,10 +339,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 127,
-     "reach": 113,
+     "views": 128,
+     "reach": 114,
      "ig_reels_avg_watch_time": 4.1,
-     "reels_skip_rate": 55.7,
+     "reels_skip_rate": 56,
      "likes": 2,
      "comments": 1,
      "shares": 0,
@@ -365,14 +365,14 @@
      "saved": 0
     },
     "newest": {
-     "views": 124,
-     "reach": 118,
-     "ig_reels_avg_watch_time": 4.5,
-     "reels_skip_rate": 60.2,
-     "likes": 1,
+     "views": 129,
+     "reach": 123,
+     "ig_reels_avg_watch_time": 4.4,
+     "reels_skip_rate": 61,
+     "likes": 2,
      "comments": 1,
      "shares": 1,
-     "saved": 0
+     "saved": 1
     }
    }
   },
@@ -393,10 +393,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 294,
-     "reach": 263,
+     "views": 295,
+     "reach": 264,
      "ig_reels_avg_watch_time": 6.2,
-     "reels_skip_rate": 48.7,
+     "reels_skip_rate": 48.5,
      "likes": 2,
      "comments": 1,
      "shares": 0,
@@ -421,10 +421,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 116,
-     "reach": 106,
-     "ig_reels_avg_watch_time": 5.4,
-     "reels_skip_rate": 61.7,
+     "views": 117,
+     "reach": 107,
+     "ig_reels_avg_watch_time": 5.3,
+     "reels_skip_rate": 62,
      "likes": 3,
      "comments": 1,
      "shares": 1,
@@ -449,10 +449,10 @@
      "saved": 0
     },
     "newest": {
-     "views": 115,
-     "reach": 111,
-     "ig_reels_avg_watch_time": 4.3,
-     "reels_skip_rate": 56.1,
+     "views": 116,
+     "reach": 112,
+     "ig_reels_avg_watch_time": 4.2,
+     "reels_skip_rate": 56.5,
      "likes": 0,
      "comments": 1,
      "shares": 0,
@@ -477,14 +477,14 @@
      "saved": 4
     },
     "newest": {
-     "views": 1312,
-     "reach": 1147,
+     "views": 1318,
+     "reach": 1155,
      "ig_reels_avg_watch_time": 31.0,
      "reels_skip_rate": 37.4,
      "likes": 21,
      "comments": 1,
      "shares": 6,
-     "saved": 4
+     "saved": 5
     }
    }
   },
@@ -505,10 +505,10 @@
      "saved": 13
     },
     "newest": {
-     "views": 2481,
-     "reach": 2251,
+     "views": 2493,
+     "reach": 2263,
      "ig_reels_avg_watch_time": 19.3,
-     "reels_skip_rate": 39.6,
+     "reels_skip_rate": 39.5,
      "likes": 78,
      "comments": 3,
      "shares": 27,
@@ -533,11 +533,11 @@
      "saved": 32
     },
     "newest": {
-     "views": 3470,
-     "reach": 3103,
-     "ig_reels_avg_watch_time": 19.9,
-     "reels_skip_rate": 37.2,
-     "likes": 76,
+     "views": 3539,
+     "reach": 3159,
+     "ig_reels_avg_watch_time": 19.8,
+     "reels_skip_rate": 37.3,
+     "likes": 79,
      "comments": 1,
      "shares": 66,
      "saved": 32
@@ -561,14 +561,14 @@
      "saved": 60
     },
     "newest": {
-     "views": 9549,
-     "reach": 8123,
-     "ig_reels_avg_watch_time": 20.9,
-     "reels_skip_rate": 44.4,
-     "likes": 226,
+     "views": 10010,
+     "reach": 8616,
+     "ig_reels_avg_watch_time": 21.3,
+     "reels_skip_rate": 43.7,
+     "likes": 232,
      "comments": 3,
-     "shares": 164,
-     "saved": 60
+     "shares": 177,
+     "saved": 61
     }
    }
   },
@@ -589,14 +589,14 @@
      "saved": 286
     },
     "newest": {
-     "views": 35900,
-     "reach": 31847,
-     "ig_reels_avg_watch_time": 28.1,
-     "reels_skip_rate": 33.6,
-     "likes": 1288,
+     "views": 38794,
+     "reach": 34398,
+     "ig_reels_avg_watch_time": 28.0,
+     "reels_skip_rate": 33.5,
+     "likes": 1354,
      "comments": 11,
-     "shares": 872,
-     "saved": 286
+     "shares": 971,
+     "saved": 307
     }
    }
   },
@@ -617,14 +617,14 @@
      "saved": 4
     },
     "newest": {
-     "views": 1777,
-     "reach": 1545,
+     "views": 1805,
+     "reach": 1565,
      "ig_reels_avg_watch_time": 17.1,
-     "reels_skip_rate": 39.2,
-     "likes": 51,
+     "reels_skip_rate": 39.3,
+     "likes": 52,
      "comments": 1,
      "shares": 23,
-     "saved": 4
+     "saved": 5
     }
    }
   },
@@ -633,22 +633,22 @@
     "id": "2026-12-28-hi-dog-alcohol",
     "published_at": "2026-12-28T13:30:52.218727+00:00",
     "permalink": "https://www.instagram.com/reel/DhfnV3zFRYi/",
-    "hours_at_48h_read": 34,
+    "hours_at_48h_read": 58,
     "at_48h": {
-     "views": 467,
-     "reach": 415,
+     "views": 473,
+     "reach": 422,
      "ig_reels_avg_watch_time": 3.8,
-     "reels_skip_rate": 67.7,
+     "reels_skip_rate": 67.9,
      "likes": 2,
      "comments": 1,
      "shares": 0,
      "saved": 1
     },
     "newest": {
-     "views": 467,
-     "reach": 415,
+     "views": 473,
+     "reach": 422,
      "ig_reels_avg_watch_time": 3.8,
-     "reels_skip_rate": 67.7,
+     "reels_skip_rate": 67.9,
      "likes": 2,
      "comments": 1,
      "shares": 0,
@@ -661,26 +661,26 @@
     "id": "2026-12-28-hi-dog-toxic-foods-dog-canva",
     "published_at": "2026-12-28T16:30:50.227546+00:00",
     "permalink": "https://www.instagram.com/reel/Dhf7-DLC9OE/",
-    "hours_at_48h_read": 31,
+    "hours_at_48h_read": 55,
     "at_48h": {
-     "views": 1614,
-     "reach": 1436,
+     "views": 1627,
+     "reach": 1446,
      "ig_reels_avg_watch_time": 19.3,
-     "reels_skip_rate": 45.6,
+     "reels_skip_rate": 45.5,
      "likes": 25,
      "comments": 1,
      "shares": 20,
-     "saved": 15
+     "saved": 14
     },
     "newest": {
-     "views": 1614,
-     "reach": 1436,
+     "views": 1627,
+     "reach": 1446,
      "ig_reels_avg_watch_time": 19.3,
-     "reels_skip_rate": 45.6,
+     "reels_skip_rate": 45.5,
      "likes": 25,
      "comments": 1,
      "shares": 20,
-     "saved": 15
+     "saved": 14
     }
    }
   },
@@ -689,26 +689,26 @@
     "id": "2026-12-29-hi-cat-cat-myths-canva",
     "published_at": "2026-12-29T07:30:47.231367+00:00",
     "permalink": "https://www.instagram.com/reel/Dhhi70AqYGP/",
-    "hours_at_48h_read": 16,
+    "hours_at_48h_read": 40,
     "at_48h": {
-     "views": 3370,
-     "reach": 2929,
-     "ig_reels_avg_watch_time": 16.8,
-     "reels_skip_rate": 42.2,
-     "likes": 86,
+     "views": 3686,
+     "reach": 3201,
+     "ig_reels_avg_watch_time": 16.9,
+     "reels_skip_rate": 41.9,
+     "likes": 100,
      "comments": 1,
-     "shares": 65,
-     "saved": 18
+     "shares": 70,
+     "saved": 20
     },
     "newest": {
-     "views": 3370,
-     "reach": 2929,
-     "ig_reels_avg_watch_time": 16.8,
-     "reels_skip_rate": 42.2,
-     "likes": 86,
+     "views": 3686,
+     "reach": 3201,
+     "ig_reels_avg_watch_time": 16.9,
+     "reels_skip_rate": 41.9,
+     "likes": 100,
      "comments": 1,
-     "shares": 65,
-     "saved": 18
+     "shares": 70,
+     "saved": 20
     }
    }
   },
@@ -717,26 +717,54 @@
     "id": "2026-12-29-hi-dog-toxic-foods-dog-blender",
     "published_at": "2026-12-29T16:30:50.883786+00:00",
     "permalink": "https://www.instagram.com/reel/DhigvPPhk2P/",
-    "hours_at_48h_read": 7,
+    "hours_at_48h_read": 31,
     "at_48h": {
-     "views": 1925,
-     "reach": 1718,
-     "ig_reels_avg_watch_time": 14.7,
-     "reels_skip_rate": 43.7,
-     "likes": 15,
+     "views": 2437,
+     "reach": 2175,
+     "ig_reels_avg_watch_time": 14.1,
+     "reels_skip_rate": 46.3,
+     "likes": 16,
      "comments": 1,
-     "shares": 36,
-     "saved": 7
+     "shares": 46,
+     "saved": 9
     },
     "newest": {
-     "views": 1925,
-     "reach": 1718,
-     "ig_reels_avg_watch_time": 14.7,
-     "reels_skip_rate": 43.7,
-     "likes": 15,
+     "views": 2437,
+     "reach": 2175,
+     "ig_reels_avg_watch_time": 14.1,
+     "reels_skip_rate": 46.3,
+     "likes": 16,
      "comments": 1,
-     "shares": 36,
-     "saved": 7
+     "shares": 46,
+     "saved": 9
+    }
+   }
+  },
+  "dog-dog-myths-blender": {
+   "hi": {
+    "id": "2026-12-30-hi-dog-dog-myths-blender",
+    "published_at": "2026-12-30T07:31:05.589558+00:00",
+    "permalink": "https://www.instagram.com/reel/DhkHwqlOVMF/",
+    "hours_at_48h_read": 16,
+    "at_48h": {
+     "views": 3233,
+     "reach": 2827,
+     "ig_reels_avg_watch_time": 17.4,
+     "reels_skip_rate": 44,
+     "likes": 62,
+     "comments": 1,
+     "shares": 21,
+     "saved": 16
+    },
+    "newest": {
+     "views": 3233,
+     "reach": 2827,
+     "ig_reels_avg_watch_time": 17.4,
+     "reels_skip_rate": 44,
+     "likes": 62,
+     "comments": 1,
+     "shares": 21,
+     "saved": 16
     }
    }
   }
