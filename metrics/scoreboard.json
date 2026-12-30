@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-29T23:56:24.107314+00:00",
+ "built_at": "2026-12-30T03:04:50.390692+00:00",
  "today_ist": "2026-12-30",
  "followers": 122,
  "totals": {
@@ -300,7 +300,7 @@
   "missing_snapshot_days": [
    "2026-12-03"
   ],
-  "reels_14d_logged": 22,
+  "reels_14d_logged": 25,
   "reels_14d_with_prediction": 11,
   "stories_logged": 25,
   "stories_with_any_number": 0,
