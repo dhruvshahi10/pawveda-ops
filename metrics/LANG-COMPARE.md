@@ -4,7 +4,7 @@ Readings nearest 48 hours after each post. Complete pairs: 6.
 
 | Median at 48 h | Views | Reach | Avg watch (s) | Skip % | Likes | Comments | Shares | Saves |
 |---|---|---|---|---|---|---|---|---|
-| Hindi | 473 | 422 | 6.4 | 46.3 | 3 | 1 | 1 | 2 |
+| Hindi | 876.0 | 773.0 | 10.2 | 45.9 | 9.5 | 1.0 | 2.5 | 3.0 |
 | English | 112.5 | 104.5 | 4.4 | 65.8 | 0.5 | 1.0 | 0.0 | 0.0 |
 
 | Topic | Lang | Views | Reach | Avg watch (s) | Skip % | Likes | Comments | Shares | Saves |
@@ -35,8 +35,10 @@ Readings nearest 48 hours after each post. Complete pairs: 6.
 | dog-dog-bath-guide | en | not posted |  |  |  |  |  |  |  |
 | dog-dog-food-guide | hi | 3379 | 3014 | 19.9 | 37.1 | 72 | 1 | 64 | 32 |
 | dog-dog-food-guide | en | not posted |  |  |  |  |  |  |  |
-| dog-dog-myths-blender | hi | 3233 | 2827 | 17.4 | 44 | 62 | 1 | 21 | 16 |
+| dog-dog-myths-blender | hi | 3475 | 3045 | 17.5 | 43.6 | 71 | 1 | 22 | 16 |
 | dog-dog-myths-blender | en | not posted |  |  |  |  |  |  |  |
+| dog-dog-myths-canva | hi | 3275 | 2965 | 17.5 | 45.1 | 49 | 1 | 4 | 15 |
+| dog-dog-myths-canva | en | not posted |  |  |  |  |  |  |  |
 | dog-plum-cake | hi | 111 | 101 | 3.6 | 67 | 0 | 1 | 0 | 0 |
 | dog-plum-cake | en | 37 | 36 | 4.3 | 66.7 | 0 | 1 | 0 | 0 |
 | dog-poinsettia-v2 | hi | 113 | 105 | 4.6 | 60.4 | 0 | 1 | 0 | 0 |
@@ -45,7 +47,7 @@ Readings nearest 48 hours after each post. Complete pairs: 6.
 | dog-puppy-setup-3d-v2 | en | not posted |  |  |  |  |  |  |  |
 | dog-raw-dough-v2 | hi | 111 | 105 | 4.5 | 54.4 | 0 | 1 | 0 | 0 |
 | dog-raw-dough-v2 | en | not posted |  |  |  |  |  |  |  |
-| dog-toxic-foods-dog-blender | hi | 2437 | 2175 | 14.1 | 46.3 | 16 | 1 | 46 | 9 |
+| dog-toxic-foods-dog-blender | hi | 2444 | 2181 | 14.1 | 46.3 | 16 | 1 | 46 | 9 |
 | dog-toxic-foods-dog-blender | en | not posted |  |  |  |  |  |  |  |
 | dog-toxic-foods-dog-canva | hi | 1627 | 1446 | 19.3 | 45.5 | 25 | 1 | 20 | 14 |
 | dog-toxic-foods-dog-canva | en | not posted |  |  |  |  |  |  |  |
