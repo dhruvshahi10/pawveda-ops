@@ -84,7 +84,7 @@ Last 14 reels, verdict by band (copy these into the learning log; do not re-judg
 
 **Sends per 1,000 reach, all posts:** 17.87 (Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral).
 
-**Measurement health:** 125 of 133 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 11 of 25; stories with any number 0 of 25 logged (read from the API since 7 Dec: 24, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 1.67. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
+**Measurement health:** 125 of 133 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 11 of 28; stories with any number 0 of 35 logged (read from the API since 7 Dec: 24, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 1.67. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
 
 ## Beyond our own feed
 
