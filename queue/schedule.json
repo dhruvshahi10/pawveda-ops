@@ -4621,5 +4621,27 @@
   "source_folder": "funnel/v2",
   "made": "2026-12-29",
   "critique": "separate look and wording reviews, 29 Dec; last fixes checked by the maker only"
+ },
+ {
+  "id": "funnel-v2-g1-toli-invite",
+  "slot": "2027-01-01T20:00:00+05:30",
+  "kind": "story_video",
+  "media": [
+   "media/funnel-v2-g1-toli-invite/story.mp4"
+  ],
+  "caption": "",
+  "alt": [],
+  "first_comment": "",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "lane": "stories",
+  "shape": "story",
+  "ai_generated": false,
+  "maker": "thread",
+  "origin": "owner-request",
+  "source_folder": "funnel/v2",
+  "made": "2026-12-30",
+  "critique": "checked by the maker only"
  }
 ]
