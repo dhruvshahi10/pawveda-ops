@@ -4763,5 +4763,35 @@
   "maker": "thread",
   "critique": "independent picture and caption review PASS (1 Jan). Owner's yes 1 Jan 22:04 IST, main chat: 'Post it now'",
   "asks_fixed": "'For whoever' dedication and open first comment"
+ },
+ {
+  "id": "2027-01-04-hi-dog-dog-alone-guide",
+  "slot": "2027-01-04T19:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2027-01-04-hi-dog-dog-alone-guide/reel.mp4"
+  ],
+  "caption": "Kutta ghar par akela rehta hai? Ye 5 galtiyan mat kijiye.\nLeaving an adult dog at home, one mistake and one fix at a time.\n\n1. Eight hours alone on day one. A dog that isn't used to it could be at risk of separation anxiety (PDSA). Start with a few minutes and build up slowly (Blue Cross, RSPCA). About four hours at a stretch is the usual advice (RSPCA, PDSA). Out longer? Ask a neighbour or friend to look in (PDSA).\n2. Leaving without a walk. Give a calm walk with sniffing and a toilet stop (Dogs Trust), and be home half an hour before you go (RSPCA).\n3. Leaving nothing to do. A bored dog may find its own fun, like chewing the furniture (Blue Cross). Leave a safe toy filled with part of its daily food (RSPCA), and water always (Dogs Trust).\n4. Tying the dog up, or leaving it on the balcony. Dogs do jump from high places, often after a bird (Animal Medical Center, New York). Choose one comfortable room with the windows shut. Keep wires, medicines and the bin out of reach (Dogs Trust).\n5. Scolding when you return. That guilty face is a reaction to your anger (Blue Cross), not proof. In a small Barnard College study, scolding brought it out even in dogs that had obeyed. Stay calm, let your dog out, then clean up (RSPCA).\n\nIf your dog howls for long or hurts itself every time it is alone, talk to your vet (RSPCA). This guide is for adult dogs, not puppies.\n\nSave this, and practise two minutes today.\n\nFor whoever says \"bas do minute\" to the dog at the door.\n\nPawVeda note: Meds, vaccines, vet visits, weight, lab reports, insurance, allergies and conditions live in one record.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one.\n\nSources: RSPCA, PDSA, Blue Cross and Dogs Trust (time alone); Dogs Trust (safe home); Animal Welfare Board of India (tying); Animal Medical Center, New York (falls); Barnard College, Horowitz 2009 (guilty look).\nThe video is AI-generated (made with Canva AI). The Hindi voice is AI-generated. Music is original.\n\n#dogsofindia #dogcare #homealonedog #indiandogs #dogparents",
+  "alt": [],
+  "first_comment": "Aap ghar lautte hain to aapka dog aapka swaagat kaise karta hai?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "hook": "Kutta ghar par akela rehta hai? Ye 5 galtiyan mat kijiye.",
+  "top5": false,
+  "thumb_offset_ms": 1600,
+  "duration_s": 77.0,
+  "lane": "health",
+  "topic": "dog-alone",
+  "collaborators": [],
+  "source_folder": "guides-jan2/dog-alone",
+  "made": "2027-01-01",
+  "format_note": "Canva AI video clips (h3max), Hindi male AI voice (ElevenLabs v4 through Higgsfield), galti/sahi steps, vet-sourced",
+  "shape": "hindi-mistake-guide-canva",
+  "series": "series-hindi-30",
+  "origin": "dhruv-request",
+  "maker": "thread",
+  "critique": "independent picture and caption review PASS (30 Dec); recut to Hindi man 1 checked by the maker (1 Jan). Owner's yes 2 Jan 00:12 IST: 'Post it January 4, 7 PM'",
+  "asks_fixed": "'For whoever' dedication and open first comment"
  }
 ]
