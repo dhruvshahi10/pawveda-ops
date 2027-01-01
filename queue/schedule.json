@@ -4703,5 +4703,35 @@
   "origin": "monday-review",
   "maker": "thread",
   "critique": "independent review in kit/critique.md"
+ },
+ {
+  "id": "2027-01-02-hi-cat-cat-litter-guide",
+  "slot": "2027-01-02T22:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2027-01-02-hi-cat-cat-litter-guide/reel.mp4"
+  ],
+  "caption": "Billi ka litter box ghar mein hai? Ye 5 galtiyan mat kijiye.\nLitter box care for an indoor cat, one mistake and one fix at a time.\n\n1. A tray that is too small. Many standard trays are (International Cat Care). Pick one about one and a half times your cat's length, from the nose to the start of the tail (International Cat Care, AAFP/ISFM).\n2. Putting off the cleaning. Cats are less likely to use a soiled tray (International Cat Care). Scoop at least once a day (ASPCA). Twice is better (International Cat Care).\n3. A tray beside the washing machine. The noise can put a cat off using it (Cats Protection, ASPCA). Choose a quiet corner, away from food, that your cat can reach day and night (Cornell).\n4. Washing the tray with phenyl. Phenyl is usually a phenol type cleaner (Bureau of Indian Standards), and phenols are highly toxic to cats (Merck). Use hot water and mild unscented soap, then rinse and dry (ASPCA, International Cat Care). If your cat has licked or walked in phenyl, call your vet at once.\n5. Scolding a cat that goes outside the tray. It only adds fear and can make things worse (International Cat Care, Cornell). It may be a sign of illness (AVMA), so ask your vet first.\n\nA cat, especially a male, that keeps straining and passes no urine is an emergency. Go to a vet at once, even at night (International Cat Care, AVMA).\n\nSave this, and measure your cat's tray today.\n\nFor whoever is on scooping duty at home.\n\nPawVeda note: Meds, vaccines, vet visits, weight, lab reports, insurance, allergies and conditions live in one record.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one.\n\nSources: International Cat Care (litter trays, soiling, blocked urethra); AAFP/ISFM (house soiling); ASPCA (litter box problems); Cats Protection (behaviour); Blue Cross (cleaning the tray); Cornell Feline Health Center (house soiling); Merck Veterinary Manual (phenols); Bureau of Indian Standards (phenyl); AVMA (urinary disease).\nThe video is AI-generated (made with Canva AI). The Hindi voice is AI-generated. Music is original.\n\n#catsofindia #catcare #litterbox #indoorcat #catparents",
+  "alt": [],
+  "first_comment": "Aapki billi litter box use karne ke baad sabse mazedaar harkat kya karti hai?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "hook": "Billi ka litter box ghar mein hai? Ye 5 galtiyan mat kijiye.",
+  "top5": false,
+  "thumb_offset_ms": 4600,
+  "duration_s": 79.03,
+  "lane": "health",
+  "topic": "cat-litter",
+  "collaborators": [],
+  "source_folder": "guides-jan2/cat-litter",
+  "made": "2027-01-01",
+  "format_note": "Canva AI video clips (h3max), Hindi female AI voice (ElevenLabs v4 through Higgsfield), galti/sahi steps, vet-sourced",
+  "shape": "hindi-mistake-guide-canva",
+  "series": "series-hindi-30",
+  "origin": "dhruv-request",
+  "maker": "thread",
+  "critique": "independent picture and caption review PASS (30 Dec); paw shot, voice and caption timing since then checked by the maker. Owner's yes 1 Jan 21:57 IST: 'Post it at 10 PM' (asked: 2 Jan, 10 PM)",
+  "asks_fixed": "'For whoever' dedication and open first comment"
  }
 ]
