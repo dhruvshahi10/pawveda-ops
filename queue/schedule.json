@@ -4643,5 +4643,35 @@
   "source_folder": "funnel/v2",
   "made": "2026-12-30",
   "critique": "checked by the maker only"
+ },
+ {
+  "id": "2027-01-01-hi-dog-dog-walk-guide",
+  "slot": "2027-01-01T19:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2027-01-01-hi-dog-dog-walk-guide/reel.mp4"
+  ],
+  "caption": "Kutte ko walk par le jaate hain? Ye 5 galtiyan mat kijiye.\nCity walks with a dog, one mistake and one fix at a time.\n\n1. A loose leash near the road. One small fright is enough for even a well behaved dog to dash (PDSA). Keep the leash short near traffic (PDSA, VCA), and put your phone number on the collar tag (VCA).\n2. Jerking the leash. Hard pulling on a collar may injure the neck (VCA). If your dog pulls, use a body harness that fits well (VCA), and teach walking close with rewards (PDSA).\n3. The usual long walk on a bad smog day. Dirty air mainly affects a dog's heart and lungs, as it does ours (Cornell). Go out only for a short toilet trip (Cornell, US EPA) and play indoors. Pugs, puppies and old dogs feel it more (Cornell).\n4. Letting your dog eat bones off the road. Bones can choke a dog or break a tooth (PDSA). Teach one word at home, \"chhodo\", so you can stop it in time (PDSA).\n5. Rushing past every pole. Sniffing is how dogs catch up on the news, and it works the brain (Dogs Trust Ireland). On a clean air day, slow down and allow sniff breaks, within reason (AVMA).\n\nSwallowed something and now vomiting, dull or not eating? It could be a blockage (PDSA). Trouble breathing on a smog day? Go to a vet.\n\nSave this, and check the phone number on the tag before the next walk.\n\nFor whoever holds the leash at 6 in the morning.\n\nPawVeda note: Meds, vaccines, vet visits, weight, lab reports, insurance, allergies and conditions live in one record.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one.\n\nSources: PDSA (road safety, eating things on walks, exercise); VCA Animal Hospitals (walking safety, collars and harnesses); AVMA (walking your dog); Cornell Riney Canine Health Center (poor air quality); US EPA (smoke and pets); Dogs Trust Ireland (sniffing).\nThe video is AI-generated (made with Canva AI). The Hindi voice is AI-generated. Music is original.\n\n#dogsofindia #dogcare #dogwalking #indiandogs #dogparents",
+  "alt": [],
+  "first_comment": "Walk par aapka dog sabse zyada time kis jagah soonghne mein lagata hai?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "hook": "Kutte ko walk par le jaate hain? Ye 5 galtiyan mat kijiye.",
+  "top5": false,
+  "thumb_offset_ms": 1500,
+  "duration_s": 69.5,
+  "lane": "health",
+  "topic": "dog-walk",
+  "collaborators": [],
+  "source_folder": "guides-jan2/dog-walk",
+  "made": "2027-01-01",
+  "format_note": "Canva AI video clips (h3max), Hindi male AI voice (ElevenLabs v4 through Higgsfield), galti/sahi steps, vet-sourced",
+  "shape": "hindi-mistake-guide-canva",
+  "series": "series-hindi-30",
+  "origin": "dhruv-request",
+  "maker": "thread",
+  "critique": "independent picture and caption review PASS (29 Dec); voice and caption timing checked by the maker. Owner's yes 1 Jan 14:52 IST: 'Post it at 7 PM'",
+  "asks_fixed": "'For whoever' dedication and open first comment"
  }
 ]
