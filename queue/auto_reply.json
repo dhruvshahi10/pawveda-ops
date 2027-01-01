@@ -1,0 +1,10 @@
+{
+ "TOLI": {
+  "active": true,
+  "words": ["TOLI", "TOLLI", "टोली"],
+  "from": "2027-01-01T14:54:00+05:30",
+  "until": "2027-01-08T23:59:00+05:30",
+  "message": "Shukriya 🐾 Aap Toli ki list mein hain. Group khulte hi join link yahin bhejenge. (Auto reply)",
+  "approved": "owner, 1 Jan 2027: exactly this text, once to each person who messages TOLI"
+ }
+}

@@ -6,7 +6,8 @@ and a story reply arrives as a DM. Nothing read DMs, so no one knew whether the 
 This repo is PUBLIC, so it must never hold a private message, a username or a message id. This script only counts:
 how many conversations have a message from someone else newer than the last read. The count goes to
 state/dm_status.json and the nightly scoreboard; Dhruv reads and answers DMs in the Instagram app (health ones with the
-vet line, as `00` always-on rule 2 says). Nothing is ever sent from here.
+vet line, as `00` always-on rule 2 says). Nothing is ever sent from here. The one fixed reply to an advertised word
+(1 Jan 2027) is ops/auto_reply.py, which runs right after the count.
 
 If the token lacks the messaging permission, the read fails and the failure is recorded, so the gap is visible.
 """
@@ -52,4 +53,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        import auto_reply
+        auto_reply.main()

@@ -18,6 +18,7 @@ main() {
   local retry_s="${RETRY_S:-600}"      # an entry that stays overdue is retried this often, not every tick
   local settle_s="${SETTLE_S:-150}"    # least time between two publisher starts
   local recheck_s="${RECHECK_S:-30}"
+  local reply_s="${REPLY_S:-1800}"     # while queue/auto_reply.json is on, also start the publisher this often (1 Jan 2027)
   case "$parent" in ''|*[!0-9]*) parent=0 ;; esac
 
   # Yield to an older waiter that is still running (but not to the one that handed over to us,
@@ -35,11 +36,16 @@ main() {
   fi
   echo "waiter $me: on watch for $watch_s s (handover from: ${parent})"
 
-  local start=$SECONDS last_at=-100000 last_id="" action a b since
+  local start=$SECONDS last_at=-100000 last_id="" action a b since last_reply=-100000
   while [ $((SECONDS - start)) -lt "$watch_s" ]; do
+    if [ $((SECONDS - last_reply)) -ge "$reply_s" ] && [ $((SECONDS - last_at)) -ge "$settle_s" ] \
+       && python ops/auto_reply_on.py 2>/dev/null; then
+      if gh workflow run house.yml -R "$repo" --ref main; then echo "waiter: started a run for message replies"; fi
+      last_reply=$SECONDS
+    fi
     # Only the two data files are refreshed, so the code this run started with stays in place.
     if git fetch -q --depth 1 origin main 2>/dev/null; then
-      git checkout -q FETCH_HEAD -- queue/schedule.json state/published.json 2>/dev/null \
+      git checkout -q FETCH_HEAD -- queue/schedule.json state/published.json queue/auto_reply.json 2>/dev/null \
         || echo "waiter: could not refresh the queue files; using the last copy"
     else
       echo "waiter: fetch failed; using the last copy of the queue"
