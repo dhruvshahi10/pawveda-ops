@@ -4733,5 +4733,35 @@
   "maker": "thread",
   "critique": "independent picture and caption review PASS (30 Dec); paw shot, voice and caption timing since then checked by the maker. Owner's yes 1 Jan 21:57 IST: 'Post it at 10 PM' (asked: 2 Jan, 10 PM)",
   "asks_fixed": "'For whoever' dedication and open first comment"
+ },
+ {
+  "id": "2027-01-01-hi-dog-dog-ticks-guide",
+  "slot": "2027-01-01T22:05:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2027-01-01-hi-dog-dog-ticks-guide/reel.mp4"
+  ],
+  "caption": "Kutte par kilni mili? Ye 5 galtiyan mat kijiye.\nTicks on a dog at home, one mistake and one fix at a time.\n\n1. Checking only the back. Ticks like the head, ears, armpits and groin (PDSA). Every day, feel the ears, under the collar, between the toes, under the legs and around the tail (CDC).\n2. Pinching or crushing it with your fingers. Squeezing can push blood back into your dog and raise the risk of infection (Blue Cross). Wear gloves (VCA), grip it right at the skin with fine tweezers (MSD Vet Manual) or a tick tool (PDSA), and take it out slowly, without a jerk (CAPC, VCA).\n3. Matchstick, oil or nail polish. These are not a reliable, quick or safe way to remove a tick (VCA). Skip them (Blue Cross, MSD Vet Manual). Not sure you can do it? Let your vet take it out.\n4. Using a dog's tick medicine on a cat. Some are highly toxic to cats, even in small amounts (PDSA). Use only what your vet recommends for that animal (VCA).\n5. Treating the dog and forgetting the house. The brown dog tick spends 90 to 95% of its life off the dog, in places where dogs live (Oklahoma State). Wash bedding hot and vacuum corners and cracks, more than once.\n\nThese ticks can infest homes in any month (CAPC), so ask your vet before stopping tick prevention in winter.\n\nFever (VCA), low energy (MSD Vet Manual) or pale gums (PetMD) after a tick? See your vet the same day. Early treatment usually goes better (VCA).\n\nSave this, and check between the toes tonight.\n\nFor whoever gets handed the torch when a tick is found.\n\nPawVeda note: Meds, vaccines, vet visits, weight, lab reports, insurance, allergies and conditions live in one record.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one.\n\nSources: CDC, RSPCA (tick checks); PDSA, AVMA (ticks, permethrin and cats); Blue Cross (ticks); VCA (tick removal, ehrlichiosis, amitraz); MSD Vet Manual (tick removal); CAPC (ticks); Oklahoma State University authors in Today's Veterinary Practice (home infestations); PetMD (babesiosis).\nThe video is AI-generated (made with Canva AI). The Hindi voice is AI-generated. Music is original.\n\n#dogsofindia #dogcare #dogticks #indiandogs #dogparents",
+  "alt": [],
+  "first_comment": "Kilni check karte waqt aapka dog kya drama karta hai?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "hook": "Kutte par kilni mili? Ye 5 galtiyan mat kijiye.",
+  "top5": false,
+  "thumb_offset_ms": 1000,
+  "duration_s": 77.27,
+  "lane": "health",
+  "topic": "dog-ticks",
+  "collaborators": [],
+  "source_folder": "guides-jan2/dog-ticks",
+  "made": "2027-01-01",
+  "format_note": "Canva AI video clips (h3max), Hindi male AI voice (ElevenLabs v4 through Higgsfield), galti/sahi steps, vet-sourced",
+  "shape": "hindi-mistake-guide-canva",
+  "series": "series-hindi-30",
+  "origin": "dhruv-request",
+  "maker": "thread",
+  "critique": "independent picture and caption review PASS (1 Jan). Owner's yes 1 Jan 22:04 IST, main chat: 'Post it now'",
+  "asks_fixed": "'For whoever' dedication and open first comment"
  }
 ]
