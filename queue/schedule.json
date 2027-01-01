@@ -4719,7 +4719,7 @@
   "hold_reason": null,
   "hook": "Billi ka litter box ghar mein hai? Ye 5 galtiyan mat kijiye.",
   "top5": false,
-  "thumb_offset_ms": 4600,
+  "thumb_offset_ms": 5300,
   "duration_s": 79.03,
   "lane": "health",
   "topic": "cat-litter",
