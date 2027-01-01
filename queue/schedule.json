@@ -4673,5 +4673,35 @@
   "maker": "thread",
   "critique": "independent picture and caption review PASS (29 Dec); voice and caption timing checked by the maker. Owner's yes 1 Jan 14:52 IST: 'Post it at 7 PM'",
   "asks_fixed": "'For whoever' dedication and open first comment"
+ },
+ {
+  "id": "2027-01-03-real-cat-signals",
+  "slot": "2027-01-03T13:00:00+05:30",
+  "kind": "reel",
+  "media": [
+   "media/2027-01-03-real-cat-signals/reel.mp4"
+  ],
+  "caption": "Billi bolti hai. Bas Hindi mein nahi.\n\nWhat your cat is saying, with subtitles.\n\n1. Tail straight up, walking to you: happy to see you (Cats Protection).\n2. A slow blink: a good sign that your cat likes you. Blink back slowly (Cats Protection).\n3. Showing the tummy: trust, but not a request for a rub. Go for the chin and ears (RSPCA).\n4. Rubbing a cheek on you: putting their own scent on you (Cats Protection).\n5. Tail lashing: annoyed. Give them a break (University of Edinburgh vet school).\n6. Suddenly hiding or going quiet: a sick cat may do this (VCA). Talk to your vet.\n\nOne sign alone isn't proof. Look at the whole cat and what's happening around them.\n\nSave this for the next conversation.\n\nFor whoever talks to their cat all day.\n\nPawVeda note: Meds, vaccines, vet visits, weight, lab reports, insurance, allergies and conditions live in one record.\n\nPawVeda helps you decide when to see a vet. It doesn't replace one.\n\nSources: Cats Protection (cat body language, signs your cat loves you, tummies); RSPCA (how to speak cat); University of Edinburgh (feline body language); VCA Animal Hospitals (signs of illness in cats).\nReal cats, filmed for real: stock footage from Pexels. The Hindi voice is AI-generated. Music is original.\n\n#catsofindia #catparents #catlanguage #catcare #indiancats",
+  "alt": [],
+  "first_comment": "Aaj aapki billi ne aapse kya kaha?",
+  "trial": false,
+  "status": "scheduled",
+  "hold_reason": null,
+  "hook": "Billi bolti hai. Bas Hindi mein nahi.",
+  "top5": false,
+  "thumb_offset_ms": 2600,
+  "duration_s": 48.0,
+  "lane": "health",
+  "topic": "signals",
+  "collaborators": [],
+  "ai_generated": true,
+  "source_folder": "real-jan/cat-bolti-voice",
+  "made": "2026-12-28",
+  "format_note": "Eight real clips with a Hindi AI narrator (voice 3), cat body language as film subtitles, 48 s",
+  "shape": "real-footage-hindi-voice",
+  "test": "real animals with voice vs Hindi mistake guides",
+  "origin": "monday-review",
+  "maker": "thread",
+  "critique": "independent review in kit/critique.md"
  }
 ]
