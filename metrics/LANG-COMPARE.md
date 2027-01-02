@@ -4,7 +4,7 @@ Readings nearest 48 hours after each post. Complete pairs: 6.
 
 | Median at 48 h | Views | Reach | Avg watch (s) | Skip % | Likes | Comments | Shares | Saves |
 |---|---|---|---|---|---|---|---|---|
-| Hindi | 876.0 | 773.0 | 10.2 | 45.9 | 9.5 | 1.0 | 2.5 | 3.0 |
+| Hindi | 976.5 | 859.0 | 15.5 | 45.9 | 18.0 | 1.0 | 5.0 | 4.0 |
 | English | 112.5 | 104.5 | 4.4 | 65.8 | 0.5 | 1.0 | 0.0 | 0.0 |
 
 | Topic | Lang | Views | Reach | Avg watch (s) | Skip % | Likes | Comments | Shares | Saves |
@@ -37,8 +37,12 @@ Readings nearest 48 hours after each post. Complete pairs: 6.
 | dog-dog-food-guide | en | not posted |  |  |  |  |  |  |  |
 | dog-dog-myths-blender | hi | 3475 | 3045 | 17.5 | 43.6 | 71 | 1 | 22 | 16 |
 | dog-dog-myths-blender | en | not posted |  |  |  |  |  |  |  |
-| dog-dog-myths-canva | hi | 3275 | 2965 | 17.5 | 45.1 | 49 | 1 | 4 | 15 |
+| dog-dog-myths-canva | hi | 3728 | 3340 | 17.6 | 45.1 | 58 | 1 | 4 | 17 |
 | dog-dog-myths-canva | en | not posted |  |  |  |  |  |  |  |
+| dog-dog-ticks-guide | hi | 2248 | 1943 | 27.9 | 30.5 | 39 | 1 | 29 | 15 |
+| dog-dog-ticks-guide | en | not posted |  |  |  |  |  |  |  |
+| dog-dog-walk-guide | hi | 674 | 594 | 20.4 | 47.6 | 20 | 1 | 10 | 4 |
+| dog-dog-walk-guide | en | not posted |  |  |  |  |  |  |  |
 | dog-plum-cake | hi | 111 | 101 | 3.6 | 67 | 0 | 1 | 0 | 0 |
 | dog-plum-cake | en | 37 | 36 | 4.3 | 66.7 | 0 | 1 | 0 | 0 |
 | dog-poinsettia-v2 | hi | 113 | 105 | 4.6 | 60.4 | 0 | 1 | 0 | 0 |

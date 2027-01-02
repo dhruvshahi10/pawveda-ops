@@ -1,4 +1,4 @@
-# PawVeda scoreboard, 2027-01-01
+# PawVeda scoreboard, 2027-01-02
 
 Built by `ops/scoreboard.py` from the repo's own files. Every post's newest reading from any snapshot;
 comments are **by people** (the publisher's own first comments are taken out).
@@ -19,7 +19,7 @@ Views per day, last 7 days: **10,049** (14 days: 5,130). At that rate the accoun
 | one reel past 100,000 views; 1,000 shares | 2026-12-15 | missed |
 | the bar | 2026-12-31 | missed |
 
-**Queue:** 2 unbroken day(s) with a reel queued from tomorrow (any post: 2); last reel queued 2027-01-03. A day with only a story is not a reach day.
+**Queue:** 2 unbroken day(s) with a reel queued from tomorrow (any post: 2); last reel queued 2027-01-04. A day with only a story is not a reach day.
 
 | Lane | Posts | Measured | Median reach | Max | Shares | Sends per 1,000 reach |
 |---|---|---|---|---|---|---|
@@ -28,17 +28,17 @@ Views per day, last 7 days: **10,049** (14 days: 5,130). At that rate the accoun
 | carousel/house | 5 | 5 | 1 | 2 | 0 | 0.0 |
 | image/fun | 4 | 4 | 3.0 | 4 | 0 | 0.0 |
 | image/house | 4 | 4 | 1.0 | 2 | 0 | 0.0 |
-| reel/health | 19 | 18 | 1300.5 | 34398 | 1427 | 22.92 |
+| reel/health | 21 | 18 | 1300.5 | 34398 | 1427 | 22.92 |
 | reel/house | 46 | 45 | 140 | 1183 | 3 | 0.2 |
 | reel/lofi | 7 | 7 | 114 | 121 | 0 | 0.0 |
 | reel/open-desk | 9 | 9 | 108 | 155 | 0 | 0.0 |
 | reel/thread | 11 | 11 | 110 | 125 | 3 | 2.7 |
 | story_video/house | 1 | 0 | None | None | 0 | None |
-| story_video/stories | 35 | 0 | None | None | 0 | None |
+| story_video/stories | 36 | 0 | None | None | 0 | None |
 
 | Shape (pass 8) | Posts | Median reach | Max | Reach 900+ |
 |---|---|---|---|---|
-| story | 36 | None | None | 0 |
+| story | 37 | None | None | 0 |
 | lane-dog-story | 23 | 291 | 1183 | 8 |
 | early-mixed | 12 | 109 | 191 | 0 |
 | feed-carousel | 11 | 2 | 10 | 0 |
@@ -48,9 +48,9 @@ Views per day, last 7 days: **10,049** (14 days: 5,130). At that rate the accoun
 | lofi | 7 | 114 | 121 | 0 |
 | hindi-animated | 6 | 109.5 | 125 | 0 |
 | hindi-animated-v2 | 5 | 189 | 422 | 0 |
+| hindi-mistake-guide-canva | 5 | 8616 | 34398 | 3 |
 | english-animated | 4 | 112.0 | 123 | 0 |
 | route-test-5v5-canva | 4 | 2263 | 3201 | 3 |
-| hindi-mistake-guide-canva | 3 | 8616 | 34398 | 3 |
 | route-test-5v5-blender | 3 | 2175 | 2827 | 3 |
 | english-animated-v2 | 2 | 125.0 | 133 | 0 |
 | viral-reel | 1 | 87 | 87 | 0 |
@@ -84,7 +84,7 @@ Last 14 reels, verdict by band (copy these into the learning log; do not re-judg
 
 **Sends per 1,000 reach, all posts:** 17.87 (Round 2 target, `39` §7: above 3; 2026 guides call 20 per 1,000 viral).
 
-**Measurement health:** 125 of 134 posts have numbers; missing snapshot days 2026-12-03; reels in the last 14 days with a written prediction 10 of 27; stories with any number 0 of 35 logged (read from the API since 7 Dec: 25, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 1.67. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
+**Measurement health:** 125 of 136 posts have numbers; missing snapshot days 2026-12-03, 2027-01-01; reels in the last 14 days with a written prediction 8 of 26; stories with any number 0 of 35 logged (read from the API since 7 Dec: 27, replies 0, follows 0). Followers per 1,000 new views, last 14 days: 1.68. Profile: {'name': 'PawVeda • Dog & Cat Health', 'bio_set': True, 'link': 'https://join.pawveda.in'}. Comment desk: 0 comments by people seen, 0 answered, 0 held for Dhruv; DMs: readable, 0 new to answer in the app.
 
 ## Beyond our own feed
 

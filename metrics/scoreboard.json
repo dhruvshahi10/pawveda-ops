@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-31T23:52:51.216066+00:00",
- "today_ist": "2027-01-01",
+ "built_at": "2027-01-02T00:05:53.765841+00:00",
+ "today_ist": "2027-01-02",
  "followers": 130,
  "totals": {
   "views": 93862,
@@ -68,12 +68,15 @@
  "queue": {
   "reel_days_unbroken": 2,
   "any_post_days_unbroken": 2,
-  "last_reel_queued": "2027-01-03",
+  "last_reel_queued": "2027-01-04",
   "per_day": {
    "2027-01-02": {
-    "reel": 1
+    "reel": 2
    },
    "2027-01-03": {
+    "reel": 2
+   },
+   "2027-01-04": {
     "reel": 1
    }
   }
@@ -120,7 +123,7 @@
    "sends_per_1000_reach": 0.0
   },
   "reel/health": {
-   "posts": 19,
+   "posts": 21,
    "measured": 18,
    "median_reach": 1300.5,
    "max_reach": 34398,
@@ -168,7 +171,7 @@
    "sends_per_1000_reach": null
   },
   "story_video/stories": {
-   "posts": 35,
+   "posts": 36,
    "measured": 0,
    "median_reach": null,
    "max_reach": null,
@@ -178,7 +181,7 @@
  },
  "shapes": {
   "story": {
-   "posts": 36,
+   "posts": 37,
    "median_reach": null,
    "max_reach": null,
    "reach_900_plus": 0
@@ -237,6 +240,12 @@
    "max_reach": 422,
    "reach_900_plus": 0
   },
+  "hindi-mistake-guide-canva": {
+   "posts": 5,
+   "median_reach": 8616,
+   "max_reach": 34398,
+   "reach_900_plus": 3
+  },
   "english-animated": {
    "posts": 4,
    "median_reach": 112.0,
@@ -247,12 +256,6 @@
    "posts": 4,
    "median_reach": 2263,
    "max_reach": 3201,
-   "reach_900_plus": 3
-  },
-  "hindi-mistake-guide-canva": {
-   "posts": 3,
-   "median_reach": 8616,
-   "max_reach": 34398,
    "reach_900_plus": 3
   },
   "route-test-5v5-blender": {
@@ -288,21 +291,22 @@
  },
  "fun_lane_retire_flags": [],
  "measurement": {
-  "posts_on_account": 134,
+  "posts_on_account": 136,
   "posts_with_numbers": 125,
   "missing_snapshot_days": [
-   "2026-12-03"
+   "2026-12-03",
+   "2027-01-01"
   ],
-  "reels_14d_logged": 27,
-  "reels_14d_with_prediction": 10,
+  "reels_14d_logged": 26,
+  "reels_14d_with_prediction": 8,
   "stories_logged": 35,
   "stories_with_any_number": 0,
-  "stories_read_from_api": 25,
+  "stories_read_from_api": 27,
   "story_replies": 0,
   "story_follows": 0,
   "publisher_first_comments_counted_out": 102,
   "reels_with_skip_rate": 99,
-  "follows_per_1000_views_14d": 1.67,
+  "follows_per_1000_views_14d": 1.68,
   "learning": {
    "predictions": {
     "inside": 16,
