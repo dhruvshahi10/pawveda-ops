@@ -38,7 +38,7 @@ def med(xs):
 
 def main(today=None):
     today = today or dt.datetime.now(IST).date()
-    snaps = sorted(glob.glob(os.path.join(ROOT, "metrics", "2026-*.json")))
+    snaps = sorted(glob.glob(os.path.join(ROOT, "metrics", "20[0-9][0-9]-[0-9][0-9]-[0-9][0-9].json")))
     newest, cum, followers = {}, [], None
     for f in snaps:
         d = json.load(open(f, encoding="utf-8"))
